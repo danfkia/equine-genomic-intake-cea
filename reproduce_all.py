@@ -245,7 +245,7 @@ def build_fig6(exp1: dict):
     mah500 = sym[sym["method"] == "Mahalanobis LW (outside-guarded)"].set_index("held_release")["AUROC"]
     RELS = ("Bazvand", "Cosgrove", "Mousavi", "Petersen", "Sadeghi", "Yousefi-Mashouf")
 
-    fig, axes = plt.subplots(2, 2, figsize=(8.8, 7.3), dpi=300, gridspec_kw={"height_ratios": (1.12, 1.05), "hspace": 0.42, "wspace": 0.42})
+    fig, axes = plt.subplots(2, 2, figsize=(8.8, 8.0), dpi=300, gridspec_kw={"height_ratios": (1.12, 1.05), "hspace": 0.60, "wspace": 0.42})
     fig.subplots_adjust(left=0.16, right=0.97, top=0.93, bottom=0.15)
 
     ax = axes[0, 0]
@@ -257,7 +257,7 @@ def build_fig6(exp1: dict):
     ax.plot(sp["FPR"], sp["TPR"], color=RED, lw=1.6, label=f"Target vs. outside, AUC {ip.AUC:.3f}")
     ax.text(0.55, 0.54, f"{int(ip.positive)} targets,\n{int(ip.negative)} outsiders", transform=ax.transAxes, ha="center", va="center", fontsize=7.6, color=GRAY, bbox=dict(boxstyle="round,pad=0.2", fc="white", ec="none", alpha=0.85))
     ax.set(xlim=(0, 1), ylim=(0, 1), xlabel="False-positive rate", ylabel="True-positive rate", xticks=[0, 0.25, 0.5, 0.75, 1], yticks=[0, 0.25, 0.5, 0.75, 1])
-    ax.legend(loc="lower right", fontsize=7.1, frameon=True, framealpha=0.95, edgecolor=LIGHT); ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.50, -0.22), ncol=1, fontsize=7.0, frameon=False); ax.spines[["top", "right"]].set_visible(False)
 
     ax = axes[0, 1]
     sy = pts[(pts["held_release"] == "Yousefi-Mashouf") & (pts["method"] == "Development-selected rule") & (pts["endpoint"] == "Known vs outside")]
@@ -265,13 +265,13 @@ def build_fig6(exp1: dict):
     cb = rc[rc["method"] == "Balanced RF (500 FST)"]; cm = rc[rc["method"] == "Balanced RF + Mondrian"]
     ax.set_title("(b)  Yousefi-Mashouf (500-FST weighting)", loc="left", fontsize=9.8, fontweight="bold", pad=6)
     ax.plot([0, 1], [0, 1], color=LIGHT, lw=1.0, ls=":")
-    ax.plot([0, 0, 1], [0, 1, 1], color=BLUE, lw=1.4, ls="--", label="Within targets, AUC 1.000", clip_on=False)
-    ax.plot(sy["FPR"], sy["TPR"], color=RED, lw=1.6, label=f"Unweighted RF, AUC {iy.AUC:.3f}")
-    ax.plot(cb["FPR"], cb["TPR"], color=GREEN, lw=1.7, label=f"Weighted RF, AUC {cb['AUC'].iloc[0]:.3f}")
-    ax.plot(cm["FPR"], cm["TPR"], color=DARK_BLUE, lw=1.6, ls="-.", label=f"Weighted RF + Mondrian, AUC {cm['AUC'].iloc[0]:.3f}")
-    ax.text(0.95, 0.07, f"{int(iy.positive)} targets, {int(iy.negative)} outsiders", transform=ax.transAxes, ha="right", va="bottom", fontsize=7.5, color=GRAY, bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="none", alpha=0.88))
+    ax.plot([0, 0, 1], [0, 1, 1], color=BLUE, lw=1.4, ls="--", label="Within targets (1.000)", clip_on=False)
+    ax.plot(sy["FPR"], sy["TPR"], color=RED, lw=1.6, label=f"Unweighted RF ({iy.AUC:.3f})")
+    ax.plot(cb["FPR"], cb["TPR"], color=GREEN, lw=1.7, label=f"Weighted RF ({cb['AUC'].iloc[0]:.3f})")
+    ax.plot(cm["FPR"], cm["TPR"], color=DARK_BLUE, lw=1.6, ls="-.", label=f"Weighted + Mondrian ({cm['AUC'].iloc[0]:.3f})")
+    ax.text(0.54, 0.54, f"{int(iy.positive)} targets, {int(iy.negative)} outsiders", transform=ax.transAxes, ha="center", va="center", fontsize=7.5, color=GRAY, bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="none", alpha=0.88))
     ax.set(xlim=(0, 1), ylim=(0, 1), xlabel="False-positive rate", ylabel="True-positive rate", xticks=[0, 0.25, 0.5, 0.75, 1], yticks=[0, 0.25, 0.5, 0.75, 1])
-    ax.legend(loc="center right", bbox_to_anchor=(0.95, 0.58), fontsize=6.5, frameon=True, framealpha=0.95, edgecolor=LIGHT); ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.50, -0.22), ncol=2, fontsize=6.8, frameon=False, columnspacing=0.9, handlelength=1.8); ax.spines[["top", "right"]].set_visible(False)
 
     ax = axes[1, 0]; idx = np.arange(len(RELS))
     ax.set_title("(c)  Matched 500-FST open-set AUC", loc="left", fontsize=9.8, fontweight="bold", pad=6)
