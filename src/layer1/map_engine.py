@@ -4,9 +4,9 @@ from pathlib import Path
 
 import numpy as np
 
-VENDOR = Path(__file__).resolve().parents[1] / "sources/v2/code/vendor"
+VENDOR = Path(__file__).resolve().parents[1] / "src/layer1"
 sys.path.insert(0, str(VENDOR))
-import recovery
+import recovery_baselines as recovery
 
 
 def independent_check(left, right, i, j, reverse):

@@ -1,0 +1,2266 @@
+{
+  "king_vs_parity_abc": {
+    "spaced_kinship_loci": 6417,
+    "abc_distinct_eligible_horses": 794,
+    "parity_1p5_cross_release": 239,
+    "king_0354_cross_release": 239,
+    "both_parity_and_king": 239,
+    "parity_only": 0,
+    "king_only": 0,
+    "neither": 555
+  },
+  "layer3_benchmark": {
+    "symmetric_9method_FST500": [
+      {
+        "method": "Unweighted RF (pooled, outside-guarded)",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 98,
+        "known_wrong_issued": 0,
+        "known_referred": 289,
+        "KCI": 0.2532,
+        "KCI_ci95": [
+          0.1977,
+          0.2973
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": null,
+        "AUROC": 0.8902,
+        "held_release": "Cosgrove"
+      },
+      {
+        "method": "Weighted RF (pooled, outside-guarded)",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 372,
+        "known_correct": 126,
+        "known_wrong_issued": 0,
+        "known_referred": 261,
+        "KCI": 0.3256,
+        "KCI_ci95": [
+          0.2249,
+          0.3734
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": null,
+        "AUROC": 0.9444,
+        "held_release": "Cosgrove"
+      },
+      {
+        "method": "Balanced Ridge (pooled, outside-guarded)",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 377,
+        "known_correct": 3,
+        "known_wrong_issued": 0,
+        "known_referred": 384,
+        "KCI": 0.0078,
+        "KCI_ci95": [
+          0.0,
+          0.0299
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": null,
+        "AUROC": 0.863,
+        "held_release": "Cosgrove"
+      },
+      {
+        "method": "Paetkau HWE-LL (target-only 95%)",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 369,
+        "known_correct": 364,
+        "known_wrong_issued": 7,
+        "known_referred": 16,
+        "KCI": 0.9406,
+        "KCI_ci95": [
+          0.8611,
+          0.9784
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": null,
+        "AUROC": 0.9638,
+        "held_release": "Cosgrove"
+      },
+      {
+        "method": "Paetkau HWE-LL (outside-guarded)",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 369,
+        "known_correct": 310,
+        "known_wrong_issued": 0,
+        "known_referred": 77,
+        "KCI": 0.801,
+        "KCI_ci95": [
+          0.6779,
+          0.856
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": null,
+        "AUROC": 0.9638,
+        "held_release": "Cosgrove"
+      },
+      {
+        "method": "Mahalanobis LW (target-only 95%)",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 370,
+        "known_correct": 364,
+        "known_wrong_issued": 7,
+        "known_referred": 16,
+        "KCI": 0.9406,
+        "KCI_ci95": [
+          0.857,
+          0.9791
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": null,
+        "AUROC": 0.9677,
+        "held_release": "Cosgrove"
+      },
+      {
+        "method": "Mahalanobis LW (outside-guarded)",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 370,
+        "known_correct": 223,
+        "known_wrong_issued": 0,
+        "known_referred": 164,
+        "KCI": 0.5762,
+        "KCI_ci95": [
+          0.4631,
+          0.627
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": null,
+        "AUROC": 0.9677,
+        "held_release": "Cosgrove"
+      },
+      {
+        "method": "k-NN Distance k=5 (target-only 95%)",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 377,
+        "known_correct": 369,
+        "known_wrong_issued": 3,
+        "known_referred": 15,
+        "KCI": 0.9535,
+        "KCI_ci95": [
+          0.864,
+          0.9914
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": null,
+        "AUROC": 0.9677,
+        "held_release": "Cosgrove"
+      },
+      {
+        "method": "k-NN Distance k=5 (outside-guarded)",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 377,
+        "known_correct": 305,
+        "known_wrong_issued": 0,
+        "known_referred": 82,
+        "KCI": 0.7881,
+        "KCI_ci95": [
+          0.6538,
+          0.8494
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": null,
+        "AUROC": 0.9677,
+        "held_release": "Cosgrove"
+      },
+      {
+        "method": "Unweighted RF (pooled, outside-guarded)",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 32,
+        "known_wrong_issued": 0,
+        "known_referred": 28,
+        "KCI": 0.5333,
+        "KCI_ci95": [
+          0.4095,
+          0.7059
+        ],
+        "outside_accepted": 6,
+        "FAR": 0.0082,
+        "FAR_ci95": [
+          0.0027,
+          0.0149
+        ],
+        "AUROC": 0.8811,
+        "held_release": "Petersen"
+      },
+      {
+        "method": "Weighted RF (pooled, outside-guarded)",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 50,
+        "known_wrong_issued": 0,
+        "known_referred": 10,
+        "KCI": 0.8333,
+        "KCI_ci95": [
+          0.75,
+          0.9167
+        ],
+        "outside_accepted": 191,
+        "FAR": 0.2599,
+        "FAR_ci95": [
+          0.2302,
+          0.2923
+        ],
+        "AUROC": 0.8491,
+        "held_release": "Petersen"
+      },
+      {
+        "method": "Balanced Ridge (pooled, outside-guarded)",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 33,
+        "known_wrong_issued": 0,
+        "known_referred": 27,
+        "KCI": 0.55,
+        "KCI_ci95": [
+          0.4237,
+          0.6667
+        ],
+        "outside_accepted": 384,
+        "FAR": 0.5224,
+        "FAR_ci95": [
+          0.4842,
+          0.5593
+        ],
+        "AUROC": 0.5078,
+        "held_release": "Petersen"
+      },
+      {
+        "method": "Paetkau HWE-LL (target-only 95%)",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 60,
+        "known_wrong_issued": 0,
+        "known_referred": 0,
+        "KCI": 1.0,
+        "KCI_ci95": [
+          1.0,
+          1.0
+        ],
+        "outside_accepted": 546,
+        "FAR": 0.7429,
+        "FAR_ci95": [
+          0.7097,
+          0.7757
+        ],
+        "AUROC": 0.7963,
+        "held_release": "Petersen"
+      },
+      {
+        "method": "Paetkau HWE-LL (outside-guarded)",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 24,
+        "known_wrong_issued": 0,
+        "known_referred": 36,
+        "KCI": 0.4,
+        "KCI_ci95": [
+          0.2683,
+          0.5741
+        ],
+        "outside_accepted": 1,
+        "FAR": 0.0014,
+        "FAR_ci95": [
+          0.0,
+          0.0041
+        ],
+        "AUROC": 0.7963,
+        "held_release": "Petersen"
+      },
+      {
+        "method": "Mahalanobis LW (target-only 95%)",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 55,
+        "known_wrong_issued": 0,
+        "known_referred": 5,
+        "KCI": 0.9167,
+        "KCI_ci95": [
+          0.8333,
+          0.9828
+        ],
+        "outside_accepted": 380,
+        "FAR": 0.517,
+        "FAR_ci95": [
+          0.4799,
+          0.5533
+        ],
+        "AUROC": 0.8139,
+        "held_release": "Petersen"
+      },
+      {
+        "method": "Mahalanobis LW (outside-guarded)",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 21,
+        "known_wrong_issued": 0,
+        "known_referred": 39,
+        "KCI": 0.35,
+        "KCI_ci95": [
+          0.2285,
+          0.5172
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": [
+          0.0,
+          0.0
+        ],
+        "AUROC": 0.8139,
+        "held_release": "Petersen"
+      },
+      {
+        "method": "k-NN Distance k=5 (target-only 95%)",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 35,
+        "known_wrong_issued": 0,
+        "known_referred": 25,
+        "KCI": 0.5833,
+        "KCI_ci95": [
+          0.459,
+          0.72
+        ],
+        "outside_accepted": 418,
+        "FAR": 0.5687,
+        "FAR_ci95": [
+          0.5316,
+          0.6051
+        ],
+        "AUROC": 0.6381,
+        "held_release": "Petersen"
+      },
+      {
+        "method": "k-NN Distance k=5 (outside-guarded)",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 23,
+        "known_wrong_issued": 0,
+        "known_referred": 37,
+        "KCI": 0.3833,
+        "KCI_ci95": [
+          0.2368,
+          0.566
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": [
+          0.0,
+          0.0
+        ],
+        "AUROC": 0.6381,
+        "held_release": "Petersen"
+      },
+      {
+        "method": "Unweighted RF (pooled, outside-guarded)",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 80,
+        "known_correct": 52,
+        "known_wrong_issued": 0,
+        "known_referred": 30,
+        "KCI": 0.6341,
+        "KCI_ci95": [
+          0.381,
+          0.7692
+        ],
+        "outside_accepted": 1,
+        "FAR": 0.0526,
+        "FAR_ci95": [
+          0.0,
+          0.1875
+        ],
+        "AUROC": 0.8652,
+        "held_release": "Sadeghi"
+      },
+      {
+        "method": "Weighted RF (pooled, outside-guarded)",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 70,
+        "known_correct": 4,
+        "known_wrong_issued": 0,
+        "known_referred": 78,
+        "KCI": 0.0488,
+        "KCI_ci95": [
+          0.0,
+          0.069
+        ],
+        "outside_accepted": 1,
+        "FAR": 0.0526,
+        "FAR_ci95": [
+          0.0,
+          0.1875
+        ],
+        "AUROC": 0.647,
+        "held_release": "Sadeghi"
+      },
+      {
+        "method": "Balanced Ridge (pooled, outside-guarded)",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 74,
+        "known_correct": 1,
+        "known_wrong_issued": 0,
+        "known_referred": 81,
+        "KCI": 0.0122,
+        "KCI_ci95": [
+          0.0,
+          0.0448
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": [
+          0.0,
+          0.0
+        ],
+        "AUROC": 0.4551,
+        "held_release": "Sadeghi"
+      },
+      {
+        "method": "Paetkau HWE-LL (target-only 95%)",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 64,
+        "known_correct": 64,
+        "known_wrong_issued": 18,
+        "known_referred": 0,
+        "KCI": 0.7805,
+        "KCI_ci95": [
+          0.575,
+          0.8625
+        ],
+        "outside_accepted": 19,
+        "FAR": 1.0,
+        "FAR_ci95": [
+          1.0,
+          1.0
+        ],
+        "AUROC": 0.5834,
+        "held_release": "Sadeghi"
+      },
+      {
+        "method": "Paetkau HWE-LL (outside-guarded)",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 64,
+        "known_correct": 14,
+        "known_wrong_issued": 0,
+        "known_referred": 68,
+        "KCI": 0.1707,
+        "KCI_ci95": [
+          0.0208,
+          0.2544
+        ],
+        "outside_accepted": 3,
+        "FAR": 0.1579,
+        "FAR_ci95": [
+          0.0,
+          0.4286
+        ],
+        "AUROC": 0.5834,
+        "held_release": "Sadeghi"
+      },
+      {
+        "method": "Mahalanobis LW (target-only 95%)",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 74,
+        "known_correct": 74,
+        "known_wrong_issued": 8,
+        "known_referred": 0,
+        "KCI": 0.9024,
+        "KCI_ci95": [
+          0.8049,
+          0.9565
+        ],
+        "outside_accepted": 18,
+        "FAR": 0.9474,
+        "FAR_ci95": [
+          0.7857,
+          1.0
+        ],
+        "AUROC": 0.6624,
+        "held_release": "Sadeghi"
+      },
+      {
+        "method": "Mahalanobis LW (outside-guarded)",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 74,
+        "known_correct": 21,
+        "known_wrong_issued": 0,
+        "known_referred": 61,
+        "KCI": 0.2561,
+        "KCI_ci95": [
+          0.04,
+          0.3851
+        ],
+        "outside_accepted": 1,
+        "FAR": 0.0526,
+        "FAR_ci95": [
+          0.0,
+          0.2143
+        ],
+        "AUROC": 0.6624,
+        "held_release": "Sadeghi"
+      },
+      {
+        "method": "k-NN Distance k=5 (target-only 95%)",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 81,
+        "known_correct": 81,
+        "known_wrong_issued": 1,
+        "known_referred": 0,
+        "KCI": 0.9878,
+        "KCI_ci95": [
+          0.9433,
+          1.0
+        ],
+        "outside_accepted": 19,
+        "FAR": 1.0,
+        "FAR_ci95": [
+          1.0,
+          1.0
+        ],
+        "AUROC": 0.8235,
+        "held_release": "Sadeghi"
+      },
+      {
+        "method": "k-NN Distance k=5 (outside-guarded)",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 81,
+        "known_correct": 48,
+        "known_wrong_issued": 0,
+        "known_referred": 34,
+        "KCI": 0.5854,
+        "KCI_ci95": [
+          0.2916,
+          0.7364
+        ],
+        "outside_accepted": 3,
+        "FAR": 0.1579,
+        "FAR_ci95": [
+          0.0,
+          0.3333
+        ],
+        "AUROC": 0.8235,
+        "held_release": "Sadeghi"
+      },
+      {
+        "method": "Unweighted RF (pooled, outside-guarded)",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 75,
+        "known_correct": 33,
+        "known_wrong_issued": 0,
+        "known_referred": 47,
+        "KCI": 0.4125,
+        "KCI_ci95": [
+          0.2151,
+          0.661
+        ],
+        "outside_accepted": 5,
+        "FAR": 0.0568,
+        "FAR_ci95": [
+          0.0,
+          0.0909
+        ],
+        "AUROC": 0.669,
+        "held_release": "Mousavi"
+      },
+      {
+        "method": "Weighted RF (pooled, outside-guarded)",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 72,
+        "known_correct": 6,
+        "known_wrong_issued": 0,
+        "known_referred": 74,
+        "KCI": 0.075,
+        "KCI_ci95": [
+          0.0278,
+          0.1177
+        ],
+        "outside_accepted": 1,
+        "FAR": 0.0114,
+        "FAR_ci95": [
+          0.0,
+          0.0469
+        ],
+        "AUROC": 0.7116,
+        "held_release": "Mousavi"
+      },
+      {
+        "method": "Balanced Ridge (pooled, outside-guarded)",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 76,
+        "known_correct": 0,
+        "known_wrong_issued": 0,
+        "known_referred": 80,
+        "KCI": 0.0,
+        "KCI_ci95": [
+          0.0,
+          0.0
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": [
+          0.0,
+          0.0
+        ],
+        "AUROC": 0.7288,
+        "held_release": "Mousavi"
+      },
+      {
+        "method": "Paetkau HWE-LL (target-only 95%)",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 62,
+        "known_correct": 61,
+        "known_wrong_issued": 18,
+        "known_referred": 1,
+        "KCI": 0.7625,
+        "KCI_ci95": [
+          0.5294,
+          0.88
+        ],
+        "outside_accepted": 88,
+        "FAR": 1.0,
+        "FAR_ci95": [
+          1.0,
+          1.0
+        ],
+        "AUROC": 0.6089,
+        "held_release": "Mousavi"
+      },
+      {
+        "method": "Paetkau HWE-LL (outside-guarded)",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 62,
+        "known_correct": 24,
+        "known_wrong_issued": 1,
+        "known_referred": 55,
+        "KCI": 0.3,
+        "KCI_ci95": [
+          0.1143,
+          0.3889
+        ],
+        "outside_accepted": 16,
+        "FAR": 0.1818,
+        "FAR_ci95": [
+          0.1198,
+          0.2969
+        ],
+        "AUROC": 0.6089,
+        "held_release": "Mousavi"
+      },
+      {
+        "method": "Mahalanobis LW (target-only 95%)",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 76,
+        "known_correct": 75,
+        "known_wrong_issued": 4,
+        "known_referred": 1,
+        "KCI": 0.9375,
+        "KCI_ci95": [
+          0.8284,
+          0.98
+        ],
+        "outside_accepted": 86,
+        "FAR": 0.9773,
+        "FAR_ci95": [
+          0.9333,
+          1.0
+        ],
+        "AUROC": 0.6643,
+        "held_release": "Mousavi"
+      },
+      {
+        "method": "Mahalanobis LW (outside-guarded)",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 76,
+        "known_correct": 34,
+        "known_wrong_issued": 0,
+        "known_referred": 46,
+        "KCI": 0.425,
+        "KCI_ci95": [
+          0.23,
+          0.6111
+        ],
+        "outside_accepted": 19,
+        "FAR": 0.2159,
+        "FAR_ci95": [
+          0.1428,
+          0.3279
+        ],
+        "AUROC": 0.6643,
+        "held_release": "Mousavi"
+      },
+      {
+        "method": "k-NN Distance k=5 (target-only 95%)",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 78,
+        "known_correct": 77,
+        "known_wrong_issued": 2,
+        "known_referred": 1,
+        "KCI": 0.9625,
+        "KCI_ci95": [
+          0.9167,
+          1.0
+        ],
+        "outside_accepted": 87,
+        "FAR": 0.9886,
+        "FAR_ci95": [
+          0.9531,
+          1.0
+        ],
+        "AUROC": 0.6682,
+        "held_release": "Mousavi"
+      },
+      {
+        "method": "k-NN Distance k=5 (outside-guarded)",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 78,
+        "known_correct": 47,
+        "known_wrong_issued": 0,
+        "known_referred": 33,
+        "KCI": 0.5875,
+        "KCI_ci95": [
+          0.2475,
+          0.9029
+        ],
+        "outside_accepted": 36,
+        "FAR": 0.4091,
+        "FAR_ci95": [
+          0.2999,
+          0.5085
+        ],
+        "AUROC": 0.6682,
+        "held_release": "Mousavi"
+      },
+      {
+        "method": "Unweighted RF (pooled, outside-guarded)",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 35,
+        "known_correct": 24,
+        "known_wrong_issued": 0,
+        "known_referred": 23,
+        "KCI": 0.5106,
+        "KCI_ci95": [
+          0.2352,
+          0.9643
+        ],
+        "outside_accepted": 6,
+        "FAR": 0.0571,
+        "FAR_ci95": [
+          0.0103,
+          0.1053
+        ],
+        "AUROC": 0.6166,
+        "held_release": "Bazvand"
+      },
+      {
+        "method": "Weighted RF (pooled, outside-guarded)",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 21,
+        "known_wrong_issued": 0,
+        "known_referred": 26,
+        "KCI": 0.4468,
+        "KCI_ci95": [
+          0.2117,
+          0.8929
+        ],
+        "outside_accepted": 2,
+        "FAR": 0.019,
+        "FAR_ci95": [
+          0.0,
+          0.0476
+        ],
+        "AUROC": 0.8246,
+        "held_release": "Bazvand"
+      },
+      {
+        "method": "Balanced Ridge (pooled, outside-guarded)",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 3,
+        "known_wrong_issued": 0,
+        "known_referred": 44,
+        "KCI": 0.0638,
+        "KCI_ci95": [
+          0.0,
+          0.1111
+        ],
+        "outside_accepted": 3,
+        "FAR": 0.0286,
+        "FAR_ci95": [
+          0.0,
+          0.0674
+        ],
+        "AUROC": 0.6713,
+        "held_release": "Bazvand"
+      },
+      {
+        "method": "Paetkau HWE-LL (target-only 95%)",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 47,
+        "known_wrong_issued": 0,
+        "known_referred": 0,
+        "KCI": 1.0,
+        "KCI_ci95": [
+          1.0,
+          1.0
+        ],
+        "outside_accepted": 104,
+        "FAR": 0.9905,
+        "FAR_ci95": [
+          0.9663,
+          1.0
+        ],
+        "AUROC": 0.788,
+        "held_release": "Bazvand"
+      },
+      {
+        "method": "Paetkau HWE-LL (outside-guarded)",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 27,
+        "known_wrong_issued": 0,
+        "known_referred": 20,
+        "KCI": 0.5745,
+        "KCI_ci95": [
+          0.369,
+          0.963
+        ],
+        "outside_accepted": 16,
+        "FAR": 0.1524,
+        "FAR_ci95": [
+          0.0795,
+          0.2222
+        ],
+        "AUROC": 0.788,
+        "held_release": "Bazvand"
+      },
+      {
+        "method": "Mahalanobis LW (target-only 95%)",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 47,
+        "known_wrong_issued": 0,
+        "known_referred": 0,
+        "KCI": 1.0,
+        "KCI_ci95": [
+          1.0,
+          1.0
+        ],
+        "outside_accepted": 98,
+        "FAR": 0.9333,
+        "FAR_ci95": [
+          0.8681,
+          0.9811
+        ],
+        "AUROC": 0.752,
+        "held_release": "Bazvand"
+      },
+      {
+        "method": "Mahalanobis LW (outside-guarded)",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 23,
+        "known_wrong_issued": 0,
+        "known_referred": 24,
+        "KCI": 0.4894,
+        "KCI_ci95": [
+          0.25,
+          0.9259
+        ],
+        "outside_accepted": 15,
+        "FAR": 0.1429,
+        "FAR_ci95": [
+          0.0761,
+          0.2083
+        ],
+        "AUROC": 0.752,
+        "held_release": "Bazvand"
+      },
+      {
+        "method": "k-NN Distance k=5 (target-only 95%)",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 46,
+        "known_correct": 46,
+        "known_wrong_issued": 1,
+        "known_referred": 0,
+        "KCI": 0.9787,
+        "KCI_ci95": [
+          0.9643,
+          1.0
+        ],
+        "outside_accepted": 102,
+        "FAR": 0.9714,
+        "FAR_ci95": [
+          0.9314,
+          1.0
+        ],
+        "AUROC": 0.7562,
+        "held_release": "Bazvand"
+      },
+      {
+        "method": "k-NN Distance k=5 (outside-guarded)",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 46,
+        "known_correct": 22,
+        "known_wrong_issued": 0,
+        "known_referred": 25,
+        "KCI": 0.4681,
+        "KCI_ci95": [
+          0.2118,
+          0.9006
+        ],
+        "outside_accepted": 13,
+        "FAR": 0.1238,
+        "FAR_ci95": [
+          0.03,
+          0.2276
+        ],
+        "AUROC": 0.7562,
+        "held_release": "Bazvand"
+      },
+      {
+        "method": "Unweighted RF (pooled, outside-guarded)",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 69,
+        "known_correct": 12,
+        "known_wrong_issued": 0,
+        "known_referred": 70,
+        "KCI": 0.1463,
+        "KCI_ci95": [
+          0.0149,
+          0.3036
+        ],
+        "outside_accepted": 11,
+        "FAR": 0.2115,
+        "FAR_ci95": [
+          0.1026,
+          0.3243
+        ],
+        "AUROC": 0.2602,
+        "held_release": "Yousefi-Mashouf"
+      },
+      {
+        "method": "Weighted RF (pooled, outside-guarded)",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 80,
+        "known_correct": 3,
+        "known_wrong_issued": 0,
+        "known_referred": 79,
+        "KCI": 0.0366,
+        "KCI_ci95": [
+          0.0,
+          0.0804
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": [
+          0.0,
+          0.0
+        ],
+        "AUROC": 0.7582,
+        "held_release": "Yousefi-Mashouf"
+      },
+      {
+        "method": "Balanced Ridge (pooled, outside-guarded)",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 81,
+        "known_correct": 0,
+        "known_wrong_issued": 0,
+        "known_referred": 82,
+        "KCI": 0.0,
+        "KCI_ci95": [
+          0.0,
+          0.0
+        ],
+        "outside_accepted": 0,
+        "FAR": 0.0,
+        "FAR_ci95": [
+          0.0,
+          0.0
+        ],
+        "AUROC": 0.92,
+        "held_release": "Yousefi-Mashouf"
+      },
+      {
+        "method": "Paetkau HWE-LL (target-only 95%)",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 78,
+        "known_correct": 66,
+        "known_wrong_issued": 4,
+        "known_referred": 12,
+        "KCI": 0.8049,
+        "KCI_ci95": [
+          0.7164,
+          0.8831
+        ],
+        "outside_accepted": 52,
+        "FAR": 1.0,
+        "FAR_ci95": [
+          1.0,
+          1.0
+        ],
+        "AUROC": 0.2197,
+        "held_release": "Yousefi-Mashouf"
+      },
+      {
+        "method": "Paetkau HWE-LL (outside-guarded)",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 78,
+        "known_correct": 8,
+        "known_wrong_issued": 0,
+        "known_referred": 74,
+        "KCI": 0.0976,
+        "KCI_ci95": [
+          0.0,
+          0.2157
+        ],
+        "outside_accepted": 6,
+        "FAR": 0.1154,
+        "FAR_ci95": [
+          0.0263,
+          0.1818
+        ],
+        "AUROC": 0.2197,
+        "held_release": "Yousefi-Mashouf"
+      },
+      {
+        "method": "Mahalanobis LW (target-only 95%)",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 81,
+        "known_correct": 35,
+        "known_wrong_issued": 1,
+        "known_referred": 46,
+        "KCI": 0.4268,
+        "KCI_ci95": [
+          0.2639,
+          0.6071
+        ],
+        "outside_accepted": 52,
+        "FAR": 1.0,
+        "FAR_ci95": [
+          1.0,
+          1.0
+        ],
+        "AUROC": 0.1939,
+        "held_release": "Yousefi-Mashouf"
+      },
+      {
+        "method": "Mahalanobis LW (outside-guarded)",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 81,
+        "known_correct": 13,
+        "known_wrong_issued": 0,
+        "known_referred": 69,
+        "KCI": 0.1585,
+        "KCI_ci95": [
+          0.0417,
+          0.2941
+        ],
+        "outside_accepted": 14,
+        "FAR": 0.2692,
+        "FAR_ci95": [
+          0.1081,
+          0.3798
+        ],
+        "AUROC": 0.1939,
+        "held_release": "Yousefi-Mashouf"
+      },
+      {
+        "method": "k-NN Distance k=5 (target-only 95%)",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 82,
+        "known_correct": 26,
+        "known_wrong_issued": 0,
+        "known_referred": 56,
+        "KCI": 0.3171,
+        "KCI_ci95": [
+          0.1493,
+          0.5179
+        ],
+        "outside_accepted": 52,
+        "FAR": 1.0,
+        "FAR_ci95": [
+          1.0,
+          1.0
+        ],
+        "AUROC": 0.2237,
+        "held_release": "Yousefi-Mashouf"
+      },
+      {
+        "method": "k-NN Distance k=5 (outside-guarded)",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 82,
+        "known_correct": 16,
+        "known_wrong_issued": 0,
+        "known_referred": 66,
+        "KCI": 0.1951,
+        "KCI_ci95": [
+          0.0597,
+          0.3478
+        ],
+        "outside_accepted": 11,
+        "FAR": 0.2115,
+        "FAR_ci95": [
+          0.0811,
+          0.3
+        ],
+        "AUROC": 0.2237,
+        "held_release": "Yousefi-Mashouf"
+      }
+    ],
+    "mondrian_conformal_sets_a10": [
+      {
+        "target_set_coverage": 0.9871,
+        "target_set_coverage_ci95": [
+          0.9598,
+          0.9985
+        ],
+        "target_singleton_correct": 382,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 0,
+        "target_empty_referred": 5,
+        "outside_empty_rejected": 1,
+        "outside_singleton_admitted": 1,
+        "outside_multiset_referred": 0,
+        "outside_singleton_FAR": 0.5,
+        "outside_singleton_FAR_ci95": null,
+        "held_release": "Cosgrove",
+        "method": "Weighted RF (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.9406,
+        "target_set_coverage_ci95": [
+          0.8541,
+          0.9763
+        ],
+        "target_singleton_correct": 364,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 0,
+        "target_empty_referred": 23,
+        "outside_empty_rejected": 1,
+        "outside_singleton_admitted": 1,
+        "outside_multiset_referred": 0,
+        "outside_singleton_FAR": 0.5,
+        "outside_singleton_FAR_ci95": null,
+        "held_release": "Cosgrove",
+        "method": "Balanced Ridge (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.9561,
+        "target_set_coverage_ci95": [
+          0.8759,
+          0.9945
+        ],
+        "target_singleton_correct": 163,
+        "target_singleton_wrong": 1,
+        "target_ambiguous_multiset": 207,
+        "target_empty_referred": 16,
+        "outside_empty_rejected": 2,
+        "outside_singleton_admitted": 0,
+        "outside_multiset_referred": 0,
+        "outside_singleton_FAR": 0.0,
+        "outside_singleton_FAR_ci95": null,
+        "held_release": "Cosgrove",
+        "method": "Mahalanobis LW (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.9302,
+        "target_set_coverage_ci95": [
+          0.8423,
+          0.9704
+        ],
+        "target_singleton_correct": 148,
+        "target_singleton_wrong": 6,
+        "target_ambiguous_multiset": 212,
+        "target_empty_referred": 21,
+        "outside_empty_rejected": 2,
+        "outside_singleton_admitted": 0,
+        "outside_multiset_referred": 0,
+        "outside_singleton_FAR": 0.0,
+        "outside_singleton_FAR_ci95": null,
+        "held_release": "Cosgrove",
+        "method": "Paetkau HWE-LL (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.9333,
+        "target_set_coverage_ci95": [
+          0.8654,
+          0.9851
+        ],
+        "target_singleton_correct": 56,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 0,
+        "target_empty_referred": 4,
+        "outside_empty_rejected": 122,
+        "outside_singleton_admitted": 610,
+        "outside_multiset_referred": 3,
+        "outside_singleton_FAR": 0.8299,
+        "outside_singleton_FAR_ci95": [
+          0.8011,
+          0.857
+        ],
+        "held_release": "Petersen",
+        "method": "Weighted RF (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.95,
+        "target_set_coverage_ci95": [
+          0.9014,
+          1.0
+        ],
+        "target_singleton_correct": 57,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 0,
+        "target_empty_referred": 3,
+        "outside_empty_rejected": 146,
+        "outside_singleton_admitted": 589,
+        "outside_multiset_referred": 0,
+        "outside_singleton_FAR": 0.8014,
+        "outside_singleton_FAR_ci95": [
+          0.7735,
+          0.8354
+        ],
+        "held_release": "Petersen",
+        "method": "Balanced Ridge (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 38,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 22,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 442,
+        "outside_singleton_admitted": 244,
+        "outside_multiset_referred": 49,
+        "outside_singleton_FAR": 0.332,
+        "outside_singleton_FAR_ci95": [
+          0.2955,
+          0.3664
+        ],
+        "held_release": "Petersen",
+        "method": "Mahalanobis LW (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 39,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 21,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 285,
+        "outside_singleton_admitted": 366,
+        "outside_multiset_referred": 84,
+        "outside_singleton_FAR": 0.498,
+        "outside_singleton_FAR_ci95": [
+          0.4615,
+          0.5345
+        ],
+        "held_release": "Petersen",
+        "method": "Paetkau HWE-LL (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.9756,
+        "target_set_coverage_ci95": [
+          0.9375,
+          1.0
+        ],
+        "target_singleton_correct": 46,
+        "target_singleton_wrong": 2,
+        "target_ambiguous_multiset": 34,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 0,
+        "outside_singleton_admitted": 12,
+        "outside_multiset_referred": 7,
+        "outside_singleton_FAR": 0.6316,
+        "outside_singleton_FAR_ci95": [
+          0.4444,
+          0.8667
+        ],
+        "held_release": "Sadeghi",
+        "method": "Weighted RF (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.939,
+        "target_set_coverage_ci95": [
+          0.8333,
+          0.9787
+        ],
+        "target_singleton_correct": 51,
+        "target_singleton_wrong": 5,
+        "target_ambiguous_multiset": 26,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 0,
+        "outside_singleton_admitted": 17,
+        "outside_multiset_referred": 2,
+        "outside_singleton_FAR": 0.8947,
+        "outside_singleton_FAR_ci95": [
+          0.6923,
+          1.0
+        ],
+        "held_release": "Sadeghi",
+        "method": "Balanced Ridge (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 8,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 74,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 0,
+        "outside_singleton_admitted": 4,
+        "outside_multiset_referred": 15,
+        "outside_singleton_FAR": 0.2105,
+        "outside_singleton_FAR_ci95": [
+          0.0435,
+          0.4615
+        ],
+        "held_release": "Sadeghi",
+        "method": "Mahalanobis LW (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 10,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 72,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 0,
+        "outside_singleton_admitted": 4,
+        "outside_multiset_referred": 15,
+        "outside_singleton_FAR": 0.2105,
+        "outside_singleton_FAR_ci95": [
+          0.0435,
+          0.4615
+        ],
+        "held_release": "Sadeghi",
+        "method": "Paetkau HWE-LL (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.975,
+        "target_set_coverage_ci95": [
+          0.9322,
+          1.0
+        ],
+        "target_singleton_correct": 42,
+        "target_singleton_wrong": 2,
+        "target_ambiguous_multiset": 36,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 0,
+        "outside_singleton_admitted": 44,
+        "outside_multiset_referred": 44,
+        "outside_singleton_FAR": 0.5,
+        "outside_singleton_FAR_ci95": [
+          0.4068,
+          0.6066
+        ],
+        "held_release": "Mousavi",
+        "method": "Weighted RF (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.95,
+        "target_set_coverage_ci95": [
+          0.8611,
+          0.9872
+        ],
+        "target_singleton_correct": 73,
+        "target_singleton_wrong": 4,
+        "target_ambiguous_multiset": 3,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 0,
+        "outside_singleton_admitted": 83,
+        "outside_multiset_referred": 5,
+        "outside_singleton_FAR": 0.9432,
+        "outside_singleton_FAR_ci95": [
+          0.9065,
+          1.0
+        ],
+        "held_release": "Mousavi",
+        "method": "Balanced Ridge (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 19,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 61,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 0,
+        "outside_singleton_admitted": 19,
+        "outside_multiset_referred": 69,
+        "outside_singleton_FAR": 0.2159,
+        "outside_singleton_FAR_ci95": [
+          0.1062,
+          0.3968
+        ],
+        "held_release": "Mousavi",
+        "method": "Mahalanobis LW (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 18,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 62,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 0,
+        "outside_singleton_admitted": 10,
+        "outside_multiset_referred": 78,
+        "outside_singleton_FAR": 0.1136,
+        "outside_singleton_FAR_ci95": [
+          0.0442,
+          0.2333
+        ],
+        "held_release": "Mousavi",
+        "method": "Paetkau HWE-LL (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 47,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 0,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 2,
+        "outside_singleton_admitted": 98,
+        "outside_multiset_referred": 5,
+        "outside_singleton_FAR": 0.9333,
+        "outside_singleton_FAR_ci95": [
+          0.8846,
+          0.9888
+        ],
+        "held_release": "Bazvand",
+        "method": "Weighted RF (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 47,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 0,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 6,
+        "outside_singleton_admitted": 99,
+        "outside_multiset_referred": 0,
+        "outside_singleton_FAR": 0.9429,
+        "outside_singleton_FAR_ci95": [
+          0.8939,
+          0.9897
+        ],
+        "held_release": "Bazvand",
+        "method": "Balanced Ridge (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 12,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 35,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 10,
+        "outside_singleton_admitted": 49,
+        "outside_multiset_referred": 46,
+        "outside_singleton_FAR": 0.4667,
+        "outside_singleton_FAR_ci95": [
+          0.3241,
+          0.6106
+        ],
+        "held_release": "Bazvand",
+        "method": "Mahalanobis LW (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 9,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 38,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 1,
+        "outside_singleton_admitted": 52,
+        "outside_multiset_referred": 52,
+        "outside_singleton_FAR": 0.4952,
+        "outside_singleton_FAR_ci95": [
+          0.3477,
+          0.6512
+        ],
+        "held_release": "Bazvand",
+        "method": "Paetkau HWE-LL (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.9756,
+        "target_set_coverage_ci95": [
+          0.9403,
+          1.0
+        ],
+        "target_singleton_correct": 80,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 0,
+        "target_empty_referred": 2,
+        "outside_empty_rejected": 16,
+        "outside_singleton_admitted": 36,
+        "outside_multiset_referred": 0,
+        "outside_singleton_FAR": 0.6923,
+        "outside_singleton_FAR_ci95": [
+          0.5556,
+          0.8077
+        ],
+        "held_release": "Yousefi-Mashouf",
+        "method": "Weighted RF (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.6098,
+        "target_set_coverage_ci95": [
+          0.4755,
+          0.7356
+        ],
+        "target_singleton_correct": 50,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 0,
+        "target_empty_referred": 32,
+        "outside_empty_rejected": 47,
+        "outside_singleton_admitted": 5,
+        "outside_multiset_referred": 0,
+        "outside_singleton_FAR": 0.0962,
+        "outside_singleton_FAR_ci95": [
+          0.0256,
+          0.1642
+        ],
+        "held_release": "Yousefi-Mashouf",
+        "method": "Balanced Ridge (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 1.0,
+        "target_set_coverage_ci95": [
+          1.0,
+          1.0
+        ],
+        "target_singleton_correct": 61,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 21,
+        "target_empty_referred": 0,
+        "outside_empty_rejected": 0,
+        "outside_singleton_admitted": 0,
+        "outside_multiset_referred": 52,
+        "outside_singleton_FAR": 0.0,
+        "outside_singleton_FAR_ci95": [
+          0.0,
+          0.0
+        ],
+        "held_release": "Yousefi-Mashouf",
+        "method": "Mahalanobis LW (Mondrian sets, a=0.10)"
+      },
+      {
+        "target_set_coverage": 0.9878,
+        "target_set_coverage_ci95": [
+          0.9634,
+          1.0
+        ],
+        "target_singleton_correct": 61,
+        "target_singleton_wrong": 0,
+        "target_ambiguous_multiset": 20,
+        "target_empty_referred": 1,
+        "outside_empty_rejected": 0,
+        "outside_singleton_admitted": 2,
+        "outside_multiset_referred": 50,
+        "outside_singleton_FAR": 0.0385,
+        "outside_singleton_FAR_ci95": [
+          0.0,
+          0.1111
+        ],
+        "held_release": "Yousefi-Mashouf",
+        "method": "Paetkau HWE-LL (Mondrian sets, a=0.10)"
+      }
+    ],
+    "leave_one_outside_breed_out": [
+      {
+        "held_release": "Petersen",
+        "withheld_outside_breed": "Caspian",
+        "n_breed": 18,
+        "method": "Unweighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0556,
+        "breed_FAR_without_in_cal": 0.0556,
+        "target_KCI_without_in_cal": 0.4667
+      },
+      {
+        "held_release": "Petersen",
+        "withheld_outside_breed": "Caspian",
+        "n_breed": 18,
+        "method": "Weighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0556,
+        "breed_FAR_without_in_cal": 0.0556,
+        "target_KCI_without_in_cal": 0.8333
+      },
+      {
+        "held_release": "Petersen",
+        "withheld_outside_breed": "Caspian",
+        "n_breed": 18,
+        "method": "Mahalanobis LW (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0,
+        "breed_FAR_without_in_cal": 0.0,
+        "target_KCI_without_in_cal": 0.2833
+      },
+      {
+        "held_release": "Petersen",
+        "withheld_outside_breed": "Akhal-Teke",
+        "n_breed": 19,
+        "method": "Unweighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0,
+        "breed_FAR_without_in_cal": 0.0,
+        "target_KCI_without_in_cal": 0.5333
+      },
+      {
+        "held_release": "Petersen",
+        "withheld_outside_breed": "Akhal-Teke",
+        "n_breed": 19,
+        "method": "Weighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0526,
+        "breed_FAR_without_in_cal": 0.0526,
+        "target_KCI_without_in_cal": 0.8333
+      },
+      {
+        "held_release": "Petersen",
+        "withheld_outside_breed": "Akhal-Teke",
+        "n_breed": 19,
+        "method": "Mahalanobis LW (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0,
+        "breed_FAR_without_in_cal": 0.0,
+        "target_KCI_without_in_cal": 0.35
+      },
+      {
+        "held_release": "Mousavi",
+        "withheld_outside_breed": "Kurdish",
+        "n_breed": 67,
+        "method": "Unweighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0746,
+        "breed_FAR_without_in_cal": 0.1493,
+        "target_KCI_without_in_cal": 0.4375
+      },
+      {
+        "held_release": "Mousavi",
+        "withheld_outside_breed": "Kurdish",
+        "n_breed": 67,
+        "method": "Weighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0,
+        "breed_FAR_without_in_cal": 0.0,
+        "target_KCI_without_in_cal": 0.075
+      },
+      {
+        "held_release": "Mousavi",
+        "withheld_outside_breed": "Kurdish",
+        "n_breed": 67,
+        "method": "Mahalanobis LW (out-guarded)",
+        "breed_FAR_with_in_cal": 0.2388,
+        "breed_FAR_without_in_cal": 0.4925,
+        "target_KCI_without_in_cal": 0.6125
+      },
+      {
+        "held_release": "Mousavi",
+        "withheld_outside_breed": "Caspian",
+        "n_breed": 21,
+        "method": "Unweighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0,
+        "breed_FAR_without_in_cal": 0.0,
+        "target_KCI_without_in_cal": 0.4125
+      },
+      {
+        "held_release": "Mousavi",
+        "withheld_outside_breed": "Caspian",
+        "n_breed": 21,
+        "method": "Weighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0476,
+        "breed_FAR_without_in_cal": 0.0476,
+        "target_KCI_without_in_cal": 0.075
+      },
+      {
+        "held_release": "Mousavi",
+        "withheld_outside_breed": "Caspian",
+        "n_breed": 21,
+        "method": "Mahalanobis LW (out-guarded)",
+        "breed_FAR_with_in_cal": 0.1429,
+        "breed_FAR_without_in_cal": 0.1429,
+        "target_KCI_without_in_cal": 0.4375
+      },
+      {
+        "held_release": "Bazvand",
+        "withheld_outside_breed": "Kurdish",
+        "n_breed": 29,
+        "method": "Unweighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.2069,
+        "breed_FAR_without_in_cal": 0.6552,
+        "target_KCI_without_in_cal": 0.5106
+      },
+      {
+        "held_release": "Bazvand",
+        "withheld_outside_breed": "Kurdish",
+        "n_breed": 29,
+        "method": "Weighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0,
+        "breed_FAR_without_in_cal": 0.0,
+        "target_KCI_without_in_cal": 0.4468
+      },
+      {
+        "held_release": "Bazvand",
+        "withheld_outside_breed": "Kurdish",
+        "n_breed": 29,
+        "method": "Mahalanobis LW (out-guarded)",
+        "breed_FAR_with_in_cal": 0.2414,
+        "breed_FAR_without_in_cal": 0.7931,
+        "target_KCI_without_in_cal": 0.7021
+      },
+      {
+        "held_release": "Bazvand",
+        "withheld_outside_breed": "Caspian",
+        "n_breed": 35,
+        "method": "Unweighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0,
+        "breed_FAR_without_in_cal": 0.0,
+        "target_KCI_without_in_cal": 0.5106
+      },
+      {
+        "held_release": "Bazvand",
+        "withheld_outside_breed": "Caspian",
+        "n_breed": 35,
+        "method": "Weighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0,
+        "breed_FAR_without_in_cal": 0.0,
+        "target_KCI_without_in_cal": 0.4468
+      },
+      {
+        "held_release": "Bazvand",
+        "withheld_outside_breed": "Caspian",
+        "n_breed": 35,
+        "method": "Mahalanobis LW (out-guarded)",
+        "breed_FAR_with_in_cal": 0.2,
+        "breed_FAR_without_in_cal": 0.2,
+        "target_KCI_without_in_cal": 0.4894
+      },
+      {
+        "held_release": "Bazvand",
+        "withheld_outside_breed": "Akhal-Teke",
+        "n_breed": 20,
+        "method": "Unweighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0,
+        "breed_FAR_without_in_cal": 0.0,
+        "target_KCI_without_in_cal": 0.5106
+      },
+      {
+        "held_release": "Bazvand",
+        "withheld_outside_breed": "Akhal-Teke",
+        "n_breed": 20,
+        "method": "Weighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.1,
+        "breed_FAR_without_in_cal": 0.1,
+        "target_KCI_without_in_cal": 0.4468
+      },
+      {
+        "held_release": "Bazvand",
+        "withheld_outside_breed": "Akhal-Teke",
+        "n_breed": 20,
+        "method": "Mahalanobis LW (out-guarded)",
+        "breed_FAR_with_in_cal": 0.05,
+        "breed_FAR_without_in_cal": 0.05,
+        "target_KCI_without_in_cal": 0.4894
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "withheld_outside_breed": "Kurdish",
+        "n_breed": 52,
+        "method": "Unweighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.2115,
+        "breed_FAR_without_in_cal": 0.2115,
+        "target_KCI_without_in_cal": 0.1707
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "withheld_outside_breed": "Kurdish",
+        "n_breed": 52,
+        "method": "Weighted RF (out-guarded)",
+        "breed_FAR_with_in_cal": 0.0,
+        "breed_FAR_without_in_cal": 0.0,
+        "target_KCI_without_in_cal": 0.0366
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "withheld_outside_breed": "Kurdish",
+        "n_breed": 52,
+        "method": "Mahalanobis LW (out-guarded)",
+        "breed_FAR_with_in_cal": 0.2692,
+        "breed_FAR_without_in_cal": 0.4231,
+        "target_KCI_without_in_cal": 0.1829
+      }
+    ]
+  },
+  "imbalance_dose_response": [
+    {
+      "fit_arabian_n": 20,
+      "fit_tb_n": 20,
+      "arab_to_tb_ratio": 1.0,
+      "class_weighted": false,
+      "reps": 10,
+      "pooled_AUROC_med": 0.2102,
+      "pooled_AUROC_min": 0.153,
+      "pooled_AUROC_max": 0.2865,
+      "TB_vs_Kurdish_AUROC_med": 0.1993,
+      "TB_maxP_med": 0.5147,
+      "Kurdish_maxP_med": 0.5989
+    },
+    {
+      "fit_arabian_n": 20,
+      "fit_tb_n": 20,
+      "arab_to_tb_ratio": 1.0,
+      "class_weighted": true,
+      "reps": 10,
+      "pooled_AUROC_med": 0.62,
+      "pooled_AUROC_min": 0.5593,
+      "pooled_AUROC_max": 0.6714,
+      "TB_vs_Kurdish_AUROC_med": 0.7137,
+      "TB_maxP_med": 0.5717,
+      "Kurdish_maxP_med": 0.517
+    },
+    {
+      "fit_arabian_n": 40,
+      "fit_tb_n": 20,
+      "arab_to_tb_ratio": 2.0,
+      "class_weighted": false,
+      "reps": 10,
+      "pooled_AUROC_med": 0.4159,
+      "pooled_AUROC_min": 0.3641,
+      "pooled_AUROC_max": 0.5196,
+      "TB_vs_Kurdish_AUROC_med": 0.3768,
+      "TB_maxP_med": 0.4913,
+      "Kurdish_maxP_med": 0.5159
+    },
+    {
+      "fit_arabian_n": 40,
+      "fit_tb_n": 20,
+      "arab_to_tb_ratio": 2.0,
+      "class_weighted": true,
+      "reps": 10,
+      "pooled_AUROC_med": 0.7163,
+      "pooled_AUROC_min": 0.6346,
+      "pooled_AUROC_max": 0.8221,
+      "TB_vs_Kurdish_AUROC_med": 0.7866,
+      "TB_maxP_med": 0.564,
+      "Kurdish_maxP_med": 0.4926
+    },
+    {
+      "fit_arabian_n": 80,
+      "fit_tb_n": 20,
+      "arab_to_tb_ratio": 4.0,
+      "class_weighted": false,
+      "reps": 10,
+      "pooled_AUROC_med": 0.381,
+      "pooled_AUROC_min": 0.311,
+      "pooled_AUROC_max": 0.4275,
+      "TB_vs_Kurdish_AUROC_med": 0.223,
+      "TB_maxP_med": 0.4693,
+      "Kurdish_maxP_med": 0.5219
+    },
+    {
+      "fit_arabian_n": 80,
+      "fit_tb_n": 20,
+      "arab_to_tb_ratio": 4.0,
+      "class_weighted": true,
+      "reps": 10,
+      "pooled_AUROC_med": 0.7191,
+      "pooled_AUROC_min": 0.5663,
+      "pooled_AUROC_max": 0.7861,
+      "TB_vs_Kurdish_AUROC_med": 0.7396,
+      "TB_maxP_med": 0.5515,
+      "Kurdish_maxP_med": 0.4942
+    },
+    {
+      "fit_arabian_n": 131,
+      "fit_tb_n": 20,
+      "arab_to_tb_ratio": 6.55,
+      "class_weighted": false,
+      "reps": 1,
+      "pooled_AUROC_med": 0.276,
+      "pooled_AUROC_min": 0.276,
+      "pooled_AUROC_max": 0.276,
+      "TB_vs_Kurdish_AUROC_med": 0.0531,
+      "TB_maxP_med": 0.4253,
+      "Kurdish_maxP_med": 0.5773
+    },
+    {
+      "fit_arabian_n": 131,
+      "fit_tb_n": 20,
+      "arab_to_tb_ratio": 6.55,
+      "class_weighted": true,
+      "reps": 1,
+      "pooled_AUROC_med": 0.7345,
+      "pooled_AUROC_min": 0.7345,
+      "pooled_AUROC_max": 0.7345,
+      "TB_vs_Kurdish_AUROC_med": 0.7125,
+      "TB_maxP_med": 0.5508,
+      "Kurdish_maxP_med": 0.4992
+    }
+  ],
+  "snp_turnover_null": [
+    {
+      "held_release": "Petersen",
+      "fit_n": 204,
+      "subsample_80pct_top500_retention_med": 0.713,
+      "subsample_80pct_range": [
+        0.668,
+        0.75
+      ],
+      "bootstrap_matched_n_top500_retention_med": 0.523,
+      "bootstrap_matched_n_range": [
+        0.434,
+        0.56
+      ]
+    },
+    {
+      "held_release": "Mousavi",
+      "fit_n": 210,
+      "subsample_80pct_top500_retention_med": 0.714,
+      "subsample_80pct_range": [
+        0.684,
+        0.734
+      ],
+      "bootstrap_matched_n_top500_retention_med": 0.505,
+      "bootstrap_matched_n_range": [
+        0.482,
+        0.536
+      ]
+    }
+  ],
+  "layer2_missingness_curve": [
+    {
+      "held_release": "Mousavi",
+      "dropped_panel_fraction": 0.0,
+      "retained_loci": 192,
+      "forced_acc_med": 0.975,
+      "KCI_ungated_med": 0.4125,
+      "FAR_ungated_med": 0.1023,
+      "OOD_AUROC_med": 0.6805
+    },
+    {
+      "held_release": "Mousavi",
+      "dropped_panel_fraction": 0.1,
+      "retained_loci": 173,
+      "forced_acc_med": 0.8875,
+      "KCI_ungated_med": 0.4625,
+      "FAR_ungated_med": 0.1477,
+      "OOD_AUROC_med": 0.6613
+    },
+    {
+      "held_release": "Mousavi",
+      "dropped_panel_fraction": 0.2,
+      "retained_loci": 154,
+      "forced_acc_med": 0.9,
+      "KCI_ungated_med": 0.475,
+      "FAR_ungated_med": 0.1705,
+      "OOD_AUROC_med": 0.6276
+    },
+    {
+      "held_release": "Mousavi",
+      "dropped_panel_fraction": 0.3,
+      "retained_loci": 134,
+      "forced_acc_med": 0.875,
+      "KCI_ungated_med": 0.4625,
+      "FAR_ungated_med": 0.1932,
+      "OOD_AUROC_med": 0.6423
+    },
+    {
+      "held_release": "Mousavi",
+      "dropped_panel_fraction": 0.4,
+      "retained_loci": 115,
+      "forced_acc_med": 0.8625,
+      "KCI_ungated_med": 0.5125,
+      "FAR_ungated_med": 0.2386,
+      "OOD_AUROC_med": 0.6092
+    },
+    {
+      "held_release": "Mousavi",
+      "dropped_panel_fraction": 0.5,
+      "retained_loci": 96,
+      "forced_acc_med": 0.725,
+      "KCI_ungated_med": 0.5875,
+      "FAR_ungated_med": 0.3636,
+      "OOD_AUROC_med": 0.62
+    },
+    {
+      "held_release": "Sadeghi",
+      "dropped_panel_fraction": 0.0,
+      "retained_loci": 192,
+      "forced_acc_med": 0.9634,
+      "KCI_ungated_med": 0.5854,
+      "FAR_ungated_med": 0.0,
+      "OOD_AUROC_med": 0.8877
+    },
+    {
+      "held_release": "Sadeghi",
+      "dropped_panel_fraction": 0.1,
+      "retained_loci": 173,
+      "forced_acc_med": 0.9512,
+      "KCI_ungated_med": 0.6585,
+      "FAR_ungated_med": 0.0,
+      "OOD_AUROC_med": 0.8691
+    },
+    {
+      "held_release": "Sadeghi",
+      "dropped_panel_fraction": 0.2,
+      "retained_loci": 154,
+      "forced_acc_med": 0.9634,
+      "KCI_ungated_med": 0.6707,
+      "FAR_ungated_med": 0.0,
+      "OOD_AUROC_med": 0.8691
+    },
+    {
+      "held_release": "Sadeghi",
+      "dropped_panel_fraction": 0.3,
+      "retained_loci": 134,
+      "forced_acc_med": 0.939,
+      "KCI_ungated_med": 0.7073,
+      "FAR_ungated_med": 0.1579,
+      "OOD_AUROC_med": 0.8556
+    },
+    {
+      "held_release": "Sadeghi",
+      "dropped_panel_fraction": 0.4,
+      "retained_loci": 115,
+      "forced_acc_med": 0.9146,
+      "KCI_ungated_med": 0.622,
+      "FAR_ungated_med": 0.0,
+      "OOD_AUROC_med": 0.8633
+    },
+    {
+      "held_release": "Sadeghi",
+      "dropped_panel_fraction": 0.5,
+      "retained_loci": 96,
+      "forced_acc_med": 0.8902,
+      "KCI_ungated_med": 0.7317,
+      "FAR_ungated_med": 0.2105,
+      "OOD_AUROC_med": 0.8273
+    }
+  ],
+  "end_to_end_and_abc214": {
+    "end_to_end_control": [
+      {
+        "intake_release": "Mousavi",
+        "pipeline": "Monolithic (name-dedup, closed-set 192-SNP RF)",
+        "leaked_duplicate_records_in_fit": 286,
+        "leaked_relative_records_in_fit": 626,
+        "known": 80,
+        "outside": 88,
+        "target_correct_issued": 80,
+        "target_wrong_issued": 0,
+        "outside_false_accept": 88,
+        "total_silent_errors": 88,
+        "silent_error_rate": 0.5238,
+        "silent_error_ci95": [
+          0.3756,
+          0.6882
+        ]
+      },
+      {
+        "intake_release": "Mousavi",
+        "pipeline": "Decoupled (genotype/kinship-dedup, weighted 500-FST RF + referral)",
+        "leaked_duplicate_records_in_fit": 0,
+        "leaked_relative_records_in_fit": 0,
+        "known": 80,
+        "outside": 88,
+        "target_correct_issued": 6,
+        "target_wrong_issued": 0,
+        "outside_false_accept": 1,
+        "total_silent_errors": 1,
+        "silent_error_rate": 0.006,
+        "silent_error_ci95": [
+          0.0,
+          0.0252
+        ]
+      },
+      {
+        "intake_release": "Sadeghi",
+        "pipeline": "Monolithic (name-dedup, closed-set 192-SNP RF)",
+        "leaked_duplicate_records_in_fit": 71,
+        "leaked_relative_records_in_fit": 693,
+        "known": 82,
+        "outside": 19,
+        "target_correct_issued": 81,
+        "target_wrong_issued": 1,
+        "outside_false_accept": 19,
+        "total_silent_errors": 20,
+        "silent_error_rate": 0.198,
+        "silent_error_ci95": [
+          0.13,
+          0.3462
+        ]
+      },
+      {
+        "intake_release": "Sadeghi",
+        "pipeline": "Decoupled (genotype/kinship-dedup, weighted 500-FST RF + referral)",
+        "leaked_duplicate_records_in_fit": 0,
+        "leaked_relative_records_in_fit": 0,
+        "known": 82,
+        "outside": 19,
+        "target_correct_issued": 4,
+        "target_wrong_issued": 0,
+        "outside_false_accept": 1,
+        "total_silent_errors": 1,
+        "silent_error_rate": 0.0099,
+        "silent_error_ci95": [
+          0.0,
+          0.0462
+        ]
+      },
+      {
+        "intake_release": "Yousefi-Mashouf",
+        "pipeline": "Monolithic (name-dedup, closed-set 192-SNP RF)",
+        "leaked_duplicate_records_in_fit": 35,
+        "leaked_relative_records_in_fit": 428,
+        "known": 82,
+        "outside": 52,
+        "target_correct_issued": 64,
+        "target_wrong_issued": 18,
+        "outside_false_accept": 52,
+        "total_silent_errors": 70,
+        "silent_error_rate": 0.5224,
+        "silent_error_ci95": [
+          0.416,
+          0.603
+        ]
+      },
+      {
+        "intake_release": "Yousefi-Mashouf",
+        "pipeline": "Decoupled (genotype/kinship-dedup, weighted 500-FST RF + referral)",
+        "leaked_duplicate_records_in_fit": 0,
+        "leaked_relative_records_in_fit": 0,
+        "known": 82,
+        "outside": 52,
+        "target_correct_issued": 3,
+        "target_wrong_issued": 0,
+        "outside_false_accept": 0,
+        "total_silent_errors": 0,
+        "silent_error_rate": 0.0,
+        "silent_error_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "abc_214_undocumented_intake": {
+      "n_undocumented_records": 214,
+      "distinct_individuals": 214,
+      "matched_to_labelled_archive_horse": 0,
+      "pass_85pct_call_gate": 214,
+      "mean_500FST_call_rate": 0.99564,
+      "fit_n_targets": 652,
+      "cal_n_targets": 337,
+      "cal_n_outside": 391,
+      "monolithic_forced_calls": {
+        "Arabian": 0,
+        "Thoroughbred": 206,
+        "Turkmen": 8
+      },
+      "decoupled_outguarded_issued": 5,
+      "decoupled_outguarded_referred": 209,
+      "decoupled_outguarded_by_breed": {
+        "Arabian": 0,
+        "Thoroughbred": 5,
+        "Turkmen": 0
+      },
+      "mondrian_a10_singleton": 135,
+      "mondrian_a10_multiset_ambiguous": 0,
+      "mondrian_a10_empty_outside_like": 79
+    }
+  }
+}
