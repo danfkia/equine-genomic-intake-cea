@@ -1,0 +1,34 @@
+{
+  "ABC_has_unresolved_label": 214,
+  "active_labelled_records": 2536,
+  "all_allele_pair_compatible": 22005,
+  "chip_records_scanned": 2759,
+  "conflict_components": 2,
+  "cross_source_pairs": 572,
+  "distinct_labelled_individuals": 2089,
+  "distinct_primary_components": 1254,
+  "duplicate_pairs": 575,
+  "global_shared_markers": 15900,
+  "kinship_markers": 6417,
+  "raw_records": 2767,
+  "replicated_flagged_markers": 0,
+  "scanned_even_markers": 2752,
+  "scanned_odd_markers": 3665,
+  "structural_callability_removed": 6105,
+  "abc_raw_records": 1015,
+  "abc_input_markers": 60863,
+  "abc_eligible_labelled_records": 797,
+  "abc_distinct_eligible_horses": 794,
+  "abc_distinct_eligible_horses_shared_with_other_files": 239,
+  "abc_exclusion_reasons": {
+    "undocumented_breed": 214,
+    "cross_source_label_conflict": 2,
+    "call_rate_below_85_percent": 2
+  },
+  "abc_collection_provenance_from_these_files": "unverified",
+  "abc_genotype_hashes": {
+    ".bed": "b5d6ba21f1e4bf35bbf8ce2af2cd2446fabca1518440f19b4a8eeef5cfcca805",
+    ".bim": "88275662ae7a5e222a75e743e2669e3aaad9d553089565fafa53cc8b98d7bb2b",
+    ".fam": "fcbd1edd9eda03edb55e95e80e80164ef2859edffa4e4aa49ccd1eab2f994881"
+  }
+}

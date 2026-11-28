@@ -1,0 +1,15 @@
+source,rule,horses,genomic_shared,shared_flagged_by_name,shared_without_name_flag,shared_label_points_to_correct_horse,unshared_with_name_flag,horses_flagged_to_other_identity
+ABC,exact,794,239,136,103,136,0,0
+ABC,casefold_alphanumeric,794,239,136,103,136,10,10
+Bazvand,exact,152,151,63,88,62,0,1
+Bazvand,casefold_alphanumeric,152,151,82,69,81,0,1
+Cosgrove,exact,389,2,0,2,0,0,0
+Cosgrove,casefold_alphanumeric,389,2,0,2,0,0,0
+Mousavi,exact,168,168,0,168,0,0,0
+Mousavi,casefold_alphanumeric,168,168,0,168,0,0,0
+Petersen,exact,795,82,23,59,23,1,1
+Petersen,casefold_alphanumeric,795,82,42,40,42,11,11
+Sadeghi,exact,101,101,97,4,97,0,0
+Sadeghi,casefold_alphanumeric,101,101,97,4,97,0,0
+Yousefi-Mashouf,exact,134,24,0,24,0,0,0
+Yousefi-Mashouf,casefold_alphanumeric,134,24,0,24,0,0,0

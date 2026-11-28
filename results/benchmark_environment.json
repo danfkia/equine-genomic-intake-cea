@@ -1,0 +1,47 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "threads": 1,
+  "cpu_count": 20,
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "numba": "0.63.1",
+    "llvmlite": "0.46.0",
+    "faiss-cpu": "1.13.2",
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "libraries": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "programs_sha256": {
+    "audit_cli.py": "a626215b8b28d969876fc0fe156cd3a558b16c56e4f3acb72524e0bf82a634cf",
+    "map_engine.py": "7d2f196a340ec6c33566e36ff84f1a370486125c8e33e6591d84245f3c38c751",
+    "packed_match.py": "58a5250baf92caccc946abe0ff5d695acecee77abd800ee870101b120d19e592",
+    "panel_io.py": "7f57068d58d9eb62815a63bc53b40869a7ee018a588e94821ee9219e8332f699",
+    "prepare_challenges.py": "43b8572f9cc5d1ef0b527f3af61fd429a1fd5a9023a5c95c7f103b4089724f48",
+    "run_benchmark.py": "386b9f391c22ad0a463083110d22d8205fb6a1706611bd3d86617eb35ea3c108"
+  },
+  "order_seed": 61031,
+  "timer": "Pre-read submitted files, isolated processes, fsync reports; warm OS input cache"
+}

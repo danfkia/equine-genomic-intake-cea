@@ -1,0 +1,17 @@
+# Never commit raw genotypes, caches, or restricted data
+*.bed
+*.bim
+*.fam
+*.ped
+*.map
+*.vcf
+*.vcf.gz
+*.raw
+*.npy
+*.npz
+*.pkl
+*.zip
+*.7z
+__pycache__/
+*.pyc
+.DS_Store

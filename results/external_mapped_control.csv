@@ -1,0 +1,13 @@
+panel,method,group,loci_before_spacing,loci_used_in_identity_test,query_horses,expected_link,unexpected_link,referred,withheld_mate_linked,alternative_references_per_omitted_query,within_pair_dosage_concordance_min,within_pair_dosage_concordance_median,within_pair_dosage_concordance_max,within_pair_het_status_disagreement_min,within_pair_het_status_disagreement_median,within_pair_het_status_disagreement_max
+all_published_autosomes,archived_parity_2pct,all,602131,21421,13,0,0,13,0,12,0.8781341,0.9265895,0.9536872,0.04316363,0.06553344,0.1074324
+all_published_autosomes,archived_parity_2pct,Franches-Montagnes,602131,21421,5,0,0,5,0,12,0.8781341,0.9432255,0.9536872,0.04316363,0.05276978,0.1074324
+all_published_autosomes,archived_parity_2pct,Lusitano,602131,21421,8,0,0,8,0,12,0.8851973,0.9152106,0.953066,0.04387786,0.07552598,0.101863
+all_published_autosomes,PLINK2_KING_duplicate,all,602131,21421,13,8,0,5,0,12,0.8781341,0.9265895,0.9536872,0.04316363,0.06553344,0.1074324
+all_published_autosomes,PLINK2_KING_duplicate,Franches-Montagnes,602131,21421,5,4,0,1,0,12,0.8781341,0.9432255,0.9536872,0.04316363,0.05276978,0.1074324
+all_published_autosomes,PLINK2_KING_duplicate,Lusitano,602131,21421,8,4,0,4,0,12,0.8851973,0.9152106,0.953066,0.04387786,0.07552598,0.101863
+exclude_published_unreliable,archived_parity_2pct,all,498317,21203,13,0,0,13,0,12,0.9255103,0.9638003,0.9797136,0.01966864,0.03485366,0.07147954
+exclude_published_unreliable,archived_parity_2pct,Franches-Montagnes,498317,21203,5,0,0,5,0,12,0.9255103,0.9740931,0.9797136,0.01966864,0.02514112,0.07147954
+exclude_published_unreliable,archived_parity_2pct,Lusitano,498317,21203,8,0,0,8,0,12,0.9299217,0.9544014,0.9775643,0.02181315,0.04389694,0.06718988
+exclude_published_unreliable,PLINK2_KING_duplicate,all,498317,21203,13,13,0,0,0,12,0.9255103,0.9638003,0.9797136,0.01966864,0.03485366,0.07147954
+exclude_published_unreliable,PLINK2_KING_duplicate,Franches-Montagnes,498317,21203,5,5,0,0,0,12,0.9255103,0.9740931,0.9797136,0.01966864,0.02514112,0.07147954
+exclude_published_unreliable,PLINK2_KING_duplicate,Lusitano,498317,21203,8,8,0,0,0,12,0.9299217,0.9544014,0.9775643,0.02181315,0.04389694,0.06718988

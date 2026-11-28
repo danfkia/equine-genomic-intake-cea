@@ -1,0 +1,9 @@
+held,rule,breed,genotype_distinct_in_other_sources,would_remain_after_name_check,of_these_shared_with_ABC,remain_after_genotype_duplicate_exclusion
+ABC,exact,Arabian,489,418,1,417
+ABC,exact,Thoroughbred,109,109,0,109
+ABC,exact,Turkmen,39,9,9,0
+ABC,exact,outside,897,862,93,769
+ABC,casefold_alphanumeric,Arabian,489,418,1,417
+ABC,casefold_alphanumeric,Thoroughbred,109,109,0,109
+ABC,casefold_alphanumeric,Turkmen,39,9,9,0
+ABC,casefold_alphanumeric,outside,897,852,93,769

@@ -1,0 +1,25 @@
+source,seed,policy,method,eligible,known,outside,correct_issued,wrong_breed_issued,known_referred,outside_accepted,outside_rejected,referred,wrong_issued,reviews_avoided,break_even_error_cost,break_even_status,error_cost,policy_cost,net_reviews_saved,net_reviews_per_100
+Mousavi,0,fixed,oracle,123,59,64,23,0,36,11,53,89,11,34,3.0909091,finite,5,144,-21,-17.073171
+Mousavi,0,fixed,packed,123,59,64,0,0,59,0,64,123,0,0,,identical to refer-all at every cost,5,123,0,0
+Mousavi,0,map-supported,oracle,123,59,64,18,0,41,5,59,100,5,23,4.6,finite,5,125,-2,-1.6260163
+Mousavi,0,map-supported,packed,123,59,64,18,0,41,5,59,100,5,23,4.6,finite,5,125,-2,-1.6260163
+Mousavi,1,fixed,oracle,123,59,64,16,0,43,6,58,101,6,22,3.6666667,finite,5,131,-8,-6.504065
+Mousavi,1,fixed,packed,123,59,64,0,0,59,0,64,123,0,0,,identical to refer-all at every cost,5,123,0,0
+Mousavi,1,map-supported,oracle,123,59,64,15,0,44,7,57,101,7,22,3.1428571,finite,5,136,-13,-10.569106
+Mousavi,1,map-supported,packed,123,59,64,15,0,44,7,57,101,7,22,3.1428571,finite,5,136,-13,-10.569106
+Mousavi,2,fixed,oracle,123,59,64,23,0,36,6,58,94,6,29,4.8333333,finite,5,124,-1,-0.81300813
+Mousavi,2,fixed,packed,123,59,64,0,0,59,0,64,123,0,0,,identical to refer-all at every cost,5,123,0,0
+Mousavi,2,map-supported,oracle,123,59,64,21,0,38,17,47,85,17,38,2.2352941,finite,5,170,-47,-38.211382
+Mousavi,2,map-supported,packed,123,59,64,21,0,38,17,47,85,17,38,2.2352941,finite,5,170,-47,-38.211382
+Sadeghi,0,fixed,oracle,56,44,12,21,0,23,1,11,34,1,22,22,finite,5,39,17,30.357143
+Sadeghi,0,fixed,packed,56,44,12,0,0,44,0,12,56,0,0,,identical to refer-all at every cost,5,56,0,0
+Sadeghi,0,map-supported,oracle,56,44,12,19,0,25,3,9,34,3,22,7.3333333,finite,5,49,7,12.5
+Sadeghi,0,map-supported,packed,56,44,12,19,0,25,3,9,34,3,22,7.3333333,finite,5,49,7,12.5
+Sadeghi,1,fixed,oracle,56,44,12,7,0,37,0,12,49,0,7,,observed gain at all finite costs,5,49,7,12.5
+Sadeghi,1,fixed,packed,56,44,12,0,0,44,0,12,56,0,0,,identical to refer-all at every cost,5,56,0,0
+Sadeghi,1,map-supported,oracle,56,44,12,27,0,17,1,11,28,1,28,28,finite,5,33,23,41.071429
+Sadeghi,1,map-supported,packed,56,44,12,27,0,17,1,11,28,1,28,28,finite,5,33,23,41.071429
+Sadeghi,2,fixed,oracle,56,44,12,18,0,26,0,12,38,0,18,,observed gain at all finite costs,5,38,18,32.142857
+Sadeghi,2,fixed,packed,56,44,12,0,0,44,0,12,56,0,0,,identical to refer-all at every cost,5,56,0,0
+Sadeghi,2,map-supported,oracle,56,44,12,22,1,21,0,12,33,1,23,23,finite,5,38,18,32.142857
+Sadeghi,2,map-supported,packed,56,44,12,22,1,21,0,12,33,1,23,23,finite,5,38,18,32.142857

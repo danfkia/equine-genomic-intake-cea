@@ -1,0 +1,4419 @@
+{
+  "host_specs": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "platform_processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpus": 20,
+    "installed_ram_gib": 31.73,
+    "llvm_version": "22.1.0",
+    "cpu_marketing_name": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "matches_archived_cpu_id": true,
+    "matches_archived_cpu_count": true,
+    "matches_archived_os": true
+  },
+  "prepared_table1_sizes": [],
+  "marker_file_inspection": [
+    {
+      "release": "Turkmen_Deposit_PED",
+      "n_markers_from_ped": 65157
+    }
+  ],
+  "openset_audit": {
+    "locked_cutoffs": [
+      {
+        "held_release": "Cosgrove",
+        "policy": "fixed_192_RF",
+        "selector": "In",
+        "SNPs": 192,
+        "model": "RF",
+        "evidence": "confidence",
+        "reference_limit": 0.547396,
+        "outside_limit": 0.311849,
+        "effective_cutoff": 0.311849
+      },
+      {
+        "held_release": "Cosgrove",
+        "policy": "dev_selected",
+        "selector": "Random",
+        "SNPs": 1000,
+        "model": "Frequency",
+        "evidence": "conjunction",
+        "reference_limit": 1.937861,
+        "outside_limit": 0.297262,
+        "effective_cutoff": 0.297262
+      },
+      {
+        "held_release": "Petersen",
+        "policy": "fixed_192_RF",
+        "selector": "In",
+        "SNPs": 192,
+        "model": "RF",
+        "evidence": "confidence",
+        "reference_limit": 0.580208,
+        "outside_limit": 0.290234,
+        "effective_cutoff": 0.290234
+      },
+      {
+        "held_release": "Petersen",
+        "policy": "dev_selected",
+        "selector": "Consensus",
+        "SNPs": 2000,
+        "model": "RF",
+        "evidence": "conjunction",
+        "reference_limit": 3.846728,
+        "outside_limit": 0.227577,
+        "effective_cutoff": 0.227577
+      },
+      {
+        "held_release": "Sadeghi",
+        "policy": "fixed_192_RF",
+        "selector": "In",
+        "SNPs": 192,
+        "model": "RF",
+        "evidence": "confidence",
+        "reference_limit": 0.611198,
+        "outside_limit": 0.415439,
+        "effective_cutoff": 0.415439
+      },
+      {
+        "held_release": "Sadeghi",
+        "policy": "dev_selected",
+        "selector": "FST",
+        "SNPs": 2000,
+        "model": "RF",
+        "evidence": "confidence",
+        "reference_limit": 0.602474,
+        "outside_limit": 0.427344,
+        "effective_cutoff": 0.427344
+      },
+      {
+        "held_release": "Mousavi",
+        "policy": "fixed_192_RF",
+        "selector": "In",
+        "SNPs": 192,
+        "model": "RF",
+        "evidence": "confidence",
+        "reference_limit": 0.588672,
+        "outside_limit": 0.379148,
+        "effective_cutoff": 0.379148
+      },
+      {
+        "held_release": "Mousavi",
+        "policy": "dev_selected",
+        "selector": "FST",
+        "SNPs": 1000,
+        "model": "RF",
+        "evidence": "confidence",
+        "reference_limit": 0.589323,
+        "outside_limit": 0.402734,
+        "effective_cutoff": 0.402734
+      },
+      {
+        "held_release": "Bazvand",
+        "policy": "fixed_192_RF",
+        "selector": "In",
+        "SNPs": 192,
+        "model": "RF",
+        "evidence": "confidence",
+        "reference_limit": 0.578255,
+        "outside_limit": 0.374479,
+        "effective_cutoff": 0.374479
+      },
+      {
+        "held_release": "Bazvand",
+        "policy": "dev_selected",
+        "selector": "In",
+        "SNPs": 2000,
+        "model": "RF",
+        "evidence": "confidence",
+        "reference_limit": 0.602865,
+        "outside_limit": 0.454427,
+        "effective_cutoff": 0.454427
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "policy": "fixed_192_RF",
+        "selector": "In",
+        "SNPs": 192,
+        "model": "RF",
+        "evidence": "confidence",
+        "reference_limit": 0.54535,
+        "outside_limit": 0.292969,
+        "effective_cutoff": 0.292969
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "policy": "dev_selected",
+        "selector": "FST",
+        "SNPs": 500,
+        "model": "RF",
+        "evidence": "confidence",
+        "reference_limit": 0.552028,
+        "outside_limit": 0.342429,
+        "effective_cutoff": 0.342429
+      }
+    ],
+    "per_breed_diag_FST500": [
+      {
+        "held_release": "Cosgrove",
+        "population": "Arabian",
+        "n": 370,
+        "mean_call_rate": 0.99399,
+        "mean_het_rate": 0.3399,
+        "unw_RF_maxP_med": 0.6131,
+        "bal_RF_maxP_med": 0.6294,
+        "bal_Ridge_maxP_med": 0.9957,
+        "min_dist_med": 1.0495,
+        "max_HWE_LL_med": -0.8438
+      },
+      {
+        "held_release": "Cosgrove",
+        "population": "Standardbred",
+        "n": 2,
+        "mean_call_rate": 0.998,
+        "mean_het_rate": 0.4198,
+        "unw_RF_maxP_med": 0.4896,
+        "bal_RF_maxP_med": 0.4572,
+        "bal_Ridge_maxP_med": 0.9319,
+        "min_dist_med": 1.1687,
+        "max_HWE_LL_med": -1.0093
+      },
+      {
+        "held_release": "Cosgrove",
+        "population": "Thoroughbred",
+        "n": 17,
+        "mean_call_rate": 0.99753,
+        "mean_het_rate": 0.3984,
+        "unw_RF_maxP_med": 0.6536,
+        "bal_RF_maxP_med": 0.6543,
+        "bal_Ridge_maxP_med": 0.9963,
+        "min_dist_med": 1.0783,
+        "max_HWE_LL_med": -0.9446
+      },
+      {
+        "held_release": "Petersen",
+        "population": "Akhal-Teke",
+        "n": 19,
+        "mean_call_rate": 0.97674,
+        "mean_het_rate": 0.3687,
+        "unw_RF_maxP_med": 0.5046,
+        "bal_RF_maxP_med": 0.5535,
+        "bal_Ridge_maxP_med": 0.9982,
+        "min_dist_med": 1.0566,
+        "max_HWE_LL_med": -0.9235
+      },
+      {
+        "held_release": "Petersen",
+        "population": "Arabian",
+        "n": 24,
+        "mean_call_rate": 0.99967,
+        "mean_het_rate": 0.3266,
+        "unw_RF_maxP_med": 0.8234,
+        "bal_RF_maxP_med": 0.7152,
+        "bal_Ridge_maxP_med": 0.9994,
+        "min_dist_med": 1.0216,
+        "max_HWE_LL_med": -0.8066
+      },
+      {
+        "held_release": "Petersen",
+        "population": "Caspian",
+        "n": 18,
+        "mean_call_rate": 0.98567,
+        "mean_het_rate": 0.3952,
+        "unw_RF_maxP_med": 0.4893,
+        "bal_RF_maxP_med": 0.5598,
+        "bal_Ridge_maxP_med": 0.9965,
+        "min_dist_med": 1.0386,
+        "max_HWE_LL_med": -0.9091
+      },
+      {
+        "held_release": "Petersen",
+        "population": "Mongolian",
+        "n": 19,
+        "mean_call_rate": 0.99968,
+        "mean_het_rate": 0.3613,
+        "unw_RF_maxP_med": 0.5754,
+        "bal_RF_maxP_med": 0.6402,
+        "bal_Ridge_maxP_med": 0.9999,
+        "min_dist_med": 1.0456,
+        "max_HWE_LL_med": -0.9023
+      },
+      {
+        "held_release": "Petersen",
+        "population": "Thoroughbred",
+        "n": 36,
+        "mean_call_rate": 0.99933,
+        "mean_het_rate": 0.4289,
+        "unw_RF_maxP_med": 0.6101,
+        "bal_RF_maxP_med": 0.6476,
+        "bal_Ridge_maxP_med": 0.9983,
+        "min_dist_med": 1.0499,
+        "max_HWE_LL_med": -0.9305
+      },
+      {
+        "held_release": "Petersen",
+        "population": "Tuva",
+        "n": 15,
+        "mean_call_rate": 0.99547,
+        "mean_het_rate": 0.376,
+        "unw_RF_maxP_med": 0.5095,
+        "bal_RF_maxP_med": 0.5933,
+        "bal_Ridge_maxP_med": 0.9993,
+        "min_dist_med": 1.0582,
+        "max_HWE_LL_med": -0.9107
+      },
+      {
+        "held_release": "Sadeghi",
+        "population": "Arabian",
+        "n": 71,
+        "mean_call_rate": 0.99899,
+        "mean_het_rate": 0.356,
+        "unw_RF_maxP_med": 0.6225,
+        "bal_RF_maxP_med": 0.5296,
+        "bal_Ridge_maxP_med": 0.9365,
+        "min_dist_med": 1.0753,
+        "max_HWE_LL_med": -0.9098
+      },
+      {
+        "held_release": "Sadeghi",
+        "population": "Caspian",
+        "n": 7,
+        "mean_call_rate": 0.99829,
+        "mean_het_rate": 0.3612,
+        "unw_RF_maxP_med": 0.5129,
+        "bal_RF_maxP_med": 0.5562,
+        "bal_Ridge_maxP_med": 0.9987,
+        "min_dist_med": 1.0449,
+        "max_HWE_LL_med": -0.9027
+      },
+      {
+        "held_release": "Sadeghi",
+        "population": "Dareshouri",
+        "n": 5,
+        "mean_call_rate": 0.9996,
+        "mean_het_rate": 0.3946,
+        "unw_RF_maxP_med": 0.4526,
+        "bal_RF_maxP_med": 0.4483,
+        "bal_Ridge_maxP_med": 0.9626,
+        "min_dist_med": 1.0499,
+        "max_HWE_LL_med": -0.9139
+      },
+      {
+        "held_release": "Sadeghi",
+        "population": "Kurdish",
+        "n": 7,
+        "mean_call_rate": 0.99914,
+        "mean_het_rate": 0.3866,
+        "unw_RF_maxP_med": 0.4629,
+        "bal_RF_maxP_med": 0.4591,
+        "bal_Ridge_maxP_med": 0.8478,
+        "min_dist_med": 1.0531,
+        "max_HWE_LL_med": -0.928
+      },
+      {
+        "held_release": "Sadeghi",
+        "population": "Turkmen",
+        "n": 11,
+        "mean_call_rate": 0.99909,
+        "mean_het_rate": 0.3918,
+        "unw_RF_maxP_med": 0.4997,
+        "bal_RF_maxP_med": 0.5799,
+        "bal_Ridge_maxP_med": 0.9973,
+        "min_dist_med": 1.0423,
+        "max_HWE_LL_med": -0.9117
+      },
+      {
+        "held_release": "Mousavi",
+        "population": "Arabian",
+        "n": 52,
+        "mean_call_rate": 1.0,
+        "mean_het_rate": 0.3586,
+        "unw_RF_maxP_med": 0.6402,
+        "bal_RF_maxP_med": 0.5372,
+        "bal_Ridge_maxP_med": 0.9281,
+        "min_dist_med": 1.0587,
+        "max_HWE_LL_med": -0.8977
+      },
+      {
+        "held_release": "Mousavi",
+        "population": "Caspian",
+        "n": 21,
+        "mean_call_rate": 1.0,
+        "mean_het_rate": 0.3722,
+        "unw_RF_maxP_med": 0.468,
+        "bal_RF_maxP_med": 0.5626,
+        "bal_Ridge_maxP_med": 0.9964,
+        "min_dist_med": 1.0419,
+        "max_HWE_LL_med": -0.9229
+      },
+      {
+        "held_release": "Mousavi",
+        "population": "Kurdish",
+        "n": 67,
+        "mean_call_rate": 1.0,
+        "mean_het_rate": 0.3806,
+        "unw_RF_maxP_med": 0.5221,
+        "bal_RF_maxP_med": 0.4682,
+        "bal_Ridge_maxP_med": 0.7302,
+        "min_dist_med": 1.0314,
+        "max_HWE_LL_med": -0.9022
+      },
+      {
+        "held_release": "Mousavi",
+        "population": "Turkmen",
+        "n": 28,
+        "mean_call_rate": 1.0,
+        "mean_het_rate": 0.3951,
+        "unw_RF_maxP_med": 0.4689,
+        "bal_RF_maxP_med": 0.5687,
+        "bal_Ridge_maxP_med": 0.9989,
+        "min_dist_med": 1.0195,
+        "max_HWE_LL_med": -0.9019
+      },
+      {
+        "held_release": "Bazvand",
+        "population": "Akhal-Teke",
+        "n": 20,
+        "mean_call_rate": 0.9803,
+        "mean_het_rate": 0.3738,
+        "unw_RF_maxP_med": 0.4757,
+        "bal_RF_maxP_med": 0.5569,
+        "bal_Ridge_maxP_med": 0.9957,
+        "min_dist_med": 1.0704,
+        "max_HWE_LL_med": -0.9224
+      },
+      {
+        "held_release": "Bazvand",
+        "population": "Arabian",
+        "n": 24,
+        "mean_call_rate": 0.99958,
+        "mean_het_rate": 0.3376,
+        "unw_RF_maxP_med": 0.8097,
+        "bal_RF_maxP_med": 0.705,
+        "bal_Ridge_maxP_med": 0.9987,
+        "min_dist_med": 1.0058,
+        "max_HWE_LL_med": -0.8099
+      },
+      {
+        "held_release": "Bazvand",
+        "population": "Caspian",
+        "n": 35,
+        "mean_call_rate": 0.97657,
+        "mean_het_rate": 0.3737,
+        "unw_RF_maxP_med": 0.4448,
+        "bal_RF_maxP_med": 0.5244,
+        "bal_Ridge_maxP_med": 0.9908,
+        "min_dist_med": 1.0593,
+        "max_HWE_LL_med": -0.9144
+      },
+      {
+        "held_release": "Bazvand",
+        "population": "Fell",
+        "n": 21,
+        "mean_call_rate": 0.99724,
+        "mean_het_rate": 0.3312,
+        "unw_RF_maxP_med": 0.4747,
+        "bal_RF_maxP_med": 0.5522,
+        "bal_Ridge_maxP_med": 0.999,
+        "min_dist_med": 1.1084,
+        "max_HWE_LL_med": -0.9414
+      },
+      {
+        "held_release": "Bazvand",
+        "population": "Kurdish",
+        "n": 29,
+        "mean_call_rate": 0.99386,
+        "mean_het_rate": 0.3869,
+        "unw_RF_maxP_med": 0.5781,
+        "bal_RF_maxP_med": 0.4892,
+        "bal_Ridge_maxP_med": 0.8411,
+        "min_dist_med": 1.0351,
+        "max_HWE_LL_med": -0.8948
+      },
+      {
+        "held_release": "Bazvand",
+        "population": "Turkmen",
+        "n": 23,
+        "mean_call_rate": 0.99513,
+        "mean_het_rate": 0.3886,
+        "unw_RF_maxP_med": 0.4424,
+        "bal_RF_maxP_med": 0.5506,
+        "bal_Ridge_maxP_med": 0.9935,
+        "min_dist_med": 1.0401,
+        "max_HWE_LL_med": -0.9067
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "population": "Arabian",
+        "n": 24,
+        "mean_call_rate": 0.9945,
+        "mean_het_rate": 0.351,
+        "unw_RF_maxP_med": 0.6623,
+        "bal_RF_maxP_med": 0.5561,
+        "bal_Ridge_maxP_med": 0.9729,
+        "min_dist_med": 1.0765,
+        "max_HWE_LL_med": -0.8865
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "population": "Kurdish",
+        "n": 52,
+        "mean_call_rate": 0.99808,
+        "mean_het_rate": 0.3721,
+        "unw_RF_maxP_med": 0.5775,
+        "bal_RF_maxP_med": 0.502,
+        "bal_Ridge_maxP_med": 0.754,
+        "min_dist_med": 1.0489,
+        "max_HWE_LL_med": -0.8925
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "population": "Thoroughbred",
+        "n": 58,
+        "mean_call_rate": 0.99959,
+        "mean_het_rate": 0.4096,
+        "unw_RF_maxP_med": 0.4294,
+        "bal_RF_maxP_med": 0.5574,
+        "bal_Ridge_maxP_med": 0.9913,
+        "min_dist_med": 1.1399,
+        "max_HWE_LL_med": -0.9643
+      }
+    ],
+    "remediation_benchmark": [
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 96,
+        "known_wrong": 0,
+        "known_referred": 291,
+        "outside_accepted": 0,
+        "KCI": 0.2481,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9716,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 90
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 6
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "2_BalancedRF_Pooled",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 144,
+        "known_wrong": 0,
+        "known_referred": 243,
+        "outside_accepted": 0,
+        "KCI": 0.3721,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9742,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 136
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 8
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 364,
+        "known_wrong": 12,
+        "known_referred": 11,
+        "outside_accepted": 1,
+        "KCI": 0.9406,
+        "FAR": 0.5,
+        "AUROC_target_vs_outside": 0.9703,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 351
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 13
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 364,
+        "known_wrong": 6,
+        "known_referred": 17,
+        "outside_accepted": 0,
+        "KCI": 0.9406,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9703,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 351
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 13
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 123,
+        "known_wrong": 0,
+        "known_referred": 264,
+        "outside_accepted": 0,
+        "KCI": 0.3178,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9703,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 123
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 0
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 364,
+        "known_wrong": 6,
+        "known_referred": 17,
+        "outside_accepted": 0,
+        "KCI": 0.9406,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9664,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 351
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 13
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 328,
+        "known_wrong": 0,
+        "known_referred": 59,
+        "outside_accepted": 0,
+        "KCI": 0.8475,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9664,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 327
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 1
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 363,
+        "known_wrong": 6,
+        "known_referred": 18,
+        "outside_accepted": 0,
+        "KCI": 0.938,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9599,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 351
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 12
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 231,
+        "known_wrong": 0,
+        "known_referred": 156,
+        "outside_accepted": 0,
+        "KCI": 0.5969,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9599,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 231
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 0
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 359,
+        "known_wrong": 3,
+        "known_referred": 25,
+        "outside_accepted": 0,
+        "KCI": 0.9276,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9612,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 349
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 10
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "In_192",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 221,
+        "known_wrong": 0,
+        "known_referred": 166,
+        "outside_accepted": 0,
+        "KCI": 0.5711,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9612,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 221
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 0
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 368,
+        "known_correct": 98,
+        "known_wrong": 0,
+        "known_referred": 289,
+        "outside_accepted": 0,
+        "KCI": 0.2532,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.8902,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 351,
+            "correct_issued": 91
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 7
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "2_BalancedRF_Pooled",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 372,
+        "known_correct": 126,
+        "known_wrong": 0,
+        "known_referred": 261,
+        "outside_accepted": 0,
+        "KCI": 0.3256,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9444,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 355,
+            "correct_issued": 120
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 6
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 372,
+        "known_correct": 370,
+        "known_wrong": 0,
+        "known_referred": 17,
+        "outside_accepted": 1,
+        "KCI": 0.9561,
+        "FAR": 0.5,
+        "AUROC_target_vs_outside": 0.9587,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 355,
+            "correct_issued": 355
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 15
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 372,
+        "known_correct": 370,
+        "known_wrong": 0,
+        "known_referred": 17,
+        "outside_accepted": 0,
+        "KCI": 0.9561,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9587,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 355,
+            "correct_issued": 355
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 15
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 372,
+        "known_correct": 274,
+        "known_wrong": 0,
+        "known_referred": 113,
+        "outside_accepted": 0,
+        "KCI": 0.708,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9587,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 355,
+            "correct_issued": 274
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 0
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 377,
+        "known_correct": 364,
+        "known_wrong": 0,
+        "known_referred": 23,
+        "outside_accepted": 1,
+        "KCI": 0.9406,
+        "FAR": 0.5,
+        "AUROC_target_vs_outside": 0.938,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 360,
+            "correct_issued": 349
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 15
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 377,
+        "known_correct": 278,
+        "known_wrong": 0,
+        "known_referred": 109,
+        "outside_accepted": 0,
+        "KCI": 0.7183,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.938,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 360,
+            "correct_issued": 277
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 1
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 369,
+        "known_correct": 360,
+        "known_wrong": 6,
+        "known_referred": 21,
+        "outside_accepted": 0,
+        "KCI": 0.9302,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9638,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 352,
+            "correct_issued": 350
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 10
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 369,
+        "known_correct": 202,
+        "known_wrong": 0,
+        "known_referred": 185,
+        "outside_accepted": 0,
+        "KCI": 0.522,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9638,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 352,
+            "correct_issued": 202
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 0
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 372,
+        "known_correct": 358,
+        "known_wrong": 0,
+        "known_referred": 29,
+        "outside_accepted": 0,
+        "KCI": 0.9251,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9535,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 355,
+            "correct_issued": 348
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 10
+          }
+        }
+      },
+      {
+        "held_release": "Cosgrove",
+        "panel": "FST_500",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 387,
+        "outside": 2,
+        "forced_correct": 372,
+        "known_correct": 266,
+        "known_wrong": 0,
+        "known_referred": 121,
+        "outside_accepted": 0,
+        "KCI": 0.6873,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9535,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 370,
+            "forced_correct": 355,
+            "correct_issued": 264
+          },
+          "Thoroughbred": {
+            "n": 17,
+            "forced_correct": 17,
+            "correct_issued": 2
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 24,
+        "known_wrong": 0,
+        "known_referred": 36,
+        "outside_accepted": 1,
+        "KCI": 0.4,
+        "FAR": 0.0014,
+        "AUROC_target_vs_outside": 0.919,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 21
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 3
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "2_BalancedRF_Pooled",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 48,
+        "known_wrong": 0,
+        "known_referred": 12,
+        "outside_accepted": 132,
+        "KCI": 0.8,
+        "FAR": 0.1796,
+        "AUROC_target_vs_outside": 0.891,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 20
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 28
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 60,
+        "known_wrong": 0,
+        "known_referred": 0,
+        "outside_accepted": 699,
+        "KCI": 1.0,
+        "FAR": 0.951,
+        "AUROC_target_vs_outside": 0.5408,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 36
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 58,
+        "known_wrong": 0,
+        "known_referred": 2,
+        "outside_accepted": 631,
+        "KCI": 0.9667,
+        "FAR": 0.8585,
+        "AUROC_target_vs_outside": 0.5408,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 34
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 5,
+        "known_wrong": 0,
+        "known_referred": 55,
+        "outside_accepted": 131,
+        "KCI": 0.0833,
+        "FAR": 0.1782,
+        "AUROC_target_vs_outside": 0.5408,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 5
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 51,
+        "known_wrong": 0,
+        "known_referred": 9,
+        "outside_accepted": 603,
+        "KCI": 0.85,
+        "FAR": 0.8204,
+        "AUROC_target_vs_outside": 0.4865,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 23
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 28
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 11,
+        "known_wrong": 0,
+        "known_referred": 49,
+        "outside_accepted": 228,
+        "KCI": 0.1833,
+        "FAR": 0.3102,
+        "AUROC_target_vs_outside": 0.4865,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 11
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 60,
+        "known_wrong": 0,
+        "known_referred": 0,
+        "outside_accepted": 495,
+        "KCI": 1.0,
+        "FAR": 0.6735,
+        "AUROC_target_vs_outside": 0.8266,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 36
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 4,
+        "known_wrong": 0,
+        "known_referred": 56,
+        "outside_accepted": 1,
+        "KCI": 0.0667,
+        "FAR": 0.0014,
+        "AUROC_target_vs_outside": 0.8266,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 4
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 58,
+        "known_wrong": 0,
+        "known_referred": 2,
+        "outside_accepted": 463,
+        "KCI": 0.9667,
+        "FAR": 0.6299,
+        "AUROC_target_vs_outside": 0.7939,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 34
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "In_192",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 6,
+        "known_wrong": 0,
+        "known_referred": 54,
+        "outside_accepted": 13,
+        "KCI": 0.1,
+        "FAR": 0.0177,
+        "AUROC_target_vs_outside": 0.7939,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 6
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 32,
+        "known_wrong": 0,
+        "known_referred": 28,
+        "outside_accepted": 6,
+        "KCI": 0.5333,
+        "FAR": 0.0082,
+        "AUROC_target_vs_outside": 0.8811,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 23
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 9
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "2_BalancedRF_Pooled",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 50,
+        "known_wrong": 0,
+        "known_referred": 10,
+        "outside_accepted": 191,
+        "KCI": 0.8333,
+        "FAR": 0.2599,
+        "AUROC_target_vs_outside": 0.8491,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 26
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 60,
+        "known_wrong": 0,
+        "known_referred": 0,
+        "outside_accepted": 676,
+        "KCI": 1.0,
+        "FAR": 0.9197,
+        "AUROC_target_vs_outside": 0.4711,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 36
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 56,
+        "known_wrong": 0,
+        "known_referred": 4,
+        "outside_accepted": 606,
+        "KCI": 0.9333,
+        "FAR": 0.8245,
+        "AUROC_target_vs_outside": 0.4711,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 32
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 7,
+        "known_wrong": 0,
+        "known_referred": 53,
+        "outside_accepted": 196,
+        "KCI": 0.1167,
+        "FAR": 0.2667,
+        "AUROC_target_vs_outside": 0.4711,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 7
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 57,
+        "known_wrong": 0,
+        "known_referred": 3,
+        "outside_accepted": 589,
+        "KCI": 0.95,
+        "FAR": 0.8014,
+        "AUROC_target_vs_outside": 0.4228,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 33
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 13,
+        "known_wrong": 0,
+        "known_referred": 47,
+        "outside_accepted": 384,
+        "KCI": 0.2167,
+        "FAR": 0.5224,
+        "AUROC_target_vs_outside": 0.4228,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 13
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 60,
+        "known_wrong": 0,
+        "known_referred": 0,
+        "outside_accepted": 449,
+        "KCI": 1.0,
+        "FAR": 0.6109,
+        "AUROC_target_vs_outside": 0.8912,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 36
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 8,
+        "known_wrong": 0,
+        "known_referred": 52,
+        "outside_accepted": 1,
+        "KCI": 0.1333,
+        "FAR": 0.0014,
+        "AUROC_target_vs_outside": 0.8912,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 8
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 56,
+        "known_wrong": 0,
+        "known_referred": 4,
+        "outside_accepted": 432,
+        "KCI": 0.9333,
+        "FAR": 0.5878,
+        "AUROC_target_vs_outside": 0.7843,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 32
+          }
+        }
+      },
+      {
+        "held_release": "Petersen",
+        "panel": "FST_500",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 60,
+        "outside": 735,
+        "forced_correct": 60,
+        "known_correct": 9,
+        "known_wrong": 0,
+        "known_referred": 51,
+        "outside_accepted": 15,
+        "KCI": 0.15,
+        "FAR": 0.0204,
+        "AUROC_target_vs_outside": 0.7843,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 1
+          },
+          "Thoroughbred": {
+            "n": 36,
+            "forced_correct": 36,
+            "correct_issued": 8
+          }
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 79,
+        "known_correct": 48,
+        "known_wrong": 0,
+        "known_referred": 34,
+        "outside_accepted": 0,
+        "KCI": 0.5854,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.8877,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 68,
+            "correct_issued": 47
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.9256,
+          "Turkmen_vs_Kurdish_AUROC": 0.6234
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "2_BalancedRF_Pooled",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 71,
+        "known_correct": 6,
+        "known_wrong": 0,
+        "known_referred": 76,
+        "outside_accepted": 0,
+        "KCI": 0.0732,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.6534,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 60,
+            "correct_issued": 4
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 2
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7445,
+          "Turkmen_vs_Kurdish_AUROC": 0.8182
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 71,
+        "known_correct": 71,
+        "known_wrong": 11,
+        "known_referred": 0,
+        "outside_accepted": 19,
+        "KCI": 0.8659,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.2054,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 60,
+            "correct_issued": 60
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.0483,
+          "Turkmen_vs_Kurdish_AUROC": 0.8182
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 71,
+        "known_correct": 71,
+        "known_wrong": 11,
+        "known_referred": 0,
+        "outside_accepted": 19,
+        "KCI": 0.8659,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.2054,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 60,
+            "correct_issued": 60
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.0483,
+          "Turkmen_vs_Kurdish_AUROC": 0.8182
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 71,
+        "known_correct": 2,
+        "known_wrong": 0,
+        "known_referred": 80,
+        "outside_accepted": 0,
+        "KCI": 0.0244,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.2054,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 60,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 2
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.0483,
+          "Turkmen_vs_Kurdish_AUROC": 0.8182
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 67,
+        "known_correct": 67,
+        "known_wrong": 15,
+        "known_referred": 0,
+        "outside_accepted": 19,
+        "KCI": 0.8171,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.3216,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 56,
+            "correct_issued": 56
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.3199,
+          "Turkmen_vs_Kurdish_AUROC": 0.9351
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 67,
+        "known_correct": 2,
+        "known_wrong": 0,
+        "known_referred": 80,
+        "outside_accepted": 0,
+        "KCI": 0.0244,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.3216,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 56,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 2
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.3199,
+          "Turkmen_vs_Kurdish_AUROC": 0.9351
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 50,
+        "known_correct": 50,
+        "known_wrong": 32,
+        "known_referred": 0,
+        "outside_accepted": 19,
+        "KCI": 0.6098,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.2773,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 39,
+            "correct_issued": 39
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2032,
+          "Turkmen_vs_Kurdish_AUROC": 0.5065
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 50,
+        "known_correct": 0,
+        "known_wrong": 0,
+        "known_referred": 82,
+        "outside_accepted": 0,
+        "KCI": 0.0,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.2773,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 39,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2032,
+          "Turkmen_vs_Kurdish_AUROC": 0.5065
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 71,
+        "known_correct": 71,
+        "known_wrong": 11,
+        "known_referred": 0,
+        "outside_accepted": 19,
+        "KCI": 0.8659,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.2041,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 60,
+            "correct_issued": 60
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.0483,
+          "Turkmen_vs_Kurdish_AUROC": 0.7792
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "In_192",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 71,
+        "known_correct": 0,
+        "known_wrong": 0,
+        "known_referred": 82,
+        "outside_accepted": 1,
+        "KCI": 0.0,
+        "FAR": 0.0526,
+        "AUROC_target_vs_outside": 0.2041,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 60,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.0483,
+          "Turkmen_vs_Kurdish_AUROC": 0.7792
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 80,
+        "known_correct": 52,
+        "known_wrong": 0,
+        "known_referred": 30,
+        "outside_accepted": 1,
+        "KCI": 0.6341,
+        "FAR": 0.0526,
+        "AUROC_target_vs_outside": 0.8652,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 70,
+            "correct_issued": 51
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 10,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.9517,
+          "Turkmen_vs_Kurdish_AUROC": 0.6753
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "2_BalancedRF_Pooled",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 70,
+        "known_correct": 4,
+        "known_wrong": 0,
+        "known_referred": 78,
+        "outside_accepted": 1,
+        "KCI": 0.0488,
+        "FAR": 0.0526,
+        "AUROC_target_vs_outside": 0.647,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 59,
+            "correct_issued": 3
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8431,
+          "Turkmen_vs_Kurdish_AUROC": 0.8961
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 70,
+        "known_correct": 70,
+        "known_wrong": 12,
+        "known_referred": 0,
+        "outside_accepted": 19,
+        "KCI": 0.8537,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.2741,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 59,
+            "correct_issued": 59
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.3219,
+          "Turkmen_vs_Kurdish_AUROC": 0.8961
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 70,
+        "known_correct": 70,
+        "known_wrong": 12,
+        "known_referred": 0,
+        "outside_accepted": 19,
+        "KCI": 0.8537,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.2741,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 59,
+            "correct_issued": 59
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.3219,
+          "Turkmen_vs_Kurdish_AUROC": 0.8961
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 70,
+        "known_correct": 1,
+        "known_wrong": 0,
+        "known_referred": 81,
+        "outside_accepted": 1,
+        "KCI": 0.0122,
+        "FAR": 0.0526,
+        "AUROC_target_vs_outside": 0.2741,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 59,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.3219,
+          "Turkmen_vs_Kurdish_AUROC": 0.8961
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 74,
+        "known_correct": 74,
+        "known_wrong": 8,
+        "known_referred": 0,
+        "outside_accepted": 19,
+        "KCI": 0.9024,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.335,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 63,
+            "correct_issued": 63
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.4728,
+          "Turkmen_vs_Kurdish_AUROC": 1.0
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 74,
+        "known_correct": 1,
+        "known_wrong": 0,
+        "known_referred": 81,
+        "outside_accepted": 0,
+        "KCI": 0.0122,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.335,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 63,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.4728,
+          "Turkmen_vs_Kurdish_AUROC": 1.0
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 64,
+        "known_correct": 64,
+        "known_wrong": 18,
+        "known_referred": 0,
+        "outside_accepted": 19,
+        "KCI": 0.7805,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.2381,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 53,
+            "correct_issued": 53
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2032,
+          "Turkmen_vs_Kurdish_AUROC": 0.6234
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 64,
+        "known_correct": 1,
+        "known_wrong": 0,
+        "known_referred": 81,
+        "outside_accepted": 3,
+        "KCI": 0.0122,
+        "FAR": 0.1579,
+        "AUROC_target_vs_outside": 0.2381,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 53,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2032,
+          "Turkmen_vs_Kurdish_AUROC": 0.6234
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 70,
+        "known_correct": 70,
+        "known_wrong": 12,
+        "known_referred": 0,
+        "outside_accepted": 19,
+        "KCI": 0.8537,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.3312,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 59,
+            "correct_issued": 59
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.3903,
+          "Turkmen_vs_Kurdish_AUROC": 0.8442
+        }
+      },
+      {
+        "held_release": "Sadeghi",
+        "panel": "FST_500",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 82,
+        "outside": 19,
+        "forced_correct": 70,
+        "known_correct": 2,
+        "known_wrong": 0,
+        "known_referred": 80,
+        "outside_accepted": 2,
+        "KCI": 0.0244,
+        "FAR": 0.1053,
+        "AUROC_target_vs_outside": 0.3312,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 71,
+            "forced_correct": 59,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 11,
+            "forced_correct": 11,
+            "correct_issued": 2
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.3903,
+          "Turkmen_vs_Kurdish_AUROC": 0.8442
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 78,
+        "known_correct": 33,
+        "known_wrong": 0,
+        "known_referred": 47,
+        "outside_accepted": 9,
+        "KCI": 0.4125,
+        "FAR": 0.1023,
+        "AUROC_target_vs_outside": 0.6805,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 52,
+            "correct_issued": 33
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 26,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8285,
+          "Turkmen_vs_Kurdish_AUROC": 0.2974
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "2_BalancedRF_Pooled",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 73,
+        "known_correct": 6,
+        "known_wrong": 0,
+        "known_referred": 74,
+        "outside_accepted": 3,
+        "KCI": 0.075,
+        "FAR": 0.0341,
+        "AUROC_target_vs_outside": 0.6518,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 45,
+            "correct_issued": 4
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 2
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7067,
+          "Turkmen_vs_Kurdish_AUROC": 0.7569
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 73,
+        "known_correct": 73,
+        "known_wrong": 7,
+        "known_referred": 0,
+        "outside_accepted": 88,
+        "KCI": 0.9125,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.5486,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 45,
+            "correct_issued": 45
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 28
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5367,
+          "Turkmen_vs_Kurdish_AUROC": 0.8396
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 73,
+        "known_correct": 73,
+        "known_wrong": 7,
+        "known_referred": 0,
+        "outside_accepted": 88,
+        "KCI": 0.9125,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.5486,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 45,
+            "correct_issued": 45
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 28
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5367,
+          "Turkmen_vs_Kurdish_AUROC": 0.8396
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 73,
+        "known_correct": 2,
+        "known_wrong": 0,
+        "known_referred": 78,
+        "outside_accepted": 3,
+        "KCI": 0.025,
+        "FAR": 0.0341,
+        "AUROC_target_vs_outside": 0.5486,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 45,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 2
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5367,
+          "Turkmen_vs_Kurdish_AUROC": 0.8396
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 75,
+        "known_correct": 75,
+        "known_wrong": 5,
+        "known_referred": 0,
+        "outside_accepted": 82,
+        "KCI": 0.9375,
+        "FAR": 0.9318,
+        "AUROC_target_vs_outside": 0.6223,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 47,
+            "correct_issued": 47
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 28
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.6249,
+          "Turkmen_vs_Kurdish_AUROC": 0.9264
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 75,
+        "known_correct": 1,
+        "known_wrong": 0,
+        "known_referred": 79,
+        "outside_accepted": 0,
+        "KCI": 0.0125,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.6223,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 47,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.6249,
+          "Turkmen_vs_Kurdish_AUROC": 0.9264
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 63,
+        "known_correct": 63,
+        "known_wrong": 17,
+        "known_referred": 0,
+        "outside_accepted": 88,
+        "KCI": 0.7875,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.3396,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 35,
+            "correct_issued": 35
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 28
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2069,
+          "Turkmen_vs_Kurdish_AUROC": 0.5938
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 63,
+        "known_correct": 9,
+        "known_wrong": 1,
+        "known_referred": 70,
+        "outside_accepted": 19,
+        "KCI": 0.1125,
+        "FAR": 0.2159,
+        "AUROC_target_vs_outside": 0.3396,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 35,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 9
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2069,
+          "Turkmen_vs_Kurdish_AUROC": 0.5938
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 73,
+        "known_correct": 73,
+        "known_wrong": 7,
+        "known_referred": 0,
+        "outside_accepted": 88,
+        "KCI": 0.9125,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.5423,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 45,
+            "correct_issued": 45
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 28
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5433,
+          "Turkmen_vs_Kurdish_AUROC": 0.7974
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "In_192",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 73,
+        "known_correct": 6,
+        "known_wrong": 0,
+        "known_referred": 74,
+        "outside_accepted": 7,
+        "KCI": 0.075,
+        "FAR": 0.0795,
+        "AUROC_target_vs_outside": 0.5423,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 45,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 6
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5433,
+          "Turkmen_vs_Kurdish_AUROC": 0.7974
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 75,
+        "known_correct": 33,
+        "known_wrong": 0,
+        "known_referred": 47,
+        "outside_accepted": 5,
+        "KCI": 0.4125,
+        "FAR": 0.0568,
+        "AUROC_target_vs_outside": 0.669,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 52,
+            "correct_issued": 31
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 23,
+            "correct_issued": 2
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8387,
+          "Turkmen_vs_Kurdish_AUROC": 0.2276
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "2_BalancedRF_Pooled",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 72,
+        "known_correct": 6,
+        "known_wrong": 0,
+        "known_referred": 74,
+        "outside_accepted": 1,
+        "KCI": 0.075,
+        "FAR": 0.0114,
+        "AUROC_target_vs_outside": 0.7116,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 44,
+            "correct_issued": 3
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 3
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7529,
+          "Turkmen_vs_Kurdish_AUROC": 0.8486
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 72,
+        "known_correct": 72,
+        "known_wrong": 8,
+        "known_referred": 0,
+        "outside_accepted": 88,
+        "KCI": 0.9,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.5778,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 44,
+            "correct_issued": 44
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 28
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5471,
+          "Turkmen_vs_Kurdish_AUROC": 0.9211
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 72,
+        "known_correct": 71,
+        "known_wrong": 8,
+        "known_referred": 1,
+        "outside_accepted": 88,
+        "KCI": 0.8875,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.5778,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 44,
+            "correct_issued": 43
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 28
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5471,
+          "Turkmen_vs_Kurdish_AUROC": 0.9211
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 72,
+        "known_correct": 3,
+        "known_wrong": 0,
+        "known_referred": 77,
+        "outside_accepted": 1,
+        "KCI": 0.0375,
+        "FAR": 0.0114,
+        "AUROC_target_vs_outside": 0.5778,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 44,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 3
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5471,
+          "Turkmen_vs_Kurdish_AUROC": 0.9211
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 76,
+        "known_correct": 76,
+        "known_wrong": 4,
+        "known_referred": 0,
+        "outside_accepted": 79,
+        "KCI": 0.95,
+        "FAR": 0.8977,
+        "AUROC_target_vs_outside": 0.6202,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 48,
+            "correct_issued": 48
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 28
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.6211,
+          "Turkmen_vs_Kurdish_AUROC": 0.9808
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 76,
+        "known_correct": 0,
+        "known_wrong": 0,
+        "known_referred": 80,
+        "outside_accepted": 0,
+        "KCI": 0.0,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.6202,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 48,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.6211,
+          "Turkmen_vs_Kurdish_AUROC": 0.9808
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 62,
+        "known_correct": 62,
+        "known_wrong": 18,
+        "known_referred": 0,
+        "outside_accepted": 88,
+        "KCI": 0.775,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.3118,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 34,
+            "correct_issued": 34
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 28
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.1515,
+          "Turkmen_vs_Kurdish_AUROC": 0.5432
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 62,
+        "known_correct": 12,
+        "known_wrong": 2,
+        "known_referred": 66,
+        "outside_accepted": 24,
+        "KCI": 0.15,
+        "FAR": 0.2727,
+        "AUROC_target_vs_outside": 0.3118,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 34,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 12
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.1515,
+          "Turkmen_vs_Kurdish_AUROC": 0.5432
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 72,
+        "known_correct": 71,
+        "known_wrong": 8,
+        "known_referred": 1,
+        "outside_accepted": 88,
+        "KCI": 0.8875,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.5801,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 44,
+            "correct_issued": 43
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 28
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5405,
+          "Turkmen_vs_Kurdish_AUROC": 0.8987
+        }
+      },
+      {
+        "held_release": "Mousavi",
+        "panel": "FST_500",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 80,
+        "outside": 88,
+        "forced_correct": 72,
+        "known_correct": 12,
+        "known_wrong": 0,
+        "known_referred": 68,
+        "outside_accepted": 4,
+        "KCI": 0.15,
+        "FAR": 0.0455,
+        "AUROC_target_vs_outside": 0.5801,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 52,
+            "forced_correct": 44,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 28,
+            "forced_correct": 28,
+            "correct_issued": 12
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5405,
+          "Turkmen_vs_Kurdish_AUROC": 0.8987
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 37,
+        "known_correct": 24,
+        "known_wrong": 0,
+        "known_referred": 23,
+        "outside_accepted": 7,
+        "KCI": 0.5106,
+        "FAR": 0.0667,
+        "AUROC_target_vs_outside": 0.642,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 13,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.9957,
+          "Turkmen_vs_Kurdish_AUROC": 0.09
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "2_BalancedRF_Pooled",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 46,
+        "known_correct": 21,
+        "known_wrong": 0,
+        "known_referred": 26,
+        "outside_accepted": 3,
+        "KCI": 0.4468,
+        "FAR": 0.0286,
+        "AUROC_target_vs_outside": 0.7639,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 21
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 22,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.9957,
+          "Turkmen_vs_Kurdish_AUROC": 0.7076
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 46,
+        "known_correct": 46,
+        "known_wrong": 1,
+        "known_referred": 0,
+        "outside_accepted": 105,
+        "KCI": 0.9787,
+        "FAR": 1.0,
+        "AUROC_target_vs_outside": 0.5607,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 22,
+            "correct_issued": 22
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8707,
+          "Turkmen_vs_Kurdish_AUROC": 0.8531
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 46,
+        "known_correct": 46,
+        "known_wrong": 0,
+        "known_referred": 1,
+        "outside_accepted": 101,
+        "KCI": 0.9787,
+        "FAR": 0.9619,
+        "AUROC_target_vs_outside": 0.5607,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 22,
+            "correct_issued": 22
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8707,
+          "Turkmen_vs_Kurdish_AUROC": 0.8531
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 46,
+        "known_correct": 0,
+        "known_wrong": 0,
+        "known_referred": 47,
+        "outside_accepted": 3,
+        "KCI": 0.0,
+        "FAR": 0.0286,
+        "AUROC_target_vs_outside": 0.5607,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 22,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8707,
+          "Turkmen_vs_Kurdish_AUROC": 0.8531
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 46,
+        "known_correct": 46,
+        "known_wrong": 0,
+        "known_referred": 1,
+        "outside_accepted": 90,
+        "KCI": 0.9787,
+        "FAR": 0.8571,
+        "AUROC_target_vs_outside": 0.4543,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 22,
+            "correct_issued": 22
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.852,
+          "Turkmen_vs_Kurdish_AUROC": 0.8666
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 46,
+        "known_correct": 0,
+        "known_wrong": 0,
+        "known_referred": 47,
+        "outside_accepted": 2,
+        "KCI": 0.0,
+        "FAR": 0.019,
+        "AUROC_target_vs_outside": 0.4543,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 22,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.852,
+          "Turkmen_vs_Kurdish_AUROC": 0.8666
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 47,
+        "known_wrong": 0,
+        "known_referred": 0,
+        "outside_accepted": 103,
+        "KCI": 1.0,
+        "FAR": 0.981,
+        "AUROC_target_vs_outside": 0.5185,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 23
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2557,
+          "Turkmen_vs_Kurdish_AUROC": 0.4933
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 4,
+        "known_wrong": 0,
+        "known_referred": 43,
+        "outside_accepted": 11,
+        "KCI": 0.0851,
+        "FAR": 0.1048,
+        "AUROC_target_vs_outside": 0.5185,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 4
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2557,
+          "Turkmen_vs_Kurdish_AUROC": 0.4933
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 46,
+        "known_correct": 46,
+        "known_wrong": 0,
+        "known_referred": 1,
+        "outside_accepted": 97,
+        "KCI": 0.9787,
+        "FAR": 0.9238,
+        "AUROC_target_vs_outside": 0.6823,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 22,
+            "correct_issued": 22
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8376,
+          "Turkmen_vs_Kurdish_AUROC": 0.8261
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "In_192",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 46,
+        "known_correct": 1,
+        "known_wrong": 0,
+        "known_referred": 46,
+        "outside_accepted": 2,
+        "KCI": 0.0213,
+        "FAR": 0.019,
+        "AUROC_target_vs_outside": 0.6823,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 22,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8376,
+          "Turkmen_vs_Kurdish_AUROC": 0.8261
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 35,
+        "known_correct": 24,
+        "known_wrong": 0,
+        "known_referred": 23,
+        "outside_accepted": 6,
+        "KCI": 0.5106,
+        "FAR": 0.0571,
+        "AUROC_target_vs_outside": 0.6164,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 11,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.9957,
+          "Turkmen_vs_Kurdish_AUROC": 0.036
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "2_BalancedRF_Pooled",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 21,
+        "known_wrong": 0,
+        "known_referred": 26,
+        "outside_accepted": 2,
+        "KCI": 0.4468,
+        "FAR": 0.019,
+        "AUROC_target_vs_outside": 0.8246,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 20
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 1.0,
+          "Turkmen_vs_Kurdish_AUROC": 0.8321
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 47,
+        "known_wrong": 0,
+        "known_referred": 0,
+        "outside_accepted": 104,
+        "KCI": 1.0,
+        "FAR": 0.9905,
+        "AUROC_target_vs_outside": 0.5541,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 23
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8434,
+          "Turkmen_vs_Kurdish_AUROC": 0.9535
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 47,
+        "known_wrong": 0,
+        "known_referred": 0,
+        "outside_accepted": 96,
+        "KCI": 1.0,
+        "FAR": 0.9143,
+        "AUROC_target_vs_outside": 0.5541,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 23
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8434,
+          "Turkmen_vs_Kurdish_AUROC": 0.9535
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 1,
+        "known_wrong": 0,
+        "known_referred": 46,
+        "outside_accepted": 2,
+        "KCI": 0.0213,
+        "FAR": 0.019,
+        "AUROC_target_vs_outside": 0.5541,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8434,
+          "Turkmen_vs_Kurdish_AUROC": 0.9535
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 47,
+        "known_wrong": 0,
+        "known_referred": 0,
+        "outside_accepted": 97,
+        "KCI": 1.0,
+        "FAR": 0.9238,
+        "AUROC_target_vs_outside": 0.4908,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 23
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.9468,
+          "Turkmen_vs_Kurdish_AUROC": 0.9295
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 2,
+        "known_wrong": 0,
+        "known_referred": 45,
+        "outside_accepted": 3,
+        "KCI": 0.0426,
+        "FAR": 0.0286,
+        "AUROC_target_vs_outside": 0.4908,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 2
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.9468,
+          "Turkmen_vs_Kurdish_AUROC": 0.9295
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 47,
+        "known_wrong": 0,
+        "known_referred": 0,
+        "outside_accepted": 104,
+        "KCI": 1.0,
+        "FAR": 0.9905,
+        "AUROC_target_vs_outside": 0.4995,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 23
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2256,
+          "Turkmen_vs_Kurdish_AUROC": 0.4558
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 5,
+        "known_wrong": 0,
+        "known_referred": 42,
+        "outside_accepted": 16,
+        "KCI": 0.1064,
+        "FAR": 0.1524,
+        "AUROC_target_vs_outside": 0.4995,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 5
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2256,
+          "Turkmen_vs_Kurdish_AUROC": 0.4558
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 47,
+        "known_wrong": 0,
+        "known_referred": 0,
+        "outside_accepted": 96,
+        "KCI": 1.0,
+        "FAR": 0.9143,
+        "AUROC_target_vs_outside": 0.6511,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 24
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 23
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8175,
+          "Turkmen_vs_Kurdish_AUROC": 0.9085
+        }
+      },
+      {
+        "held_release": "Bazvand",
+        "panel": "FST_500",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 47,
+        "outside": 105,
+        "forced_correct": 47,
+        "known_correct": 4,
+        "known_wrong": 0,
+        "known_referred": 43,
+        "outside_accepted": 11,
+        "KCI": 0.0851,
+        "FAR": 0.1048,
+        "AUROC_target_vs_outside": 0.6511,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 0
+          },
+          "Turkmen": {
+            "n": 23,
+            "forced_correct": 23,
+            "correct_issued": 4
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.8175,
+          "Turkmen_vs_Kurdish_AUROC": 0.9085
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 75,
+        "known_correct": 9,
+        "known_wrong": 0,
+        "known_referred": 73,
+        "outside_accepted": 8,
+        "KCI": 0.1098,
+        "FAR": 0.1538,
+        "AUROC_target_vs_outside": 0.2875,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 24,
+            "correct_issued": 9
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 51,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.6827,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.124
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "2_BalancedRF_Pooled",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 77,
+        "known_correct": 2,
+        "known_wrong": 0,
+        "known_referred": 80,
+        "outside_accepted": 0,
+        "KCI": 0.0244,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.7197,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 21,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 56,
+            "correct_issued": 2
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7412,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.7109
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 77,
+        "known_correct": 77,
+        "known_wrong": 3,
+        "known_referred": 2,
+        "outside_accepted": 51,
+        "KCI": 0.939,
+        "FAR": 0.9808,
+        "AUROC_target_vs_outside": 0.5746,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 21,
+            "correct_issued": 21
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 56,
+            "correct_issued": 56
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.6979,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.5235
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 77,
+        "known_correct": 77,
+        "known_wrong": 3,
+        "known_referred": 2,
+        "outside_accepted": 37,
+        "KCI": 0.939,
+        "FAR": 0.7115,
+        "AUROC_target_vs_outside": 0.5746,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 21,
+            "correct_issued": 21
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 56,
+            "correct_issued": 56
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.6979,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.5235
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 77,
+        "known_correct": 14,
+        "known_wrong": 0,
+        "known_referred": 68,
+        "outside_accepted": 0,
+        "KCI": 0.1707,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.5746,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 21,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 56,
+            "correct_issued": 14
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.6979,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.5235
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 79,
+        "known_correct": 72,
+        "known_wrong": 1,
+        "known_referred": 9,
+        "outside_accepted": 28,
+        "KCI": 0.878,
+        "FAR": 0.5385,
+        "AUROC_target_vs_outside": 0.6693,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 20
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 56,
+            "correct_issued": 52
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7043,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.6548
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 79,
+        "known_correct": 14,
+        "known_wrong": 0,
+        "known_referred": 68,
+        "outside_accepted": 0,
+        "KCI": 0.1707,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.6693,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 56,
+            "correct_issued": 14
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7043,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.6548
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 72,
+        "known_correct": 69,
+        "known_wrong": 8,
+        "known_referred": 5,
+        "outside_accepted": 51,
+        "KCI": 0.8415,
+        "FAR": 0.9808,
+        "AUROC_target_vs_outside": 0.4639,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 14,
+            "correct_issued": 14
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 58,
+            "correct_issued": 55
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.355,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.509
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 72,
+        "known_correct": 9,
+        "known_wrong": 1,
+        "known_referred": 72,
+        "outside_accepted": 2,
+        "KCI": 0.1098,
+        "FAR": 0.0385,
+        "AUROC_target_vs_outside": 0.4639,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 14,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 58,
+            "correct_issued": 9
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.355,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.509
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 77,
+        "known_correct": 75,
+        "known_wrong": 2,
+        "known_referred": 5,
+        "outside_accepted": 37,
+        "KCI": 0.9146,
+        "FAR": 0.7115,
+        "AUROC_target_vs_outside": 0.5028,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 21,
+            "correct_issued": 21
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 56,
+            "correct_issued": 54
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5256,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.4934
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "In_192",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 77,
+        "known_correct": 11,
+        "known_wrong": 0,
+        "known_referred": 71,
+        "outside_accepted": 0,
+        "KCI": 0.1341,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.5028,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 21,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 56,
+            "correct_issued": 11
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.5256,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.4934
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "1_UnweightedRF_Pooled",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 69,
+        "known_correct": 12,
+        "known_wrong": 0,
+        "known_referred": 70,
+        "outside_accepted": 11,
+        "KCI": 0.1463,
+        "FAR": 0.2115,
+        "AUROC_target_vs_outside": 0.2603,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 12
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 46,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.766,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.0511
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "2_BalancedRF_Pooled",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 80,
+        "known_correct": 3,
+        "known_wrong": 0,
+        "known_referred": 79,
+        "outside_accepted": 0,
+        "KCI": 0.0366,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.7582,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 3
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 57,
+            "correct_issued": 0
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7869,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.7464
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "3a_BalancedRF_Mondrian_TargetOnly_a05",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 80,
+        "known_correct": 80,
+        "known_wrong": 1,
+        "known_referred": 1,
+        "outside_accepted": 41,
+        "KCI": 0.9756,
+        "FAR": 0.7885,
+        "AUROC_target_vs_outside": 0.9024,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 23
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 57,
+            "correct_issued": 57
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7284,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.9745
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "3b_BalancedRF_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 80,
+        "known_correct": 80,
+        "known_wrong": 0,
+        "known_referred": 2,
+        "outside_accepted": 33,
+        "KCI": 0.9756,
+        "FAR": 0.6346,
+        "AUROC_target_vs_outside": 0.9024,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 23
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 57,
+            "correct_issued": 57
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7284,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.9745
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "3c_BalancedRF_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 80,
+        "known_correct": 1,
+        "known_wrong": 0,
+        "known_referred": 81,
+        "outside_accepted": 0,
+        "KCI": 0.0122,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.9024,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 57,
+            "correct_issued": 1
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7284,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.9745
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "4a_BalancedRidge_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 81,
+        "known_correct": 50,
+        "known_wrong": 0,
+        "known_referred": 32,
+        "outside_accepted": 5,
+        "KCI": 0.6098,
+        "FAR": 0.0962,
+        "AUROC_target_vs_outside": 0.8837,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 19
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 58,
+            "correct_issued": 31
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.851,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.8972
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "4b_BalancedRidge_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 81,
+        "known_correct": 22,
+        "known_wrong": 0,
+        "known_referred": 60,
+        "outside_accepted": 0,
+        "KCI": 0.2683,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.8837,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 58,
+            "correct_issued": 22
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.851,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.8972
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "5a_ExactHWE_LL_Mondrian_TargetOnly_a10",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 78,
+        "known_correct": 77,
+        "known_wrong": 3,
+        "known_referred": 2,
+        "outside_accepted": 51,
+        "KCI": 0.939,
+        "FAR": 0.9808,
+        "AUROC_target_vs_outside": 0.5368,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 20,
+            "correct_issued": 20
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 58,
+            "correct_issued": 57
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2917,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.6383
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "5b_ExactHWE_LL_Mondrian_OutGuard",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 78,
+        "known_correct": 8,
+        "known_wrong": 0,
+        "known_referred": 74,
+        "outside_accepted": 6,
+        "KCI": 0.0976,
+        "FAR": 0.1154,
+        "AUROC_target_vs_outside": 0.5368,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 20,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 58,
+            "correct_issued": 8
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.2917,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.6383
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "6a_Hybrid_BalRF_HWE_TargetOnly_a10",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 80,
+        "known_correct": 79,
+        "known_wrong": 0,
+        "known_referred": 3,
+        "outside_accepted": 33,
+        "KCI": 0.9634,
+        "FAR": 0.6346,
+        "AUROC_target_vs_outside": 0.8956,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 23
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 57,
+            "correct_issued": 56
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7107,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.9721
+        }
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "panel": "FST_500",
+        "method": "6b_Hybrid_BalRF_HWE_OutGuard",
+        "known": 82,
+        "outside": 52,
+        "forced_correct": 80,
+        "known_correct": 8,
+        "known_wrong": 0,
+        "known_referred": 74,
+        "outside_accepted": 0,
+        "KCI": 0.0976,
+        "FAR": 0.0,
+        "AUROC_target_vs_outside": 0.8956,
+        "per_target_breed": {
+          "Arabian": {
+            "n": 24,
+            "forced_correct": 23,
+            "correct_issued": 0
+          },
+          "Thoroughbred": {
+            "n": 58,
+            "forced_correct": 57,
+            "correct_issued": 8
+          }
+        },
+        "kurdish_sub_auroc": {
+          "Arabian_vs_Kurdish_AUROC": 0.7107,
+          "Thoroughbred_vs_Kurdish_AUROC": 0.9721
+        }
+      }
+    ],
+    "kurdish_withheld_check": [
+      {
+        "held_release": "Bazvand",
+        "kurdish_n": 29,
+        "baseline_unwRF_kurdish_accepted_noKurdCal": 10,
+        "hybrid_outguard_kurdish_accepted_noKurdCal": 1,
+        "hybrid_targetonly_kurdish_accepted": 28,
+        "hybrid_targetonly_KCI": 0.9787
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "kurdish_n": 52,
+        "baseline_unwRF_kurdish_accepted_noKurdCal": 11,
+        "hybrid_outguard_kurdish_accepted_noKurdCal": 0,
+        "hybrid_targetonly_kurdish_accepted": 37,
+        "hybrid_targetonly_KCI": 0.9146
+      }
+    ]
+  }
+}
