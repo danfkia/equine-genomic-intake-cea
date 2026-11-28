@@ -269,9 +269,9 @@ def build_fig6(exp1: dict):
     ax.plot(sy["FPR"], sy["TPR"], color=RED, lw=1.6, label=f"Unweighted RF, AUC {iy.AUC:.3f}")
     ax.plot(cb["FPR"], cb["TPR"], color=GREEN, lw=1.7, label=f"Weighted RF, AUC {cb['AUC'].iloc[0]:.3f}")
     ax.plot(cm["FPR"], cm["TPR"], color=DARK_BLUE, lw=1.6, ls="-.", label=f"Weighted RF + Mondrian, AUC {cm['AUC'].iloc[0]:.3f}")
-    ax.text(0.50, 0.53, f"{int(iy.positive)} targets, {int(iy.negative)} outsiders", transform=ax.transAxes, ha="center", va="center", fontsize=7.6, color=GRAY, bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="none", alpha=0.88))
+    ax.text(0.95, 0.07, f"{int(iy.positive)} targets, {int(iy.negative)} outsiders", transform=ax.transAxes, ha="right", va="bottom", fontsize=7.5, color=GRAY, bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="none", alpha=0.88))
     ax.set(xlim=(0, 1), ylim=(0, 1), xlabel="False-positive rate", ylabel="True-positive rate", xticks=[0, 0.25, 0.5, 0.75, 1], yticks=[0, 0.25, 0.5, 0.75, 1])
-    ax.legend(loc="lower right", fontsize=6.8, frameon=True, framealpha=0.95, edgecolor=LIGHT); ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(loc="center right", bbox_to_anchor=(0.95, 0.58), fontsize=6.5, frameon=True, framealpha=0.95, edgecolor=LIGHT); ax.spines[["top", "right"]].set_visible(False)
 
     ax = axes[1, 0]; idx = np.arange(len(RELS))
     ax.set_title("(c)  Matched 500-FST open-set AUC", loc="left", fontsize=9.8, fontweight="bold", pad=6)

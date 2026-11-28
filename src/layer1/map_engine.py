@@ -6,7 +6,7 @@ import numpy as np
 
 VENDOR = Path(__file__).resolve().parents[1] / "src/layer1"
 sys.path.insert(0, str(VENDOR))
-import recovery_baselines as recovery
+import recovery_baselines as recovery_baselines as recovery
 
 
 def independent_check(left, right, i, j, reverse):
