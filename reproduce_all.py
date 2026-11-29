@@ -95,15 +95,14 @@ def build_ga(v21: dict, exp2: dict) -> None:
     m_wgt = pool("4_Guarded_weighted_500FST")
     m_ref = pool("6_Refer_all_baseline")
 
-    fig = plt.figure(figsize=(10.0, 4.0), dpi=300)
+    fig = plt.figure(figsize=(10.4, 4.1), dpi=300)
     fig.suptitle(
         "Decoupling Identity, Callability, and Abstention in Equine SNP Archives",
-        fontsize=14.2, fontweight="bold", color=INK, y=0.96,
+        fontsize=14.0, fontweight="bold", color=INK, y=0.96,
     )
-    gs = fig.add_gridspec(1, 3, width_ratios=(1.05, 1.02, 1.15), wspace=0.20,
-                          left=0.04, right=0.98, top=0.84, bottom=0.08)
-
-    ax1 = fig.add_subplot(gs[0])
+    ax1 = fig.add_axes([0.02, 0.08, 0.255, 0.74])
+    ax2 = fig.add_axes([0.305, 0.08, 0.275, 0.74])
+    ax3 = fig.add_axes([0.725, 0.16, 0.255, 0.66])
     ax1.set_xlim(0, 1); ax1.set_ylim(0, 1); ax1.axis("off")
     ax1.set_title("1. Monolithic Closed-Set", fontsize=12.0, fontweight="bold", color=RED, pad=6)
     ax1.add_patch(FancyBboxPatch((0.02, 0.04), 0.96, 0.92, boxstyle="round,pad=0.02,rounding_size=0.05",
@@ -116,7 +115,6 @@ def build_ga(v21: dict, exp2: dict) -> None:
     ax1.text(0.50, 0.12, f"Utility ΔU(C=5): {m_mono['du5']:,}", ha="center", va="center",
              fontsize=10.5, fontweight="bold", color=RED)
 
-    ax2 = fig.add_subplot(gs[1])
     ax2.set_xlim(0, 1); ax2.set_ylim(0, 1); ax2.axis("off")
     ax2.set_title("2. Decoupled 3-Stage Engine", fontsize=12.0, fontweight="bold", color=DARK_BLUE, pad=6)
     for y0, edge, face, st, sub in [
@@ -126,12 +124,11 @@ def build_ga(v21: dict, exp2: dict) -> None:
     ]:
         ax2.add_patch(FancyBboxPatch((0.02, y0), 0.96, 0.27, boxstyle="round,pad=0.015,rounding_size=0.04",
                                      lw=1.6, ec=edge, fc=face, zorder=2))
-        ax2.text(0.50, y0 + 0.175, st, ha="center", va="center", fontsize=10.8, fontweight="bold", color=edge, zorder=3)
-        ax2.text(0.50, y0 + 0.065, sub, ha="center", va="center", fontsize=9.8, color=INK, zorder=3)
+        ax2.text(0.50, y0 + 0.175, st, ha="center", va="center", fontsize=10.3, fontweight="bold", color=edge, zorder=3)
+        ax2.text(0.50, y0 + 0.065, sub, ha="center", va="center", fontsize=9.3, color=INK, zorder=3)
     arrow(ax2, 0.50, 0.665, 0.50, 0.635)
     arrow(ax2, 0.50, 0.345, 0.50, 0.315)
 
-    ax3 = fig.add_subplot(gs[2])
     labels = ["Monolithic\n(100% issued)", "Weighted RF\n(23% issued)", "Guarded RF\n(16% issued)", "Refer-All\n(0% issued)"]
     vals = [m_mono["epa"], m_wgt["epa"], m_guard["epa"], m_ref["epa"]]
     cols = [RED, PURPLE, GREEN, GRAY]
@@ -142,7 +139,7 @@ def build_ga(v21: dict, exp2: dict) -> None:
                  va="center", ha="left", fontsize=11.0, fontweight="bold", color=c)
     ax3.set_yticks(yp, labels, fontsize=9.8, fontweight="bold")
     ax3.invert_yaxis()
-    ax3.set_xlim(0, 78)
+    ax3.set_xlim(0, 82)
     ax3.set_xticks([0, 30, 60])
     ax3.tick_params(axis="x", labelsize=9.5)
     ax3.set_xlabel("Pooled error / arrival (%, n = 1,739)", fontsize=10.0, fontweight="bold")
@@ -150,9 +147,9 @@ def build_ga(v21: dict, exp2: dict) -> None:
     ax3.grid(axis="x", color=LIGHT, lw=0.7, zorder=1)
     ax3.spines[["top", "right"]].set_visible(False)
     ax3.text(
-        0.98, 0.06,
-        f"Guarded Unweighted RF:\n{m_guard['eai']:.1f}% error/issued  |  ΔU={m_guard['du5']:+d}",
-        transform=ax3.transAxes, ha="right", va="bottom", fontsize=9.4, fontweight="bold", color=GREEN,
+        0.98, 0.30,
+        f"Guarded Unw. RF:\n{m_guard['eai']:.1f}% err/issued\nΔU(C=5) = {m_guard['du5']:+d}",
+        transform=ax3.transAxes, ha="right", va="center", fontsize=8.8, fontweight="bold", color=GREEN,
         bbox=dict(boxstyle="round,pad=0.28", fc=BG_GREEN, ec=GREEN, lw=1.1),
     )
 
@@ -193,14 +190,17 @@ def build_fig1() -> None:
 
     ax_c = fig.add_subplot(gs[1, 1])
     ax_c.set_title("(c)  Ordered Turkmen deposit (5 methods)", loc="left", fontsize=10.0, fontweight="bold", pad=8)
-    methods_c = [
-        ("gapped_alleles", "Gapped\nDP"),
-        ("direct_ordinal", "Direct\nordinal"),
-        ("permuted_order_control", "Permuted\norder"),
-        ("ordered_alleles", "Chaining\nonly"),
-        ("interpolated_alleles", "Fixed\ninterp."),
-    ]
-    present = [(k, lbl) for k, lbl in methods_c if k in dep.index]
+    pretty = {
+        "gapped_alleles": "Gapped\nDP",
+        "direct_ordinal": "Direct\nordinal",
+        "permuted_order_control": "Permuted\norder",
+        "ordered_alleles": "Chaining\nonly",
+    }
+    order_keys = [k for k in ("gapped_alleles", "direct_ordinal", "permuted_order_control", "ordered_alleles") if k in dep.index]
+    for k in dep.index:
+        if k not in order_keys:
+            order_keys.append(k)
+    present = [(k, pretty.get(k, "Fixed\ninterp." if ("interp" in k or "offset" in k) else k.replace("_", "\n"))) for k in order_keys]
     vc = [int(dep.loc[k, "held_named_correct_abc"]) for k, _ in present]
     dc = int(dep.loc["gapped_alleles", "held_named"])
     cols_c = [BLUE] + [GRAY] * (len(present) - 1)
@@ -227,19 +227,20 @@ def build_fig2(exp2: dict) -> None:
     ax_a.set_title("(a)  Warm kernel scaling (4K–60K SNPs)", loc="left", fontsize=9.8, fontweight="bold", pad=6)
     for m, lbl, col, mk in [
         ("dense", "Dense exhaustive", RED, "s"),
-        ("blas_corr", "BLAS correlation (k=8)", PURPLE, "^"),
-        ("packed", "Packed exact (pruned)", BLUE, "o"),
-        ("lsh_w8_r20", "Multi-FP LSH (w=8, R=20)", GRAY, "d"),
+        ("blas_corr", "BLAS corr (k=8)", PURPLE, "^"),
+        ("packed", "Packed exact", BLUE, "o"),
+        ("lsh_w8_r20", "LSH (w=8, R=20)", GRAY, "d"),
     ]:
         sub = sc_df[sc_df["method"] == m].sort_values("columns")
         ax_a.plot(sub["columns"] / 1000.0, sub["warm_s"], color=col, marker=mk, lw=1.6, ms=5.0, label=lbl)
     ax_a.set_yscale("log")
-    ax_a.set(xlabel="SNPs per matrix (thousands)", ylabel="Warm kernel time (s, log scale)", xticks=[4, 10, 18.5, 34, 60])
+    ax_a.set(xlabel="SNPs per matrix (thousands)", ylabel="Warm kernel time (s, log scale)",
+             xticks=[4, 10, 18.5, 34, 60], xlim=(0, 64), ylim=(0.008, 220))
     ax_a.set_xticklabels(["4", "10", "18.5", "34", "60"])
     ax_a.text(0.97, 0.08, "34K CLI (NPZ):\n7.36× vs dense\n2.31× vs BLAS",
               transform=ax_a.transAxes, ha="right", va="bottom", fontsize=7.4, color=DARK_BLUE,
               bbox=dict(boxstyle="round,pad=0.25", fc=BG_BLUE, ec=BLUE, lw=0.9))
-    ax_a.legend(loc="upper left", fontsize=7.0, frameon=False)
+    ax_a.legend(loc="upper left", fontsize=6.5, frameon=True, framealpha=0.92, edgecolor=LIGHT, ncol=2, columnspacing=0.8)
     ax_a.grid(True, which="major", color=LIGHT, lw=0.6)
     ax_a.spines[["top", "right"]].set_visible(False)
 
@@ -382,24 +383,26 @@ def build_fig4(v21: dict) -> None:
     ax = axes[1, 0]
     ax.set_title("(c)  Six-release staged ablation (n = 1,739)", loc="left", fontsize=9.6, fontweight="bold", pad=6)
     arm_meta = [
-        ("1_Monolithic_closed_192In", "Monolithic\nclosed", RED, "s", (-48, -12)),
-        ("3a_Guarded_unweighted_192In", "Guarded unw.\n192-In", BLUE, "o", (8, -6)),
-        ("3b_Guarded_unweighted_500FST", "Guarded unw.\n500-FST", GREEN, "^", (8, 5)),
-        ("4_Guarded_weighted_500FST", "Guarded wgt.\n500-FST", PURPLE, "D", (8, -4)),
-        ("5_Mahalanobis_Mondrian_a10", "Mahalanobis\nMondrian", "#D97706", "v", (8, -4)),
+        ("1_Monolithic_closed_192In", "Monolithic closed", RED, "s", (104, 72), "right"),
+        ("4_Guarded_weighted_500FST", "Guarded wgt. 500-FST", PURPLE, "D", (-2, 70), "left"),
+        ("5_Mahalanobis_Mondrian_a10", "Mahalanobis Mondrian", "#D97706", "v", (52, 45), "left"),
+        ("3b_Guarded_unweighted_500FST", "Guarded unw. 500-FST", GREEN, "^", (46, 24), "left"),
+        ("3a_Guarded_unweighted_192In", "Guarded unw. 192-In", BLUE, "o", (46, 4), "left"),
     ]
-    for key, lbl, col, mk, offset in arm_meta:
+    for key, lbl, col, mk, (tx, ty), ha in arm_meta:
         g = ab_df[ab_df["arm"] == key]
         iss_pct = 100.0 * g["issued"].sum() / g["arrivals"].sum()
         err_iss = 100.0 * g["silent_errors"].sum() / g["issued"].sum()
         du = int(g["delta_U_C5"].sum())
-        ax.scatter(iss_pct, err_iss, s=65, color=col, marker=mk, zorder=4)
-        ax.annotate(f"{lbl}\n(ΔU={du:+d})", (iss_pct, err_iss), xytext=offset, textcoords="offset points",
-                    fontsize=6.8, fontweight="bold", color=col)
+        ax.scatter(iss_pct, err_iss, s=62, color=col, marker=mk, zorder=4)
+        ax.annotate(f"{lbl}\n(ΔU={du:+d})", (iss_pct, err_iss), xytext=(tx, ty), textcoords="data",
+                    ha=ha, va="center", fontsize=6.5, fontweight="bold", color=col,
+                    arrowprops=dict(arrowstyle="-", color=col, lw=0.8, shrinkA=1, shrinkB=5))
     ax.scatter(0, 0, s=55, color=GRAY, marker="x", zorder=4)
-    ax.annotate("Refer-all (ΔU=0)", (0, 0), xytext=(8, 4), textcoords="offset points", fontsize=6.8, color=GRAY)
+    ax.annotate("Refer-all (ΔU=0)", (0, 0), xytext=(3, -8.5), textcoords="data",
+                ha="left", va="center", fontsize=6.5, color=GRAY)
     ax.set(xlabel="Arrivals issued an automated label (%)", ylabel="Selective error among issued labels (%)",
-           xlim=(-4, 108), ylim=(-4, 70))
+           xlim=(-6, 108), ylim=(-14, 82))
     ax.grid(True, color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
 
     ax = axes[1, 1]
