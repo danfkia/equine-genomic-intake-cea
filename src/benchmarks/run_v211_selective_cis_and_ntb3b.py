@@ -7,7 +7,7 @@ r"""Quick (~10 s) read-only verification script for v2.1.1 final polish:
 
 Exports ONLY non-sensitive aggregate JSON to cea_review_export/v211_extra_checks.json.
 
-Run from D:\PhD\Horse\main_Horse:
+Run from repository root:
     python cea_v211_quick_checks.py
 """
 from __future__ import annotations

@@ -575,6 +575,7 @@ def build_fig6(exp1: dict) -> None:
                   label="Weighted RF (target)" if i == 0 else ("Weighted RF (outside)" if i == 1 else None))
         ax.scatter(rb["bal_median"], i + 0.14, fc="white", ec=cb_c, s=32, lw=1.4, zorder=4)
     ax.tick_params(axis="y", pad=4)
+    ax.tick_params(axis="y", pad=4)
     ax.set(yticks=range(3), yticklabels=[f"{p} ({int(unw.loc[p, 'n'])})" for p in order],
            xlim=(0.35, 0.78), ylim=(2.5, -0.55), xlabel="Maximum target probability")
     ax.grid(axis="x", color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
