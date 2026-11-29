@@ -1,4 +1,4 @@
-# Equine Genomic Intake & Open-Set Breed-Referral Framework (v2.1.0)
+# Equine Genomic Intake & Open-Set Breed-Referral Framework (v2.1.1 — Zenodo DOI: https://doi.org/10.5281/zenodo.24629420)
 
 Code, standalone Stage-1 tools, aggregate verification suite, and figure-reproduction scripts supporting:
 
@@ -12,7 +12,7 @@ pip install -r requirements.txt
 python reproduce_all.py
 ```
 
-`reproduce_all.py` verifies numerical invariants across Tables 1–7 and Tables S1–S10 from `results/` and regenerates **all seven** submission graphics (`Graphical_Abstract.png` and `Fig1.png`–`Fig6.png`) into `out_figures/` byte-for-byte identically to the submitted manuscript figures.
+`reproduce_all.py` verifies numerical invariants across Tables 1–7 and Tables S1–S10 from `results/` and regenerates **all seven** submission graphics (`Graphical_Abstract.png` and `Fig1.png`–`Fig6.png`) into `out_figures/` pixel-identically to the submitted manuscript figures.
 
 ## Standalone Public Stage-1 Benchmarks
 

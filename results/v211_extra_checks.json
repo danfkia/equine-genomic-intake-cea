@@ -1,0 +1,893 @@
+{
+  "table5_locked_actions": {
+    "columns": [
+      "held_release",
+      "procedure",
+      "selector",
+      "SNPs",
+      "model",
+      "evidence",
+      "known",
+      "outside",
+      "forced_correct",
+      "known_correct",
+      "known_accepted",
+      "outside_accepted",
+      "known_wrong_issued",
+      "known_referred",
+      "outside_referred",
+      "known_forced_accuracy",
+      "known_correct_issue_rate",
+      "outside_correct_rejection",
+      "outside_false_acceptance",
+      "population_macro_FAR",
+      "worst_population_FAR",
+      "AUROC"
+    ],
+    "rows": [
+      {
+        "held_release": "Cosgrove",
+        "procedure": "development-selected",
+        "selector": "Random",
+        "SNPs": "1000",
+        "model": "Frequency",
+        "evidence": "conjunction",
+        "known": "387",
+        "outside": "2",
+        "forced_correct": "381",
+        "known_correct": "122",
+        "known_accepted": "122",
+        "outside_accepted": "0",
+        "known_wrong_issued": "0",
+        "known_referred": "265",
+        "outside_referred": "2",
+        "known_forced_accuracy": "0.984496124",
+        "known_correct_issue_rate": "0.315245478",
+        "outside_correct_rejection": "1",
+        "outside_false_acceptance": "0",
+        "population_macro_FAR": "0",
+        "worst_population_FAR": "0",
+        "AUROC": "0.7997416021"
+      },
+      {
+        "held_release": "Petersen",
+        "procedure": "development-selected",
+        "selector": "Consensus",
+        "SNPs": "2000",
+        "model": "RF",
+        "evidence": "conjunction",
+        "known": "60",
+        "outside": "735",
+        "forced_correct": "60",
+        "known_correct": "44",
+        "known_accepted": "44",
+        "outside_accepted": "50",
+        "known_wrong_issued": "0",
+        "known_referred": "16",
+        "outside_referred": "685",
+        "known_forced_accuracy": "1",
+        "known_correct_issue_rate": "0.7333333333",
+        "outside_correct_rejection": "0.9319727891",
+        "outside_false_acceptance": "0.06802721088",
+        "population_macro_FAR": "0.0755113868",
+        "worst_population_FAR": "0.7894736842",
+        "AUROC": "0.9322675737"
+      },
+      {
+        "held_release": "Sadeghi",
+        "procedure": "development-selected",
+        "selector": "FST",
+        "SNPs": "2000",
+        "model": "RF",
+        "evidence": "confidence",
+        "known": "82",
+        "outside": "19",
+        "forced_correct": "82",
+        "known_correct": "54",
+        "known_accepted": "54",
+        "outside_accepted": "0",
+        "known_wrong_issued": "0",
+        "known_referred": "28",
+        "outside_referred": "19",
+        "known_forced_accuracy": "1",
+        "known_correct_issue_rate": "0.6585365854",
+        "outside_correct_rejection": "1",
+        "outside_false_acceptance": "0",
+        "population_macro_FAR": "0",
+        "worst_population_FAR": "0",
+        "AUROC": "0.871309371"
+      },
+      {
+        "held_release": "Mousavi",
+        "procedure": "development-selected",
+        "selector": "FST",
+        "SNPs": "1000",
+        "model": "RF",
+        "evidence": "confidence",
+        "known": "80",
+        "outside": "88",
+        "forced_correct": "77",
+        "known_correct": "33",
+        "known_accepted": "33",
+        "outside_accepted": "8",
+        "known_wrong_issued": "0",
+        "known_referred": "47",
+        "outside_referred": "80",
+        "known_forced_accuracy": "0.9625",
+        "known_correct_issue_rate": "0.4125",
+        "outside_correct_rejection": "0.9090909091",
+        "outside_false_acceptance": "0.09090909091",
+        "population_macro_FAR": "0.05970149254",
+        "worst_population_FAR": "0.1194029851",
+        "AUROC": "0.6691761364"
+      },
+      {
+        "held_release": "Bazvand",
+        "procedure": "development-selected",
+        "selector": "In",
+        "SNPs": "2000",
+        "model": "RF",
+        "evidence": "confidence",
+        "known": "47",
+        "outside": "105",
+        "forced_correct": "40",
+        "known_correct": "24",
+        "known_accepted": "24",
+        "outside_accepted": "20",
+        "known_wrong_issued": "0",
+        "known_referred": "23",
+        "outside_referred": "85",
+        "known_forced_accuracy": "0.8510638298",
+        "known_correct_issue_rate": "0.5106382979",
+        "outside_correct_rejection": "0.8095238095",
+        "outside_false_acceptance": "0.1904761905",
+        "population_macro_FAR": "0.1756978654",
+        "worst_population_FAR": "0.6551724138",
+        "AUROC": "0.6933130699"
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "procedure": "development-selected",
+        "selector": "FST",
+        "SNPs": "500",
+        "model": "RF",
+        "evidence": "confidence",
+        "known": "82",
+        "outside": "52",
+        "forced_correct": "69",
+        "known_correct": "12",
+        "known_accepted": "12",
+        "outside_accepted": "11",
+        "known_wrong_issued": "0",
+        "known_referred": "70",
+        "outside_referred": "41",
+        "known_forced_accuracy": "0.8414634146",
+        "known_correct_issue_rate": "0.1463414634",
+        "outside_correct_rejection": "0.7884615385",
+        "outside_false_acceptance": "0.2115384615",
+        "population_macro_FAR": "0.2115384615",
+        "worst_population_FAR": "0.2115384615",
+        "AUROC": "0.2602016886"
+      },
+      {
+        "held_release": "Cosgrove",
+        "procedure": "fixed RF 192",
+        "selector": "In",
+        "SNPs": "192",
+        "model": "RF",
+        "evidence": "confidence",
+        "known": "387",
+        "outside": "2",
+        "forced_correct": "368",
+        "known_correct": "96",
+        "known_accepted": "96",
+        "outside_accepted": "0",
+        "known_wrong_issued": "0",
+        "known_referred": "291",
+        "outside_referred": "2",
+        "known_forced_accuracy": "0.9509043928",
+        "known_correct_issue_rate": "0.2480620155",
+        "outside_correct_rejection": "1",
+        "outside_false_acceptance": "0",
+        "population_macro_FAR": "0",
+        "worst_population_FAR": "0",
+        "AUROC": "0.9715762274"
+      },
+      {
+        "held_release": "Petersen",
+        "procedure": "fixed RF 192",
+        "selector": "In",
+        "SNPs": "192",
+        "model": "RF",
+        "evidence": "confidence",
+        "known": "60",
+        "outside": "735",
+        "forced_correct": "60",
+        "known_correct": "24",
+        "known_accepted": "24",
+        "outside_accepted": "1",
+        "known_wrong_issued": "0",
+        "known_referred": "36",
+        "outside_referred": "734",
+        "known_forced_accuracy": "1",
+        "known_correct_issue_rate": "0.4",
+        "outside_correct_rejection": "0.9986394558",
+        "outside_false_acceptance": "0.001360544218",
+        "population_macro_FAR": "0.001262626263",
+        "worst_population_FAR": "0.04166666667",
+        "AUROC": "0.9190362812"
+      },
+      {
+        "held_release": "Sadeghi",
+        "procedure": "fixed RF 192",
+        "selector": "In",
+        "SNPs": "192",
+        "model": "RF",
+        "evidence": "confidence",
+        "known": "82",
+        "outside": "19",
+        "forced_correct": "79",
+        "known_correct": "48",
+        "known_accepted": "48",
+        "outside_accepted": "0",
+        "known_wrong_issued": "0",
+        "known_referred": "34",
+        "outside_referred": "19",
+        "known_forced_accuracy": "0.9634146341",
+        "known_correct_issue_rate": "0.5853658537",
+        "outside_correct_rejection": "1",
+        "outside_false_acceptance": "0",
+        "population_macro_FAR": "0",
+        "worst_population_FAR": "0",
+        "AUROC": "0.8876765083"
+      },
+      {
+        "held_release": "Mousavi",
+        "procedure": "fixed RF 192",
+        "selector": "In",
+        "SNPs": "192",
+        "model": "RF",
+        "evidence": "confidence",
+        "known": "80",
+        "outside": "88",
+        "forced_correct": "78",
+        "known_correct": "33",
+        "known_accepted": "33",
+        "outside_accepted": "9",
+        "known_wrong_issued": "0",
+        "known_referred": "47",
+        "outside_referred": "79",
+        "known_forced_accuracy": "0.975",
+        "known_correct_issue_rate": "0.4125",
+        "outside_correct_rejection": "0.8977272727",
+        "outside_false_acceptance": "0.1022727273",
+        "population_macro_FAR": "0.0671641791",
+        "worst_population_FAR": "0.1343283582",
+        "AUROC": "0.68046875"
+      },
+      {
+        "held_release": "Bazvand",
+        "procedure": "fixed RF 192",
+        "selector": "In",
+        "SNPs": "192",
+        "model": "RF",
+        "evidence": "confidence",
+        "known": "47",
+        "outside": "105",
+        "forced_correct": "37",
+        "known_correct": "24",
+        "known_accepted": "24",
+        "outside_accepted": "7",
+        "known_wrong_issued": "0",
+        "known_referred": "23",
+        "outside_referred": "98",
+        "known_forced_accuracy": "0.7872340426",
+        "known_correct_issue_rate": "0.5106382979",
+        "outside_correct_rejection": "0.9333333333",
+        "outside_false_acceptance": "0.06666666667",
+        "population_macro_FAR": "0.06215106732",
+        "worst_population_FAR": "0.1724137931",
+        "AUROC": "0.6418439716"
+      },
+      {
+        "held_release": "Yousefi-Mashouf",
+        "procedure": "fixed RF 192",
+        "selector": "In",
+        "SNPs": "192",
+        "model": "RF",
+        "evidence": "confidence",
+        "known": "82",
+        "outside": "52",
+        "forced_correct": "75",
+        "known_correct": "9",
+        "known_accepted": "9",
+        "outside_accepted": "8",
+        "known_wrong_issued": "0",
+        "known_referred": "73",
+        "outside_referred": "44",
+        "known_forced_accuracy": "0.9146341463",
+        "known_correct_issue_rate": "0.1097560976",
+        "outside_correct_rejection": "0.8461538462",
+        "outside_false_acceptance": "0.1538461538",
+        "population_macro_FAR": "0.1538461538",
+        "worst_population_FAR": "0.1538461538",
+        "AUROC": "0.2875234522"
+      }
+    ]
+  },
+  "selective_risk_cluster_cis": [
+    {
+      "held_release": "Cosgrove",
+      "arm": "1_Monolithic_closed_192In",
+      "issued": 389,
+      "errors": 20,
+      "error_among_issued_cluster_ci95": [
+        0.0204,
+        0.1206
+      ]
+    },
+    {
+      "held_release": "Cosgrove",
+      "arm": "2_Dedup_closed_192In",
+      "issued": 389,
+      "errors": 21,
+      "error_among_issued_cluster_ci95": [
+        0.0214,
+        0.1275
+      ]
+    },
+    {
+      "held_release": "Cosgrove",
+      "arm": "3a_Guarded_unweighted_192In",
+      "issued": 96,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "held_release": "Cosgrove",
+      "arm": "3b_Guarded_unweighted_500FST",
+      "issued": 98,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "held_release": "Cosgrove",
+      "arm": "4_Guarded_weighted_500FST",
+      "issued": 126,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "held_release": "Cosgrove",
+      "arm": "5_Mahalanobis_Mondrian_a10",
+      "issued": 164,
+      "errors": 1,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.0303
+      ]
+    },
+    {
+      "held_release": "Cosgrove",
+      "arm": "6_Refer_all_baseline",
+      "issued": 0,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": null
+    },
+    {
+      "held_release": "Petersen",
+      "arm": "1_Monolithic_closed_192In",
+      "issued": 795,
+      "errors": 741,
+      "error_among_issued_cluster_ci95": [
+        0.9015,
+        0.9563
+      ]
+    },
+    {
+      "held_release": "Petersen",
+      "arm": "2_Dedup_closed_192In",
+      "issued": 795,
+      "errors": 735,
+      "error_among_issued_cluster_ci95": [
+        0.8939,
+        0.9488
+      ]
+    },
+    {
+      "held_release": "Petersen",
+      "arm": "3a_Guarded_unweighted_192In",
+      "issued": 25,
+      "errors": 1,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.1364
+      ]
+    },
+    {
+      "held_release": "Petersen",
+      "arm": "3b_Guarded_unweighted_500FST",
+      "issued": 38,
+      "errors": 6,
+      "error_among_issued_cluster_ci95": [
+        0.054,
+        0.2821
+      ]
+    },
+    {
+      "held_release": "Petersen",
+      "arm": "4_Guarded_weighted_500FST",
+      "issued": 241,
+      "errors": 191,
+      "error_among_issued_cluster_ci95": [
+        0.722,
+        0.8553
+      ]
+    },
+    {
+      "held_release": "Petersen",
+      "arm": "5_Mahalanobis_Mondrian_a10",
+      "issued": 282,
+      "errors": 244,
+      "error_among_issued_cluster_ci95": [
+        0.7883,
+        0.921
+      ]
+    },
+    {
+      "held_release": "Petersen",
+      "arm": "6_Refer_all_baseline",
+      "issued": 0,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": null
+    },
+    {
+      "held_release": "Sadeghi",
+      "arm": "1_Monolithic_closed_192In",
+      "issued": 101,
+      "errors": 20,
+      "error_among_issued_cluster_ci95": [
+        0.13,
+        0.3462
+      ]
+    },
+    {
+      "held_release": "Sadeghi",
+      "arm": "2_Dedup_closed_192In",
+      "issued": 101,
+      "errors": 22,
+      "error_among_issued_cluster_ci95": [
+        0.144,
+        0.3654
+      ]
+    },
+    {
+      "held_release": "Sadeghi",
+      "arm": "3a_Guarded_unweighted_192In",
+      "issued": 48,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "held_release": "Sadeghi",
+      "arm": "3b_Guarded_unweighted_500FST",
+      "issued": 53,
+      "errors": 1,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.1034
+      ]
+    },
+    {
+      "held_release": "Sadeghi",
+      "arm": "4_Guarded_weighted_500FST",
+      "issued": 5,
+      "errors": 1,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "held_release": "Sadeghi",
+      "arm": "5_Mahalanobis_Mondrian_a10",
+      "issued": 12,
+      "errors": 4,
+      "error_among_issued_cluster_ci95": [
+        0.054,
+        1.0
+      ]
+    },
+    {
+      "held_release": "Sadeghi",
+      "arm": "6_Refer_all_baseline",
+      "issued": 0,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": null
+    },
+    {
+      "held_release": "Mousavi",
+      "arm": "1_Monolithic_closed_192In",
+      "issued": 168,
+      "errors": 88,
+      "error_among_issued_cluster_ci95": [
+        0.3756,
+        0.6882
+      ]
+    },
+    {
+      "held_release": "Mousavi",
+      "arm": "2_Dedup_closed_192In",
+      "issued": 168,
+      "errors": 90,
+      "error_among_issued_cluster_ci95": [
+        0.4043,
+        0.6882
+      ]
+    },
+    {
+      "held_release": "Mousavi",
+      "arm": "3a_Guarded_unweighted_192In",
+      "issued": 42,
+      "errors": 9,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.2887
+      ]
+    },
+    {
+      "held_release": "Mousavi",
+      "arm": "3b_Guarded_unweighted_500FST",
+      "issued": 38,
+      "errors": 5,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.2222
+      ]
+    },
+    {
+      "held_release": "Mousavi",
+      "arm": "4_Guarded_weighted_500FST",
+      "issued": 7,
+      "errors": 1,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.6117
+      ]
+    },
+    {
+      "held_release": "Mousavi",
+      "arm": "5_Mahalanobis_Mondrian_a10",
+      "issued": 38,
+      "errors": 19,
+      "error_among_issued_cluster_ci95": [
+        0.2353,
+        0.913
+      ]
+    },
+    {
+      "held_release": "Mousavi",
+      "arm": "6_Refer_all_baseline",
+      "issued": 0,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": null
+    },
+    {
+      "held_release": "Bazvand",
+      "arm": "1_Monolithic_closed_192In",
+      "issued": 152,
+      "errors": 105,
+      "error_among_issued_cluster_ci95": [
+        0.4999,
+        0.8462
+      ]
+    },
+    {
+      "held_release": "Bazvand",
+      "arm": "2_Dedup_closed_192In",
+      "issued": 152,
+      "errors": 115,
+      "error_among_issued_cluster_ci95": [
+        0.6524,
+        0.8537
+      ]
+    },
+    {
+      "held_release": "Bazvand",
+      "arm": "3a_Guarded_unweighted_192In",
+      "issued": 31,
+      "errors": 7,
+      "error_among_issued_cluster_ci95": [
+        0.0741,
+        0.3704
+      ]
+    },
+    {
+      "held_release": "Bazvand",
+      "arm": "3b_Guarded_unweighted_500FST",
+      "issued": 30,
+      "errors": 6,
+      "error_among_issued_cluster_ci95": [
+        0.0357,
+        0.3449
+      ]
+    },
+    {
+      "held_release": "Bazvand",
+      "arm": "4_Guarded_weighted_500FST",
+      "issued": 23,
+      "errors": 2,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.2273
+      ]
+    },
+    {
+      "held_release": "Bazvand",
+      "arm": "5_Mahalanobis_Mondrian_a10",
+      "issued": 61,
+      "errors": 49,
+      "error_among_issued_cluster_ci95": [
+        0.5567,
+        1.0
+      ]
+    },
+    {
+      "held_release": "Bazvand",
+      "arm": "6_Refer_all_baseline",
+      "issued": 0,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": null
+    },
+    {
+      "held_release": "Yousefi-Mashouf",
+      "arm": "1_Monolithic_closed_192In",
+      "issued": 134,
+      "errors": 70,
+      "error_among_issued_cluster_ci95": [
+        0.416,
+        0.603
+      ]
+    },
+    {
+      "held_release": "Yousefi-Mashouf",
+      "arm": "2_Dedup_closed_192In",
+      "issued": 134,
+      "errors": 59,
+      "error_among_issued_cluster_ci95": [
+        0.3398,
+        0.5173
+      ]
+    },
+    {
+      "held_release": "Yousefi-Mashouf",
+      "arm": "3a_Guarded_unweighted_192In",
+      "issued": 17,
+      "errors": 8,
+      "error_among_issued_cluster_ci95": [
+        0.2857,
+        0.75
+      ]
+    },
+    {
+      "held_release": "Yousefi-Mashouf",
+      "arm": "3b_Guarded_unweighted_500FST",
+      "issued": 23,
+      "errors": 11,
+      "error_among_issued_cluster_ci95": [
+        0.3182,
+        0.875
+      ]
+    },
+    {
+      "held_release": "Yousefi-Mashouf",
+      "arm": "4_Guarded_weighted_500FST",
+      "issued": 3,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "held_release": "Yousefi-Mashouf",
+      "arm": "5_Mahalanobis_Mondrian_a10",
+      "issued": 61,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "held_release": "Yousefi-Mashouf",
+      "arm": "6_Refer_all_baseline",
+      "issued": 0,
+      "errors": 0,
+      "error_among_issued_cluster_ci95": null
+    }
+  ],
+  "abc_ntb_arm3b_10splits": {
+    "summary": {
+      "fit_n": {
+        "median": 623.0,
+        "min": 292,
+        "max": 653
+      },
+      "cal_target_n": {
+        "median": 140.0,
+        "min": 110,
+        "max": 471
+      },
+      "urf_argmax_arab": {
+        "median": 0.0,
+        "min": 0,
+        "max": 2
+      },
+      "urf_argmax_tb": {
+        "median": 123.5,
+        "min": 89,
+        "max": 213
+      },
+      "urf_argmax_turk": {
+        "median": 90.5,
+        "min": 0,
+        "max": 125
+      },
+      "urf_guarded_issued": {
+        "median": 0.0,
+        "min": 0,
+        "max": 62
+      },
+      "urf_guarded_referred": {
+        "median": 214.0,
+        "min": 152,
+        "max": 214
+      },
+      "urf_guarded_issued_tb": {
+        "median": 0.0,
+        "min": 0,
+        "max": 62
+      },
+      "urf_guarded_issued_turk": {
+        "median": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "reps": [
+      {
+        "rep": 0,
+        "fit_n": 625,
+        "cal_target_n": 138,
+        "urf_argmax_arab": 2,
+        "urf_argmax_tb": 109,
+        "urf_argmax_turk": 103,
+        "urf_guarded_issued": 0,
+        "urf_guarded_referred": 214,
+        "urf_guarded_issued_tb": 0,
+        "urf_guarded_issued_turk": 0
+      },
+      {
+        "rep": 1,
+        "fit_n": 647,
+        "cal_target_n": 116,
+        "urf_argmax_arab": 0,
+        "urf_argmax_tb": 111,
+        "urf_argmax_turk": 103,
+        "urf_guarded_issued": 0,
+        "urf_guarded_referred": 214,
+        "urf_guarded_issued_tb": 0,
+        "urf_guarded_issued_turk": 0
+      },
+      {
+        "rep": 2,
+        "fit_n": 292,
+        "cal_target_n": 471,
+        "urf_argmax_arab": 0,
+        "urf_argmax_tb": 211,
+        "urf_argmax_turk": 3,
+        "urf_guarded_issued": 62,
+        "urf_guarded_referred": 152,
+        "urf_guarded_issued_tb": 62,
+        "urf_guarded_issued_turk": 0
+      },
+      {
+        "rep": 3,
+        "fit_n": 637,
+        "cal_target_n": 126,
+        "urf_argmax_arab": 0,
+        "urf_argmax_tb": 115,
+        "urf_argmax_turk": 99,
+        "urf_guarded_issued": 0,
+        "urf_guarded_referred": 214,
+        "urf_guarded_issued_tb": 0,
+        "urf_guarded_issued_turk": 0
+      },
+      {
+        "rep": 4,
+        "fit_n": 621,
+        "cal_target_n": 142,
+        "urf_argmax_arab": 0,
+        "urf_argmax_tb": 121,
+        "urf_argmax_turk": 93,
+        "urf_guarded_issued": 0,
+        "urf_guarded_referred": 214,
+        "urf_guarded_issued_tb": 0,
+        "urf_guarded_issued_turk": 0
+      },
+      {
+        "rep": 5,
+        "fit_n": 653,
+        "cal_target_n": 110,
+        "urf_argmax_arab": 0,
+        "urf_argmax_tb": 89,
+        "urf_argmax_turk": 125,
+        "urf_guarded_issued": 0,
+        "urf_guarded_referred": 214,
+        "urf_guarded_issued_tb": 0,
+        "urf_guarded_issued_turk": 0
+      },
+      {
+        "rep": 6,
+        "fit_n": 618,
+        "cal_target_n": 145,
+        "urf_argmax_arab": 0,
+        "urf_argmax_tb": 140,
+        "urf_argmax_turk": 74,
+        "urf_guarded_issued": 0,
+        "urf_guarded_referred": 214,
+        "urf_guarded_issued_tb": 0,
+        "urf_guarded_issued_turk": 0
+      },
+      {
+        "rep": 7,
+        "fit_n": 324,
+        "cal_target_n": 439,
+        "urf_argmax_arab": 1,
+        "urf_argmax_tb": 213,
+        "urf_argmax_turk": 0,
+        "urf_guarded_issued": 12,
+        "urf_guarded_referred": 202,
+        "urf_guarded_issued_tb": 12,
+        "urf_guarded_issued_turk": 0
+      },
+      {
+        "rep": 8,
+        "fit_n": 306,
+        "cal_target_n": 457,
+        "urf_argmax_arab": 0,
+        "urf_argmax_tb": 212,
+        "urf_argmax_turk": 2,
+        "urf_guarded_issued": 47,
+        "urf_guarded_referred": 167,
+        "urf_guarded_issued_tb": 47,
+        "urf_guarded_issued_turk": 0
+      },
+      {
+        "rep": 9,
+        "fit_n": 635,
+        "cal_target_n": 128,
+        "urf_argmax_arab": 0,
+        "urf_argmax_tb": 126,
+        "urf_argmax_turk": 88,
+        "urf_guarded_issued": 0,
+        "urf_guarded_referred": 214,
+        "urf_guarded_issued_tb": 0,
+        "urf_guarded_issued_turk": 0
+      }
+    ]
+  }
+}

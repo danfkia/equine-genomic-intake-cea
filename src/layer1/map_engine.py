@@ -4,14 +4,14 @@ from pathlib import Path
 
 import numpy as np
 
-VENDOR = Path(__file__).resolve().parents[1] / "src/layer1"
+VENDOR = Path(__file__).resolve().parent
 sys.path.insert(0, str(VENDOR))
-import recovery_baselines as recovery_baselines as recovery_baselines as recovery
+import recovery_baselines as recovery
 
 
 def independent_check(left, right, i, j, reverse):
     joint, same, opposite = recovery.agreements(left, right, i, j)
-    keep = (joint >= max(10, int(np.ceil(.75*len(left))))) & (np.where(reverse, opposite, same) >= .985*joint)
+    keep = (joint >= int(np.ceil(.75*len(left)))) & (np.where(reverse, opposite, same) >= .985*joint)
     return i[keep], j[keep], reverse[keep]
 
 

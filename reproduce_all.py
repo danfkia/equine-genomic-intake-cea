@@ -1,4 +1,4 @@
-"""Authoritative clean-checkout reproduction & aggregate verification script (v2.1.0).
+"""Authoritative clean-checkout reproduction & aggregate verification script (v2.1.1).
 
 Run from repository root:
     python reproduce_all.py
@@ -102,16 +102,16 @@ def build_ga(v21: dict, exp2: dict) -> None:
     )
     ax1 = fig.add_axes([0.02, 0.08, 0.255, 0.74])
     ax2 = fig.add_axes([0.305, 0.08, 0.275, 0.74])
-    ax3 = fig.add_axes([0.725, 0.16, 0.255, 0.66])
+    ax3 = fig.add_axes([0.742, 0.16, 0.240, 0.66])
     ax1.set_xlim(0, 1); ax1.set_ylim(0, 1); ax1.axis("off")
     ax1.set_title("1. Monolithic Closed-Set", fontsize=12.0, fontweight="bold", color=RED, pad=6)
     ax1.add_patch(FancyBboxPatch((0.02, 0.04), 0.96, 0.92, boxstyle="round,pad=0.02,rounding_size=0.05",
                                  lw=1.6, ec=RED, fc=BG_RED))
     ax1.text(0.50, 0.78, f"{m_mono['epa']:.1f}%", ha="center", va="center", fontsize=26.0, fontweight="bold", color=RED)
-    ax1.text(0.50, 0.58, f"Silent Error / Arrival\n({m_mono['err']:,} / {m_mono['arr']:,} horses)", ha="center", va="center",
-             fontsize=10.8, fontweight="bold", color=INK)
+    ax1.text(0.50, 0.59, f"Error / Arrival ({m_mono['err']:,} / {m_mono['arr']:,})\n57.6% outsiders + 2.5% targets", ha="center", va="center",
+             fontsize=9.8, fontweight="bold", color=INK)
     ax1.text(0.50, 0.32, "103 / 239 Overlaps Missed\nUp to 80 / 80 Targets Leaked", ha="center", va="center",
-             fontsize=10.2, color=INK)
+             fontsize=9.8, color=INK)
     ax1.text(0.50, 0.12, f"Utility ΔU(C=5): {m_mono['du5']:,}", ha="center", va="center",
              fontsize=10.5, fontweight="bold", color=RED)
 
@@ -129,7 +129,7 @@ def build_ga(v21: dict, exp2: dict) -> None:
     arrow(ax2, 0.50, 0.665, 0.50, 0.635)
     arrow(ax2, 0.50, 0.345, 0.50, 0.315)
 
-    labels = ["Monolithic\n(100% issued)", "Weighted RF\n(23% issued)", "Guarded RF\n(16% issued)", "Refer-All\n(0% issued)"]
+    labels = ["Monolithic\n(100% issued)", "Guarded Wgt. RF\n(23% issued)", "Guarded Unw. RF\n(16% issued)", "Refer-All\n(0% issued)"]
     vals = [m_mono["epa"], m_wgt["epa"], m_guard["epa"], m_ref["epa"]]
     cols = [RED, PURPLE, GREEN, GRAY]
     yp = np.arange(len(labels))
@@ -349,6 +349,7 @@ def build_fig4(v21: dict) -> None:
     ax = axes[0, 0]
     ax.set_title("(a)  Stage-2 ungated masking sweep (192-SNP In)", loc="left", fontsize=9.6, fontweight="bold", pad=6)
     for rel, model, lbl, col, ls, mk in [
+        ("Mousavi", "RF_mean_imputed", "Mousavi RF (KCI)", PURPLE, "-.", "p"),
         ("Mousavi", "RF_mean_imputed", "Mousavi RF (FAR)", RED, "-", "o"),
         ("Sadeghi", "RF_mean_imputed", "Sadeghi RF (FAR)", "#D97706", "--", "s"),
         ("Mousavi", "XGBoost_native_NaN", "Mousavi XGB (FAR)", BLUE, "-", "^"),
@@ -356,8 +357,8 @@ def build_fig4(v21: dict) -> None:
     ]:
         sub = mask_df[(mask_df["held_release"] == rel) & (mask_df["model"] == model)].sort_values("dropped_fraction")
         col_y = "KCI_ungated_med" if "(KCI)" in lbl else "FAR_ungated_med"
-        ax.plot(sub["dropped_fraction"] * 100.0, sub[col_y] * 100.0, color=col, ls=ls, marker=mk, lw=1.6, ms=4.8, label=lbl)
-    ax.set(xlabel="Masked panel loci (%)", ylabel="Ungated rate (%)", xticks=[0, 10, 20, 30, 40, 50], ylim=(-2, 42))
+        ax.plot(sub["dropped_fraction"] * 100.0, sub[col_y] * 100.0, color=col, ls=ls, marker=mk, lw=1.6, ms=4.6, label=lbl)
+    ax.set(xlabel="Masked panel loci (%)", ylabel="Ungated rate (%)", xticks=[0, 10, 20, 30, 40, 50], ylim=(-3, 66))
     ax.legend(loc="upper left", fontsize=7.0, frameon=True, framealpha=0.92, edgecolor=LIGHT)
     ax.grid(True, color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
 
@@ -516,7 +517,7 @@ def build_fig6(exp1: dict) -> None:
             ax.plot([0, 0, 1], [0, 1, 1], color=BLUE, lw=lw, ls="--", label="Within targets (1.000)", clip_on=False)
 
     fig, axes = plt.subplots(2, 2, figsize=(8.8, 8.0), dpi=300,
-                             gridspec_kw={"height_ratios": (1.12, 1.05), "hspace": 0.60, "wspace": 0.42})
+                             gridspec_kw={"height_ratios": (1.12, 1.05), "hspace": 0.60, "wspace": 0.48})
     fig.subplots_adjust(left=0.16, right=0.97, top=0.94, bottom=0.14)
 
     ax = axes[0, 0]
@@ -573,6 +574,7 @@ def build_fig6(exp1: dict) -> None:
         ax.hlines(i + 0.14, rb["bal_q1"], rb["bal_q3"], color=cb_c, lw=4.4,
                   label="Weighted RF (target)" if i == 0 else ("Weighted RF (outside)" if i == 1 else None))
         ax.scatter(rb["bal_median"], i + 0.14, fc="white", ec=cb_c, s=32, lw=1.4, zorder=4)
+    ax.tick_params(axis="y", pad=4)
     ax.set(yticks=range(3), yticklabels=[f"{p} ({int(unw.loc[p, 'n'])})" for p in order],
            xlim=(0.35, 0.78), ylim=(2.5, -0.55), xlabel="Maximum target probability")
     ax.grid(axis="x", color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
@@ -624,6 +626,16 @@ def verify_all_tables(exp1: dict, exp2: dict, v21: dict) -> None:
     assert v21["abc_214_ntb_audit"]["king_kinship_audit"]["ntb_with_dup_in_elig_phi_ge_0354"] == 0
     assert v21["abc_214_ntb_audit"]["king_kinship_audit"]["ntb_with_2nddeg_in_elig_phi_ge_00884"] == 15
     assert len(v21["stage2_masking_missingness_aware"]) == 24
+    extra = json.loads((RES / "v211_extra_checks.json").read_text(encoding="utf-8"))
+    t5_rows = extra["table5_locked_actions"]["rows"]
+    pet_fix = next(r for r in t5_rows if r["held_release"] == "Petersen" and r["procedure"] == "fixed RF 192")
+    assert round(100.0 * float(pet_fix["worst_population_FAR"]), 1) == 4.2
+    assert len(extra["selective_risk_cluster_cis"]) == 42
+    assert extra["abc_ntb_arm3b_10splits"]["summary"]["urf_guarded_referred"]["median"] == 214.0
+    g3b = ab[ab["arm"] == "3b_Guarded_unweighted_500FST"]
+    assert int(g3b["silent_errors"].sum()) == 29 and int(g3b["issued"].sum()) == 280 and int(g3b["delta_U_C5"].sum()) == 135
+    g3b_ex = g3b[g3b["held_release"] != "Cosgrove"]
+    assert int(g3b_ex["silent_errors"].sum()) == 29 and int(g3b_ex["issued"].sum()) == 182 and int(g3b_ex["delta_U_C5"].sum()) == 37
     print(
         f"[PASS] Verified invariants across Tables 1-7 & S1-S10: "
         f"KING/parity=239/239, 34K CLI={speedup_34k:.2f}x, Axiom=1.000, "

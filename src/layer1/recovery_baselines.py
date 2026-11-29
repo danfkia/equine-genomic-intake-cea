@@ -128,6 +128,6 @@ def recover(left, right, verify_left, verify_right, types_left, types_right, met
     i,j,flip = i[c],j[c],flip[c]
     joint, same, reversed_ = agreements(verify_left,verify_right,i,j)
     agrees = np.where(flip,reversed_,same)
-    approved = (joint >= max(10,int(np.ceil(.75*len(verify_left)))))
+    approved = (joint >= int(np.ceil(.75*len(verify_left))))
     approved &= agrees >= .985*joint
     return i[approved],j[approved],flip[approved],len(pairs)
