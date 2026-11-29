@@ -358,8 +358,8 @@ def build_fig4(v21: dict) -> None:
         sub = mask_df[(mask_df["held_release"] == rel) & (mask_df["model"] == model)].sort_values("dropped_fraction")
         col_y = "KCI_ungated_med" if "(KCI)" in lbl else "FAR_ungated_med"
         ax.plot(sub["dropped_fraction"] * 100.0, sub[col_y] * 100.0, color=col, ls=ls, marker=mk, lw=1.6, ms=4.6, label=lbl)
-    ax.set(xlabel="Masked panel loci (%)", ylabel="Ungated rate (%)", xticks=[0, 10, 20, 30, 40, 50], ylim=(-3, 66))
-    ax.legend(loc="upper left", fontsize=7.0, frameon=True, framealpha=0.92, edgecolor=LIGHT)
+    ax.set(xlabel="Masked panel loci (%)", ylabel="Ungated rate (%)", xticks=[0, 10, 20, 30, 40, 50], ylim=(-3, 84))
+    ax.legend(loc="upper left", fontsize=6.4, frameon=True, framealpha=0.92, edgecolor=LIGHT, ncol=2, columnspacing=0.8)
     ax.grid(True, color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
 
     ax = axes[0, 1]
