@@ -160,7 +160,8 @@ def build_ga(v21: dict, exp2: dict) -> None:
 def build_fig1() -> None:
     name_df = pd.read_csv(RES / "name_screen.csv")
     abc = name_df[(name_df["source"] == "ABC") & (name_df["rule"] == "exact")].iloc[0]
-    dep = pd.read_csv(RES / "deposit_results.csv").set_index("method")
+    dep_raw = pd.read_csv(RES / "deposit_results.csv")
+    dep = dep_raw[dep_raw["seed"] == 0].drop_duplicates("method").set_index("method")
 
     fig = plt.figure(figsize=(8.8, 6.0), dpi=300)
     gs = fig.add_gridspec(2, 2, height_ratios=(1.25, 1.0), hspace=0.42, wspace=0.28,
@@ -190,17 +191,15 @@ def build_fig1() -> None:
 
     ax_c = fig.add_subplot(gs[1, 1])
     ax_c.set_title("(c)  Ordered Turkmen deposit (5 methods)", loc="left", fontsize=10.0, fontweight="bold", pad=8)
-    pretty = {
-        "gapped_alleles": "Gapped\nDP",
-        "direct_ordinal": "Direct\nordinal",
-        "permuted_order_control": "Permuted\norder",
-        "ordered_alleles": "Chaining\nonly",
-    }
-    order_keys = [k for k in ("gapped_alleles", "direct_ordinal", "permuted_order_control", "ordered_alleles") if k in dep.index]
-    for k in dep.index:
-        if k not in order_keys:
-            order_keys.append(k)
-    present = [(k, pretty.get(k, "Fixed\ninterp." if ("interp" in k or "offset" in k) else k.replace("_", "\n"))) for k in order_keys]
+    present = [
+        ("gapped_alleles", "Gapped\nDP"),
+        ("direct_ordinal", "Direct\nordinal"),
+        ("permuted_order_control", "Permuted\norder"),
+        ("ordered_alleles", "Chaining\nonly"),
+        ("ordered_interpolation", "Fixed\ninterp."),
+    ]
+    for k, _ in present:
+        assert k in dep.index, f"Missing expected zero-anchor deposit method: {k}"
     vc = [int(dep.loc[k, "held_named_correct_abc"]) for k, _ in present]
     dc = int(dep.loc["gapped_alleles", "held_named"])
     cols_c = [BLUE] + [GRAY] * (len(present) - 1)
@@ -591,7 +590,8 @@ def verify_all_tables(exp1: dict, exp2: dict, v21: dict) -> None:
     name_df = pd.read_csv(RES / "name_screen.csv")
     abc_row = name_df[(name_df["source"] == "ABC") & (name_df["rule"] == "exact")].iloc[0]
     assert int(abc_row["shared_without_name_flag"]) == 103 and int(abc_row["genomic_shared"]) == 239
-    dep = pd.read_csv(RES / "deposit_results.csv").set_index("method")
+    dep_v = pd.read_csv(RES / "deposit_results.csv")
+    dep = dep_v[dep_v["seed"] == 0].drop_duplicates("method").set_index("method")
     assert int(dep.loc["gapped_alleles", "held_named_correct_abc"]) == 61
 
     rt = pd.read_csv(RES / "runtime_benchmark_summary.csv")
