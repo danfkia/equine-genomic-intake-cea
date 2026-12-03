@@ -97,8 +97,8 @@ def build_ga(v21: dict, exp2: dict) -> None:
 
     fig = plt.figure(figsize=(10.4, 4.1), dpi=300)
     fig.suptitle(
-        "Identity Verification, Call-Rate Filtering, and Open-Set Breed Assignment",
-        fontsize=14.0, fontweight="bold", color=INK, y=0.96,
+        "Identity Verification, Call-Rate Filtering, and Open-Set Breed Assignment in Equine SNP Archives",
+        fontsize=12.4, fontweight="bold", color=INK, y=0.96,
     )
     ax1 = fig.add_axes([0.02, 0.08, 0.255, 0.74])
     ax2 = fig.add_axes([0.305, 0.08, 0.275, 0.74])
@@ -112,15 +112,15 @@ def build_ga(v21: dict, exp2: dict) -> None:
              fontsize=9.8, fontweight="bold", color=INK)
     ax1.text(0.50, 0.32, "103 / 239 Overlaps Missed\nUp to 80 / 80 Targets Leaked", ha="center", va="center",
              fontsize=9.8, color=INK)
-    ax1.text(0.50, 0.12, f"Utility ΔU(C=5): {m_mono['du5']:,}", ha="center", va="center",
+    ax1.text(0.50, 0.12, f"Utility ΔU(C=5): −{abs(m_mono['du5']):,}", ha="center", va="center",
              fontsize=10.5, fontweight="bold", color=RED)
 
     ax2.set_xlim(0, 1); ax2.set_ylim(0, 1); ax2.axis("off")
     ax2.set_title("2. Three-Stage Framework", fontsize=12.0, fontweight="bold", color=DARK_BLUE, pad=6)
     for y0, edge, face, st, sub in [
-        (0.68, BLUE, BG_BLUE, "Stage 1: Map & Identity", f"64-bit Packed ({sp34:.1f}×) + KING"),
+        (0.68, BLUE, BG_BLUE, "Stage 1: Map & Identity", f"64-bit Packed ({sp34:.1f}× vs. dense, 34K CLI)"),
         (0.36, GREEN, BG_GREEN, "Stage 2: Call-Rate Filter", "≥85% QC + Re-Projection"),
-        (0.04, PURPLE, BG_PURPLE, "Stage 3: Open-Set Assignment", "Guarded OOD + Conformal"),
+        (0.04, PURPLE, BG_PURPLE, "Stage 3: Open-Set Assignment", "Guarded Scoring or Conformal Sets"),
     ]:
         ax2.add_patch(FancyBboxPatch((0.02, y0), 0.96, 0.27, boxstyle="round,pad=0.015,rounding_size=0.04",
                                      lw=1.6, ec=edge, fc=face, zorder=2))
@@ -143,12 +143,12 @@ def build_ga(v21: dict, exp2: dict) -> None:
     ax3.set_xticks([0, 30, 60])
     ax3.tick_params(axis="x", labelsize=9.5)
     ax3.set_xlabel("Pooled error / arrival (%, n = 1,739)", fontsize=10.0, fontweight="bold")
-    ax3.set_title("3. Six-Release Evaluation", fontsize=12.0, fontweight="bold", color=GREEN, pad=6)
+    ax3.set_title("3. Six-Release Mapped Evaluation", fontsize=12.0, fontweight="bold", color=GREEN, pad=6)
     ax3.grid(axis="x", color=LIGHT, lw=0.7, zorder=1)
     ax3.spines[["top", "right"]].set_visible(False)
     ax3.text(
         0.98, 0.30,
-        f"Guarded Unw. RF:\n{m_guard['eai']:.1f}% err/issued\nΔU(C=5) = {m_guard['du5']:+d}",
+        f"Guarded Unw. RF:\n{m_guard['eai']:.1f}% error among issued\nΔU(C=5) = {m_guard['du5']:+d}",
         transform=ax3.transAxes, ha="right", va="center", fontsize=8.8, fontweight="bold", color=GREEN,
         bbox=dict(boxstyle="round,pad=0.28", fc=BG_GREEN, ec=GREEN, lw=1.1),
     )
@@ -236,7 +236,7 @@ def build_fig2(exp2: dict) -> None:
     ax_a.set(xlabel="SNPs per matrix (thousands)", ylabel="Warm kernel time (s, log scale)",
              xticks=[4, 10, 18.5, 34, 60], xlim=(0, 64), ylim=(0.008, 220))
     ax_a.set_xticklabels(["4", "10", "18.5", "34", "60"])
-    ax_a.text(0.97, 0.08, "34K CLI (NPZ):\n7.36× vs dense\n2.31× vs BLAS",
+    ax_a.text(0.97, 0.08, "34K CLI (saved arrays):\n7.36× vs. dense\n2.31× vs. BLAS",
               transform=ax_a.transAxes, ha="right", va="bottom", fontsize=7.4, color=DARK_BLUE,
               bbox=dict(boxstyle="round,pad=0.25", fc=BG_BLUE, ec=BLUE, lw=0.9))
     ax_a.legend(loc="upper left", fontsize=6.5, frameon=True, framealpha=0.92, edgecolor=LIGHT, ncol=2, columnspacing=0.8)
@@ -271,7 +271,7 @@ def build_fig2(exp2: dict) -> None:
     b1 = ax_c.bar(x - w_bar / 2, orig_vals, width=w_bar, color=RED, alpha=0.85, label="Fixed floor: max(10, ceil(0.75V))", zorder=3)
     b2 = ax_c.bar(x + w_bar / 2, fix_vals, width=w_bar, color=BLUE, label="Proportional gate: ceil(0.75V)", zorder=3)
     ax_c.axhline(600, color=INK, ls="--", lw=1.1, zorder=4)
-    ax_c.text(0.05, 650, "600-locus linkage gate", fontsize=7.8, fontweight="bold", color=INK)
+    ax_c.text(0.0, 665, "600-locus\nlinkage gate", ha="center", va="bottom", fontsize=7.2, fontweight="bold", color=INK, bbox=dict(boxstyle="round,pad=0.16", fc="white", ec="none", alpha=0.88))
     for bar, v in zip(b2, fix_vals):
         ax_c.text(bar.get_x() + bar.get_width() / 2, v + 55, f"{v:,}", ha="center", va="bottom", fontsize=7.4, fontweight="bold", color=BLUE)
     for bar, v, vf in zip(b1, orig_vals, fix_vals):
@@ -313,12 +313,12 @@ def build_fig3() -> None:
             ax.set_title(f"{lbls[c_i]}  {src}", loc="left", fontsize=9.6, fontweight="bold", pad=5)
             for d_i in range(3):
                 ys = [int(draws[a[0]][metric].iloc[d_i]) for a in arms]
-                xs = [0 + (d_i - 1) * 0.08, 1 + (d_i - 1) * 0.08, 2 + (d_i - 1) * 0.08]
+                xs = [0 + (d_i - 1) * 0.13, 1 + (d_i - 1) * 0.13, 2 + (d_i - 1) * 0.13]
                 ax.plot(xs, ys, color=LIGHT, lw=1.0, zorder=1)
             for x_i, (name, _, _, col, mk) in enumerate(arms):
                 for d_i in range(3):
                     yval = int(draws[name][metric].iloc[d_i])
-                    ax.scatter(x_i + (d_i - 1) * 0.08, yval, color=col, marker=mk, s=42,
+                    ax.scatter(x_i + (d_i - 1) * 0.13, yval, color=col, marker=mk, s=42,
                                label=name if (r_i == 0 and c_i == 0 and d_i == 0) else None, zorder=3)
             if c_i == 0:
                 ax.axhline(164, color=GRAY, ls="--", lw=1.0, zorder=2)
@@ -395,12 +395,13 @@ def build_fig4(v21: dict) -> None:
         err_iss = 100.0 * g["silent_errors"].sum() / g["issued"].sum()
         du = int(g["delta_U_C5"].sum())
         ax.scatter(iss_pct, err_iss, s=62, color=col, marker=mk, zorder=4)
-        ax.annotate(f"{lbl}\n(ΔU={du:+d})", (iss_pct, err_iss), xytext=(tx, ty), textcoords="data",
+        du_s = f"−{abs(du):,}" if du < 0 else (f"+{du:,}" if du > 0 else "0")
+        ax.annotate(f"{lbl}\n(ΔU={du_s})", (iss_pct, err_iss), xytext=(tx, ty), textcoords="data",
                     ha=ha, va="center", fontsize=6.5, fontweight="bold", color=col,
                     arrowprops=dict(arrowstyle="-", color=col, lw=0.8, shrinkA=1, shrinkB=5))
-    ax.scatter(0, 0, s=55, color=GRAY, marker="x", zorder=4)
-    ax.annotate("Refer-all (ΔU=0)", (0, 0), xytext=(3, -8.5), textcoords="data",
-                ha="left", va="center", fontsize=6.5, color=GRAY)
+    ax.text(0.03, 0.05, "Refer-all baseline: 0% issued\n(selective error undefined; ΔU = 0)",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=6.4, color=GRAY,
+            bbox=dict(boxstyle="round,pad=0.22", fc="white", ec=LIGHT, lw=0.8))
     ax.set(xlabel="Arrivals issued an automated label (%)", ylabel="Selective error among issued labels (%)",
            xlim=(-6, 108), ylim=(-14, 82))
     ax.grid(True, color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
@@ -417,6 +418,7 @@ def build_fig4(v21: dict) -> None:
         ax.plot(x, sub["pooled_AUROC_med"], color=col, marker="o", lw=1.7, ms=5.2, label=lbl_p)
         ax.plot(x, sub["TB_vs_Kurdish_AUROC_med"], color=col, ls="--", marker="^", lw=1.5, ms=4.8, label=lbl_t)
     ax.axhline(0.5, color=GRAY, ls=":", lw=1.0)
+    ax.text(0.03, 0.52, "Chance (0.5)", fontsize=6.6, color=GRAY, ha="left", va="bottom")
     ax.set(xticks=x, xticklabels=ratios, xlabel="Fitting Arabian : TB : Turkmen (N = 60)", ylabel="Open-set AUROC (median, 10 draws)", ylim=(-0.03, 1.03))
     ax.legend(loc="lower left", fontsize=6.8, frameon=True, framealpha=0.92, edgecolor=LIGHT)
     ax.grid(True, color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
@@ -428,7 +430,7 @@ def build_fig4(v21: dict) -> None:
 def build_fig5() -> None:
     BUDGETS = (500, 1000, 1500, 2000)
     SELECTORS = (("Delta", r"$\Delta$"), ("FST", r"$F_{\mathrm{ST}}$"), ("In", r"$I_n$"))
-    VARIANTS = (("primary", "Primary (φ ≥ 0.0884)", BLUE, "o"),
+    VARIANTS = (("primary", "Primary (ϕ ≥ 0.0884)", BLUE, "o"),
                 ("kinship_0177", "Kinship ≥ 0.177", GREEN, "s"),
                 ("duplicates_only", "Duplicate-only", RED, "^"))
 
@@ -445,7 +447,7 @@ def build_fig5() -> None:
     mat = stab500.pivot(index="held_release", columns=["sensitivity", "ranking"], values="shared_loci").loc[sources, cols_s].to_numpy(int)
 
     fig = plt.figure(figsize=(8.4, 8.4), dpi=300)
-    outer = fig.add_gridspec(3, 1, height_ratios=(1.08, 1.0, 1.25), hspace=0.32, left=0.14, right=0.89, top=0.94, bottom=0.07)
+    outer = fig.add_gridspec(3, 1, height_ratios=(1.08, 1.0, 1.25), hspace=0.42, left=0.14, right=0.89, top=0.94, bottom=0.07)
     gs_a = outer[0].subgridspec(1, 4, wspace=0.08)
     fig.text(0.03, 0.962, "(a)  Within-fit overlap of top-ranked SNP sets across selection criteria (Petersen holdout, 30 groups/breed)",
              fontsize=9.8, fontweight="bold", color=INK, ha="left")
@@ -517,7 +519,7 @@ def build_fig6(exp1: dict) -> None:
             ax.plot([0, 0, 1], [0, 1, 1], color=BLUE, lw=lw, ls="--", label="Within targets (1.000)", clip_on=False)
 
     fig, axes = plt.subplots(2, 2, figsize=(8.8, 8.0), dpi=300,
-                             gridspec_kw={"height_ratios": (1.12, 1.05), "hspace": 0.60, "wspace": 0.48})
+                             gridspec_kw={"height_ratios": (1.12, 1.05), "hspace": 0.60, "wspace": 0.56})
     fig.subplots_adjust(left=0.16, right=0.97, top=0.94, bottom=0.14)
 
     ax = axes[0, 0]
@@ -543,7 +545,6 @@ def build_fig6(exp1: dict) -> None:
     plot_within_target(ax, "Yousefi-Mashouf", 1.4)
     ax.plot(sy["FPR"], sy["TPR"], color=RED, lw=1.6, label=f"Unweighted RF ({iy.AUC:.3f})")
     ax.plot(cb["FPR"], cb["TPR"], color=GREEN, lw=1.7, label=f"Weighted RF ({cb['AUC'].iloc[0]:.3f})")
-    ax.plot(cm["FPR"], cm["TPR"], color=DARK_BLUE, lw=1.6, ls="-.", label=f"Class-norm scalar ({cm['AUC'].iloc[0]:.3f})")
     ax.text(0.54, 0.54, f"{int(iy.positive)} targets, {int(iy.negative)} outsiders", transform=ax.transAxes,
             ha="center", va="center", fontsize=7.5, color=GRAY, bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="none", alpha=0.88))
     ax.set(xlim=(0, 1), ylim=(0, 1), xlabel="False-positive rate", ylabel="True-positive rate",
@@ -554,6 +555,7 @@ def build_fig6(exp1: dict) -> None:
     ax = axes[1, 0]; idx = np.arange(len(RELS))
     ax.set_title("(c)  Matched 500-FST open-set AUC", loc="left", fontsize=9.8, fontweight="bold", pad=6)
     ax.axvline(0.5, color=LIGHT, ls=":", lw=1.0)
+    ax.text(0.515, len(RELS) - 0.52, "0.5", fontsize=6.8, color=GRAY, ha="left", va="bottom")
     ax.scatter(unw500.loc[list(RELS)], idx - 0.16, s=30, color=RED, label="Unweighted RF (500 FST)", zorder=3)
     ax.scatter(wgt500.loc[list(RELS)], idx, s=36, color=GREEN, marker="^", label="Weighted RF (500 FST)", zorder=4)
     ax.scatter(mah500.loc[list(RELS)], idx + 0.16, s=28, ec=BLUE, fc="white", marker="s", lw=1.2, label="Mahalanobis LW (500 FST)", zorder=3)
@@ -569,13 +571,14 @@ def build_fig6(exp1: dict) -> None:
         ru, rb = unw.loc[pop], bal.loc[pop]
         cu = "#E29578" if pop == "Kurdish" else "#94A3B8"
         cb_c = RED if pop == "Kurdish" else GREEN
-        ax.hlines(i - 0.14, ru["confidence_q1"], ru["confidence_q3"], color=cu, lw=4.0, label="Unweighted RF (IQR)" if i == 0 else None)
+        ax.hlines(i - 0.14, ru["confidence_q1"], ru["confidence_q3"], color=cu, lw=4.0,
+                  label="Unweighted RF (target)" if i == 0 else ("Unweighted RF (outside)" if i == 1 else None))
         ax.scatter(ru["confidence_median"], i - 0.14, fc="white", ec=cu, s=30, lw=1.3, zorder=3)
         ax.hlines(i + 0.14, rb["bal_q1"], rb["bal_q3"], color=cb_c, lw=4.4,
                   label="Weighted RF (target)" if i == 0 else ("Weighted RF (outside)" if i == 1 else None))
         ax.scatter(rb["bal_median"], i + 0.14, fc="white", ec=cb_c, s=32, lw=1.4, zorder=4)
-    ax.tick_params(axis="y", pad=4)
-    ax.tick_params(axis="y", pad=4)
+    ax.tick_params(axis="y", pad=6)
+    ax.tick_params(axis="y", pad=6)
     ax.set(yticks=range(3), yticklabels=[f"{p} ({int(unw.loc[p, 'n'])})" for p in order],
            xlim=(0.35, 0.78), ylim=(2.5, -0.55), xlabel="Maximum target probability")
     ax.grid(axis="x", color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
