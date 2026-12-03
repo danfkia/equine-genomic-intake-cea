@@ -97,14 +97,14 @@ def build_ga(v21: dict, exp2: dict) -> None:
 
     fig = plt.figure(figsize=(10.4, 4.1), dpi=300)
     fig.suptitle(
-        "Decoupling Identity, Callability, and Abstention in Equine SNP Archives",
+        "Identity Verification, Call-Rate Filtering, and Open-Set Breed Assignment",
         fontsize=14.0, fontweight="bold", color=INK, y=0.96,
     )
     ax1 = fig.add_axes([0.02, 0.08, 0.255, 0.74])
     ax2 = fig.add_axes([0.305, 0.08, 0.275, 0.74])
     ax3 = fig.add_axes([0.742, 0.16, 0.240, 0.66])
     ax1.set_xlim(0, 1); ax1.set_ylim(0, 1); ax1.axis("off")
-    ax1.set_title("1. Monolithic Closed-Set", fontsize=12.0, fontweight="bold", color=RED, pad=6)
+    ax1.set_title("1. Closed-Set Baseline", fontsize=12.0, fontweight="bold", color=RED, pad=6)
     ax1.add_patch(FancyBboxPatch((0.02, 0.04), 0.96, 0.92, boxstyle="round,pad=0.02,rounding_size=0.05",
                                  lw=1.6, ec=RED, fc=BG_RED))
     ax1.text(0.50, 0.78, f"{m_mono['epa']:.1f}%", ha="center", va="center", fontsize=26.0, fontweight="bold", color=RED)
@@ -116,11 +116,11 @@ def build_ga(v21: dict, exp2: dict) -> None:
              fontsize=10.5, fontweight="bold", color=RED)
 
     ax2.set_xlim(0, 1); ax2.set_ylim(0, 1); ax2.axis("off")
-    ax2.set_title("2. Decoupled 3-Stage Engine", fontsize=12.0, fontweight="bold", color=DARK_BLUE, pad=6)
+    ax2.set_title("2. Three-Stage Framework", fontsize=12.0, fontweight="bold", color=DARK_BLUE, pad=6)
     for y0, edge, face, st, sub in [
         (0.68, BLUE, BG_BLUE, "Stage 1: Map & Identity", f"64-bit Packed ({sp34:.1f}×) + KING"),
-        (0.36, GREEN, BG_GREEN, "Stage 2: Callability Gate", "≥85% QC + Re-Projection"),
-        (0.04, PURPLE, BG_PURPLE, "Stage 3: Open-Set Referral", "Guarded OOD + Conformal"),
+        (0.36, GREEN, BG_GREEN, "Stage 2: Call-Rate Filter", "≥85% QC + Re-Projection"),
+        (0.04, PURPLE, BG_PURPLE, "Stage 3: Open-Set Assignment", "Guarded OOD + Conformal"),
     ]:
         ax2.add_patch(FancyBboxPatch((0.02, y0), 0.96, 0.27, boxstyle="round,pad=0.015,rounding_size=0.04",
                                      lw=1.6, ec=edge, fc=face, zorder=2))
@@ -129,7 +129,7 @@ def build_ga(v21: dict, exp2: dict) -> None:
     arrow(ax2, 0.50, 0.665, 0.50, 0.635)
     arrow(ax2, 0.50, 0.345, 0.50, 0.315)
 
-    labels = ["Monolithic\n(100% issued)", "Guarded Wgt. RF\n(23% issued)", "Guarded Unw. RF\n(16% issued)", "Refer-All\n(0% issued)"]
+    labels = ["Closed-Set\n(100% issued)", "Guarded Wgt. RF\n(23% issued)", "Guarded Unw. RF\n(16% issued)", "Refer-All\n(0% issued)"]
     vals = [m_mono["epa"], m_wgt["epa"], m_guard["epa"], m_ref["epa"]]
     cols = [RED, PURPLE, GREEN, GRAY]
     yp = np.arange(len(labels))
@@ -143,7 +143,7 @@ def build_ga(v21: dict, exp2: dict) -> None:
     ax3.set_xticks([0, 30, 60])
     ax3.tick_params(axis="x", labelsize=9.5)
     ax3.set_xlabel("Pooled error / arrival (%, n = 1,739)", fontsize=10.0, fontweight="bold")
-    ax3.set_title("3. Six-Release Risk–Coverage", fontsize=12.0, fontweight="bold", color=GREEN, pad=6)
+    ax3.set_title("3. Six-Release Evaluation", fontsize=12.0, fontweight="bold", color=GREEN, pad=6)
     ax3.grid(axis="x", color=LIGHT, lw=0.7, zorder=1)
     ax3.spines[["top", "right"]].set_visible(False)
     ax3.text(
@@ -167,15 +167,15 @@ def build_fig1() -> None:
     gs = fig.add_gridspec(2, 2, height_ratios=(1.25, 1.0), hspace=0.42, wspace=0.28,
                           left=0.08, right=0.98, top=0.93, bottom=0.11)
     ax_a = fig.add_subplot(gs[0, :]); ax_a.set_xlim(-0.015, 1.015); ax_a.set_ylim(-0.02, 1.08); ax_a.axis("off")
-    ax_a.text(-0.01, 1.03, "(a)  Decoupled three-stage genomic intake and open-set breed-referral workflow",
+    ax_a.text(-0.01, 1.03, "(a)  Three-stage genomic intake workflow for identity verification and open-set breed assignment",
               fontsize=10.3, fontweight="bold", color=INK, ha="left", va="bottom")
     draw_box(ax_a, 0.005, 0.04, 0.292, 0.92, "Stage 1: Map & Identity",
              ["• Annotated: EquCab2 +", "  probe-QC KING linkage", "• Ordered unmapped: 24-mer",
               "  gapped DP alignment", "• Shuffled: 64-bit bit-packed", "  exact marker matcher", "**→ Audited identity links**"], BLUE, BG_BLUE)
-    draw_box(ax_a, 0.354, 0.04, 0.292, 0.92, "Stage 2: Callability & Fallback",
+    draw_box(ax_a, 0.354, 0.04, 0.292, 0.92, "Stage 2: Call-Rate Filter",
              ["• Per-horse call-rate gate", "  (≥85%; ≥164 / 192 SNPs)", "• Static fixed panel vs.",
               "  adaptive re-projection", "• Review-burden utility", r"  $\Delta U(C)$ & break-even $C^*$", "**→ Callable panel or QC refer**"], GREEN, BG_GREEN)
-    draw_box(ax_a, 0.703, 0.04, 0.292, 0.92, "Stage 3: Open-Set Referral",
+    draw_box(ax_a, 0.703, 0.04, 0.292, 0.92, "Stage 3: Open-Set Assignment",
              ["• Unweighted, weighted &", "  distance OOD scoring", "• Disjoint calibration &",
               "  Mondrian conformal sets", "• Separate target & outside", "  decision denominators", "**→ Issue label OR refer**"], PURPLE, BG_PURPLE)
     arrow(ax_a, 0.308, 0.445, 0.343, 0.445); arrow(ax_a, 0.657, 0.445, 0.692, 0.445)
@@ -260,7 +260,7 @@ def build_fig2(exp2: dict) -> None:
     ax_b.spines[["top", "right"]].set_visible(False)
 
     ax_c = fig.add_subplot(gs[1, :])
-    ax_c.set_title("(c)  Severe-damage locus recovery: original max(10, ceil(0.75V)) floor vs. revised proportional ceil(0.75V) gate",
+    ax_c.set_title("(c)  Severe-damage locus recovery: fixed-floor max(10, ceil(0.75V)) vs. proportional ceil(0.75V) gate",
                    loc="left", fontsize=9.8, fontweight="bold", pad=6)
     sev = vg_df[vg_df["condition"] == "severe"].copy()
     budgets = [(10, 10), (14, 10), (14, 15), (18, 10), (18, 15), (22, 10), (22, 15), (30, 15)]
@@ -268,8 +268,8 @@ def build_fig2(exp2: dict) -> None:
     orig_vals = [int(sev[(sev["F"] == F) & (sev["V"] == V) & (sev["gate"] == "original_max10")]["linked"].iloc[0]) for F, V in budgets]
     fix_vals = [int(sev[(sev["F"] == F) & (sev["V"] == V) & (sev["gate"] == "fixed_proportional_075V")]["linked"].iloc[0]) for F, V in budgets]
     w_bar = 0.36
-    b1 = ax_c.bar(x - w_bar / 2, orig_vals, width=w_bar, color=RED, alpha=0.85, label="Original floor: max(10, ceil(0.75V))", zorder=3)
-    b2 = ax_c.bar(x + w_bar / 2, fix_vals, width=w_bar, color=BLUE, label="Revised proportional gate: ceil(0.75V)", zorder=3)
+    b1 = ax_c.bar(x - w_bar / 2, orig_vals, width=w_bar, color=RED, alpha=0.85, label="Fixed floor: max(10, ceil(0.75V))", zorder=3)
+    b2 = ax_c.bar(x + w_bar / 2, fix_vals, width=w_bar, color=BLUE, label="Proportional gate: ceil(0.75V)", zorder=3)
     ax_c.axhline(600, color=INK, ls="--", lw=1.1, zorder=4)
     ax_c.text(0.05, 650, "600-locus linkage gate", fontsize=7.8, fontweight="bold", color=INK)
     for bar, v in zip(b2, fix_vals):
@@ -381,9 +381,9 @@ def build_fig4(v21: dict) -> None:
     ax.grid(True, color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
 
     ax = axes[1, 0]
-    ax.set_title("(c)  Six-release staged ablation (n = 1,739)", loc="left", fontsize=9.6, fontweight="bold", pad=6)
+    ax.set_title("(c)  Six-release stepwise evaluation (n = 1,739)", loc="left", fontsize=9.6, fontweight="bold", pad=6)
     arm_meta = [
-        ("1_Monolithic_closed_192In", "Monolithic closed", RED, "s", (104, 72), "right"),
+        ("1_Monolithic_closed_192In", "Closed-set baseline", RED, "s", (104, 72), "right"),
         ("4_Guarded_weighted_500FST", "Guarded wgt. 500-FST", PURPLE, "D", (-2, 70), "left"),
         ("5_Mahalanobis_Mondrian_a10", "Mahalanobis Mondrian", "#D97706", "v", (52, 45), "left"),
         ("3b_Guarded_unweighted_500FST", "Guarded unw. 500-FST", GREEN, "^", (46, 24), "left"),
@@ -406,7 +406,7 @@ def build_fig4(v21: dict) -> None:
     ax.grid(True, color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
 
     ax = axes[1, 1]
-    ax.set_title("(d)  Fixed-N=60 class-ratio dose–response", loc="left", fontsize=9.6, fontweight="bold", pad=6)
+    ax.set_title("(d)  Fixed-N=60 class-ratio sweep", loc="left", fontsize=9.6, fontweight="bold", pad=6)
     ratios = ["20:20:20", "30:15:15", "40:10:10", "44:8:8"]
     x = np.arange(len(ratios))
     for wgt, col, lbl_p, lbl_t in [
