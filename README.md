@@ -1,4 +1,4 @@
-# Equine Genomic Intake & Open-Set Breed-Referral Framework (v2.1.1 — Zenodo DOI: https://doi.org/10.5281/zenodo.24629420)
+# Equine Genomic Intake & Open-Set Breed-Referral Framework (v2.1.2)
 
 Code, standalone Stage-1 tools, aggregate verification suite, and figure-reproduction scripts supporting:
 

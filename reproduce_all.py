@@ -1,4 +1,4 @@
-"""Authoritative clean-checkout reproduction & aggregate verification script (v2.1.1).
+"""Authoritative clean-checkout reproduction & aggregate verification script (v2.1.2).
 
 Run from repository root:
     python reproduce_all.py
