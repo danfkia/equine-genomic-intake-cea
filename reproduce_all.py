@@ -110,7 +110,7 @@ def build_ga(v21: dict, exp2: dict) -> None:
     ax1.text(0.50, 0.78, f"{m_mono['epa']:.1f}%", ha="center", va="center", fontsize=26.0, fontweight="bold", color=RED)
     ax1.text(0.50, 0.59, f"Overall Error Rate ({m_mono['err']:,} / {m_mono['arr']:,})\n57.6% non-ref + 2.5% targets", ha="center", va="center",
              fontsize=9.8, fontweight="bold", color=INK)
-    ax1.text(0.50, 0.32, "103 / 239 Overlaps Missed\nUp to 80 / 80 Targets Leaked", ha="center", va="center",
+    ax1.text(0.50, 0.32, "103 / 239 Overlaps Missed\nUp to 80 / 80 Targets Overlap", ha="center", va="center",
              fontsize=9.8, color=INK)
     ax1.text(0.50, 0.12, f"Net Cost ΔU(C=5): −{abs(m_mono['du5']):,}", ha="center", va="center",
              fontsize=10.5, fontweight="bold", color=RED)
@@ -118,7 +118,7 @@ def build_ga(v21: dict, exp2: dict) -> None:
     ax2.set_xlim(0, 1); ax2.set_ylim(0, 1); ax2.axis("off")
     ax2.set_title("2. Three-Stage Framework", fontsize=12.0, fontweight="bold", color=DARK_BLUE, pad=6)
     for y0, edge, face, st, sub in [
-        (0.68, BLUE, BG_BLUE, "Stage 1: Map & Identity", f"64-bit Bit-Parallel ({sp34:.1f}× vs. dense, 34K CLI)"),
+        (0.68, BLUE, BG_BLUE, "Stage 1: Map & Identity", f"Bit-Parallel ({sp34:.1f}× vs. dense, 34K CLI)"),
         (0.36, GREEN, BG_GREEN, "Stage 2: Call-Rate Filter", "≥85% Call Rate + Re-Selection"),
         (0.04, PURPLE, BG_PURPLE, "Stage 3: Open-Set Assignment", "Reject Option or Conformal Sets"),
     ]:
