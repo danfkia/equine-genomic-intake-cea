@@ -108,19 +108,19 @@ def build_ga(v21: dict, exp2: dict) -> None:
     ax1.add_patch(FancyBboxPatch((0.02, 0.04), 0.96, 0.92, boxstyle="round,pad=0.02,rounding_size=0.05",
                                  lw=1.6, ec=RED, fc=BG_RED))
     ax1.text(0.50, 0.78, f"{m_mono['epa']:.1f}%", ha="center", va="center", fontsize=26.0, fontweight="bold", color=RED)
-    ax1.text(0.50, 0.59, f"Error / Arrival ({m_mono['err']:,} / {m_mono['arr']:,})\n57.6% outsiders + 2.5% targets", ha="center", va="center",
+    ax1.text(0.50, 0.59, f"Overall Error Rate ({m_mono['err']:,} / {m_mono['arr']:,})\n57.6% non-ref + 2.5% targets", ha="center", va="center",
              fontsize=9.8, fontweight="bold", color=INK)
     ax1.text(0.50, 0.32, "103 / 239 Overlaps Missed\nUp to 80 / 80 Targets Leaked", ha="center", va="center",
              fontsize=9.8, color=INK)
-    ax1.text(0.50, 0.12, f"Utility ΔU(C=5): −{abs(m_mono['du5']):,}", ha="center", va="center",
+    ax1.text(0.50, 0.12, f"Net Cost ΔU(C=5): −{abs(m_mono['du5']):,}", ha="center", va="center",
              fontsize=10.5, fontweight="bold", color=RED)
 
     ax2.set_xlim(0, 1); ax2.set_ylim(0, 1); ax2.axis("off")
     ax2.set_title("2. Three-Stage Framework", fontsize=12.0, fontweight="bold", color=DARK_BLUE, pad=6)
     for y0, edge, face, st, sub in [
-        (0.68, BLUE, BG_BLUE, "Stage 1: Map & Identity", f"64-bit Packed ({sp34:.1f}× vs. dense, 34K CLI)"),
-        (0.36, GREEN, BG_GREEN, "Stage 2: Call-Rate Filter", "≥85% QC + Re-Projection"),
-        (0.04, PURPLE, BG_PURPLE, "Stage 3: Open-Set Assignment", "Guarded Scoring or Conformal Sets"),
+        (0.68, BLUE, BG_BLUE, "Stage 1: Map & Identity", f"64-bit Bit-Parallel ({sp34:.1f}× vs. dense, 34K CLI)"),
+        (0.36, GREEN, BG_GREEN, "Stage 2: Call-Rate Filter", "≥85% Call Rate + Re-Selection"),
+        (0.04, PURPLE, BG_PURPLE, "Stage 3: Open-Set Assignment", "Reject Option or Conformal Sets"),
     ]:
         ax2.add_patch(FancyBboxPatch((0.02, y0), 0.96, 0.27, boxstyle="round,pad=0.015,rounding_size=0.04",
                                      lw=1.6, ec=edge, fc=face, zorder=2))
@@ -129,7 +129,7 @@ def build_ga(v21: dict, exp2: dict) -> None:
     arrow(ax2, 0.50, 0.665, 0.50, 0.635)
     arrow(ax2, 0.50, 0.345, 0.50, 0.315)
 
-    labels = ["Closed-Set\n(100% issued)", "Guarded Wgt. RF\n(23% issued)", "Guarded Unw. RF\n(16% issued)", "Refer-All\n(0% issued)"]
+    labels = ["Closed-Set\n(100% accepted)", "Reject Wgt. RF\n(23% accepted)", "Reject Unw. RF\n(16% accepted)", "Reject-All\n(0% accepted)"]
     vals = [m_mono["epa"], m_wgt["epa"], m_guard["epa"], m_ref["epa"]]
     cols = [RED, PURPLE, GREEN, GRAY]
     yp = np.arange(len(labels))
@@ -142,13 +142,13 @@ def build_ga(v21: dict, exp2: dict) -> None:
     ax3.set_xlim(0, 82)
     ax3.set_xticks([0, 30, 60])
     ax3.tick_params(axis="x", labelsize=9.5)
-    ax3.set_xlabel("Pooled error / arrival (%, n = 1,739)", fontsize=10.0, fontweight="bold")
+    ax3.set_xlabel("Overall error rate (%, n = 1,739)", fontsize=10.0, fontweight="bold")
     ax3.set_title("3. Six-Release Mapped Evaluation", fontsize=12.0, fontweight="bold", color=GREEN, pad=6)
     ax3.grid(axis="x", color=LIGHT, lw=0.7, zorder=1)
     ax3.spines[["top", "right"]].set_visible(False)
     ax3.text(
         0.98, 0.30,
-        f"Guarded Unw. RF:\n{m_guard['eai']:.1f}% error among issued\nΔU(C=5) = {m_guard['du5']:+d}",
+        f"Reject-Option Unw. RF:\n{m_guard['eai']:.1f}% conditional error\nΔU(C=5) = {m_guard['du5']:+d}",
         transform=ax3.transAxes, ha="right", va="center", fontsize=8.8, fontweight="bold", color=GREEN,
         bbox=dict(boxstyle="round,pad=0.28", fc=BG_GREEN, ec=GREEN, lw=1.1),
     )
@@ -167,17 +167,17 @@ def build_fig1() -> None:
     gs = fig.add_gridspec(2, 2, height_ratios=(1.25, 1.0), hspace=0.42, wspace=0.28,
                           left=0.08, right=0.98, top=0.93, bottom=0.11)
     ax_a = fig.add_subplot(gs[0, :]); ax_a.set_xlim(-0.015, 1.015); ax_a.set_ylim(-0.02, 1.08); ax_a.axis("off")
-    ax_a.text(-0.01, 1.03, "(a)  Three-stage genomic intake workflow for identity verification and open-set breed assignment",
+    ax_a.text(-0.01, 1.03, "(a)  Three-stage genomic screening workflow for identity verification and open-set breed assignment",
               fontsize=10.3, fontweight="bold", color=INK, ha="left", va="bottom")
     draw_box(ax_a, 0.005, 0.04, 0.292, 0.92, "Stage 1: Map & Identity",
              ["• Annotated: EquCab2 +", "  probe-QC KING linkage", "• Ordered unmapped: 24-mer",
-              "  gapped DP alignment", "• Shuffled: 64-bit bit-packed", "  exact marker matcher", "**→ Audited identity links**"], BLUE, BG_BLUE)
+              "  gapped DP alignment", "• Shuffled: 64-bit bit-parallel", "  exact marker matcher", "**→ Audited identity links**"], BLUE, BG_BLUE)
     draw_box(ax_a, 0.354, 0.04, 0.292, 0.92, "Stage 2: Call-Rate Filter",
-             ["• Per-horse call-rate gate", "  (≥85%; ≥164 / 192 SNPs)", "• Static fixed panel vs.",
-              "  adaptive re-projection", "• Review-burden utility", r"  $\Delta U(C)$ & break-even $C^*$", "**→ Callable panel or QC refer**"], GREEN, BG_GREEN)
+             ["• Per-horse call-rate threshold", "  (≥85%; ≥164 / 192 SNPs)", "• Static fixed panel vs.",
+              "  re-selected panel", "• Error-reject cost model", r"  $\Delta U(C)$ & break-even $C^*$", "**→ Callable panel or QC reject**"], GREEN, BG_GREEN)
     draw_box(ax_a, 0.703, 0.04, 0.292, 0.92, "Stage 3: Open-Set Assignment",
              ["• Unweighted, weighted &", "  distance OOD scoring", "• Disjoint calibration &",
-              "  Mondrian conformal sets", "• Separate target & outside", "  decision denominators", "**→ Issue label OR refer**"], PURPLE, BG_PURPLE)
+              "  Mondrian conformal sets", "• Separate target & non-ref", "  decision denominators", "**→ Accept label OR reject**"], PURPLE, BG_PURPLE)
     arrow(ax_a, 0.308, 0.445, 0.343, 0.445); arrow(ax_a, 0.657, 0.445, 0.692, 0.445)
 
     ax_b = fig.add_subplot(gs[1, 0])
@@ -227,7 +227,7 @@ def build_fig2(exp2: dict) -> None:
     for m, lbl, col, mk in [
         ("dense", "Dense exhaustive", RED, "s"),
         ("blas_corr", "BLAS corr (k=8)", PURPLE, "^"),
-        ("packed", "Packed exact", BLUE, "o"),
+        ("packed", "Bit-parallel exact", BLUE, "o"),
         ("lsh_w8_r20", "LSH (w=8, R=20)", GRAY, "d"),
     ]:
         sub = sc_df[sc_df["method"] == m].sort_values("columns")
@@ -250,9 +250,9 @@ def build_fig2(exp2: dict) -> None:
         ax_b.plot(sub["warm_s"] * 1000.0, sub["recall"] * 100.0, color=col, marker=mk, lw=1.4, ms=4.8, label=f"LSH w={w} (R=10–80)")
     p_row = lsh_df[lsh_df["method"] == "packed_exact"].iloc[0]
     b_row = lsh_df[lsh_df["method"] == "blas_corr_k8"].iloc[0]
-    ax_b.scatter(p_row["warm_s"] * 1000.0, p_row["recall"] * 100.0, s=68, color=BLUE, zorder=5, label="Packed exact")
+    ax_b.scatter(p_row["warm_s"] * 1000.0, p_row["recall"] * 100.0, s=68, color=BLUE, zorder=5, label="Bit-parallel exact")
     ax_b.scatter(b_row["warm_s"] * 1000.0, b_row["recall"] * 100.0, s=60, color=RED, marker="D", zorder=5, label="BLAS corr (k=8)")
-    ax_b.annotate(f"Packed\n{100*p_row['recall']:.1f}%", (p_row["warm_s"] * 1000.0, p_row["recall"] * 100.0),
+    ax_b.annotate(f"Bit-parallel\n{100*p_row['recall']:.1f}%", (p_row["warm_s"] * 1000.0, p_row["recall"] * 100.0),
                   xytext=(15, -14), textcoords="offset points", fontsize=7.5, fontweight="bold", color=BLUE)
     ax_b.set(xlabel="Warm kernel time (ms)", ylabel="Oriented locus recall (%)", xlim=(0, 590), ylim=(-1.5, 33))
     ax_b.legend(loc="lower right", fontsize=6.9, frameon=True, framealpha=0.92, edgecolor=LIGHT)
@@ -260,7 +260,7 @@ def build_fig2(exp2: dict) -> None:
     ax_b.spines[["top", "right"]].set_visible(False)
 
     ax_c = fig.add_subplot(gs[1, :])
-    ax_c.set_title("(c)  Severe-damage locus recovery: fixed-floor max(10, ceil(0.75V)) vs. proportional ceil(0.75V) gate",
+    ax_c.set_title("(c)  Severe-damage locus recovery: fixed-floor max(10, ceil(0.75V)) vs. proportional ceil(0.75V) threshold",
                    loc="left", fontsize=9.8, fontweight="bold", pad=6)
     sev = vg_df[vg_df["condition"] == "severe"].copy()
     budgets = [(10, 10), (14, 10), (14, 15), (18, 10), (18, 15), (22, 10), (22, 15), (30, 15)]
@@ -269,9 +269,9 @@ def build_fig2(exp2: dict) -> None:
     fix_vals = [int(sev[(sev["F"] == F) & (sev["V"] == V) & (sev["gate"] == "fixed_proportional_075V")]["linked"].iloc[0]) for F, V in budgets]
     w_bar = 0.36
     b1 = ax_c.bar(x - w_bar / 2, orig_vals, width=w_bar, color=RED, alpha=0.85, label="Fixed floor: max(10, ceil(0.75V))", zorder=3)
-    b2 = ax_c.bar(x + w_bar / 2, fix_vals, width=w_bar, color=BLUE, label="Proportional gate: ceil(0.75V)", zorder=3)
+    b2 = ax_c.bar(x + w_bar / 2, fix_vals, width=w_bar, color=BLUE, label="Proportional threshold: ceil(0.75V)", zorder=3)
     ax_c.axhline(600, color=INK, ls="--", lw=1.1, zorder=4)
-    ax_c.text(0.0, 665, "600-locus\nlinkage gate", ha="center", va="bottom", fontsize=7.2, fontweight="bold", color=INK, bbox=dict(boxstyle="round,pad=0.16", fc="white", ec="none", alpha=0.88))
+    ax_c.text(0.0, 665, "600-locus\nthreshold", ha="center", va="bottom", fontsize=7.2, fontweight="bold", color=INK, bbox=dict(boxstyle="round,pad=0.16", fc="white", ec="none", alpha=0.88))
     for bar, v in zip(b2, fix_vals):
         ax_c.text(bar.get_x() + bar.get_width() / 2, v + 55, f"{v:,}", ha="center", va="bottom", fontsize=7.4, fontweight="bold", color=BLUE)
     for bar, v, vf in zip(b1, orig_vals, fix_vals):
@@ -297,7 +297,7 @@ def build_fig3() -> None:
 
     arms = [("Fixed, recovered", "packed", fixed, BLUE, "o"),
             ("Fixed, original", "oracle", fixed, INK, "s"),
-            ("Adaptive, recovered", "packed", adapted, GREEN, "^")]
+            ("Re-selected, recovered", "packed", adapted, GREEN, "^")]
     for r_i, (src, n_t, n_o, lbls) in enumerate([("Mousavi", 59, 64, ("(a)", "(b)", "(c)")),
                                                   ("Sadeghi", 44, 12, ("(d)", "(e)", "(f)"))]):
         draws = {}
@@ -307,7 +307,7 @@ def build_fig3() -> None:
         for c_i, (metric, ylabel, ylim) in enumerate([
             ("panel_loci_mapped", "Panel loci mapped", (95, 205)),
             ("correct_issued", f"Correct target labels / {n_t}", (-1.5, 30)),
-            ("outside_accepted", f"Outside horses admitted / {n_o}", (-1.0, 19)),
+            ("outside_accepted", f"Non-ref horses accepted / {n_o}", (-1.0, 19)),
         ]):
             ax = axes[r_i, c_i]
             ax.set_title(f"{lbls[c_i]}  {src}", loc="left", fontsize=9.6, fontweight="bold", pad=5)
@@ -322,8 +322,8 @@ def build_fig3() -> None:
                                label=name if (r_i == 0 and c_i == 0 and d_i == 0) else None, zorder=3)
             if c_i == 0:
                 ax.axhline(164, color=GRAY, ls="--", lw=1.0, zorder=2)
-                ax.text(1.0, 167, "164-call gate", ha="center", va="bottom", fontsize=7.4, color=GRAY)
-            ax.set(xticks=[0, 1, 2], xticklabels=["Fixed,\nrecovered", "Fixed,\noriginal", "Adaptive,\nrecovered"],
+                ax.text(1.0, 167, "164-call threshold", ha="center", va="bottom", fontsize=7.4, color=GRAY)
+            ax.set(xticks=[0, 1, 2], xticklabels=["Fixed,\nrecovered", "Fixed,\noriginal", "Re-selected,\nrecovered"],
                    ylabel=ylabel, ylim=ylim, xlim=(-0.45, 2.45))
             ax.tick_params(axis="x", labelsize=7.8)
             ax.grid(axis="y", color=LIGHT, lw=0.6, zorder=0)
@@ -347,23 +347,23 @@ def build_fig4(v21: dict) -> None:
     fig.subplots_adjust(left=0.09, right=0.97, top=0.94, bottom=0.09)
 
     ax = axes[0, 0]
-    ax.set_title("(a)  Stage-2 ungated masking sweep (192-SNP In)", loc="left", fontsize=9.6, fontweight="bold", pad=6)
+    ax.set_title("(a)  Stage-2 unfiltered masking sweep (192-SNP In)", loc="left", fontsize=9.6, fontweight="bold", pad=6)
     for rel, model, lbl, col, ls, mk in [
-        ("Mousavi", "RF_mean_imputed", "Mousavi RF (KCI)", PURPLE, "-.", "p"),
+        ("Mousavi", "RF_mean_imputed", "Mousavi RF (CAR)", PURPLE, "-.", "p"),
         ("Mousavi", "RF_mean_imputed", "Mousavi RF (FAR)", RED, "-", "o"),
         ("Sadeghi", "RF_mean_imputed", "Sadeghi RF (FAR)", "#D97706", "--", "s"),
         ("Mousavi", "XGBoost_native_NaN", "Mousavi XGB (FAR)", BLUE, "-", "^"),
-        ("Mousavi", "XGBoost_native_NaN", "Mousavi XGB (KCI)", GREEN, ":", "d"),
+        ("Mousavi", "XGBoost_native_NaN", "Mousavi XGB (CAR)", GREEN, ":", "d"),
     ]:
         sub = mask_df[(mask_df["held_release"] == rel) & (mask_df["model"] == model)].sort_values("dropped_fraction")
-        col_y = "KCI_ungated_med" if "(KCI)" in lbl else "FAR_ungated_med"
+        col_y = "KCI_ungated_med" if "(CAR)" in lbl else "FAR_ungated_med"
         ax.plot(sub["dropped_fraction"] * 100.0, sub[col_y] * 100.0, color=col, ls=ls, marker=mk, lw=1.6, ms=4.6, label=lbl)
-    ax.set(xlabel="Masked panel loci (%)", ylabel="Ungated rate (%)", xticks=[0, 10, 20, 30, 40, 50], ylim=(-3, 84))
+    ax.set(xlabel="Masked panel loci (%)", ylabel="Unfiltered rate (%)", xticks=[0, 10, 20, 30, 40, 50], ylim=(-3, 84))
     ax.legend(loc="upper left", fontsize=6.4, frameon=True, framealpha=0.92, edgecolor=LIGHT, ncol=2, columnspacing=0.8)
     ax.grid(True, color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
 
     ax = axes[0, 1]
-    ax.set_title("(b)  Adaptive-panel review utility", loc="left", fontsize=9.6, fontweight="bold", pad=6)
+    ax.set_title("(b)  Re-selected panel error-reject cost", loc="left", fontsize=9.6, fontweight="bold", pad=6)
     u5 = util_df[(util_df["policy"] == "map-supported") & (util_df["method"] == "packed") & (util_df["error_cost"] == 5)]
     cs = np.linspace(0, 10, 101)
     lstyles = ["-", "--", ":"]
@@ -376,18 +376,18 @@ def build_fig4(v21: dict) -> None:
                     label=f"{src} draw {int(row['seed'])}")
     ax.axhline(0, color=INK, lw=0.9)
     ax.axvline(5, color=GRAY, ls="-.", lw=0.9)
-    ax.set(xlabel="Cost per wrong issued label (C review units)", ylabel=r"Net savings $\Delta U(C)$ (review units)", xlim=(0, 10))
+    ax.set(xlabel="Cost per assignment error (C cost units)", ylabel=r"Net cost reduction $\Delta U(C)$ (cost units)", xlim=(0, 10))
     ax.legend(loc="lower left", fontsize=6.8, ncol=2, frameon=True, framealpha=0.92, edgecolor=LIGHT)
     ax.grid(True, color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
 
     ax = axes[1, 0]
-    ax.set_title("(c)  Six-release stepwise evaluation (n = 1,739)", loc="left", fontsize=9.6, fontweight="bold", pad=6)
+    ax.set_title("(c)  Six-release multi-scenario comparison (n = 1,739)", loc="left", fontsize=9.6, fontweight="bold", pad=6)
     arm_meta = [
         ("1_Monolithic_closed_192In", "Closed-set baseline", RED, "s", (104, 72), "right"),
-        ("4_Guarded_weighted_500FST", "Guarded wgt. 500-FST", PURPLE, "D", (-2, 70), "left"),
+        ("4_Guarded_weighted_500FST", "Reject-option wgt. 500-FST", PURPLE, "D", (-2, 70), "left"),
         ("5_Mahalanobis_Mondrian_a10", "Mahalanobis Mondrian", "#D97706", "v", (52, 45), "left"),
-        ("3b_Guarded_unweighted_500FST", "Guarded unw. 500-FST", GREEN, "^", (46, 24), "left"),
-        ("3a_Guarded_unweighted_192In", "Guarded unw. 192-In", BLUE, "o", (46, 4), "left"),
+        ("3b_Guarded_unweighted_500FST", "Reject-option unw. 500-FST", GREEN, "^", (46, 24), "left"),
+        ("3a_Guarded_unweighted_192In", "Reject-option unw. 192-In", BLUE, "o", (46, 4), "left"),
     ]
     for key, lbl, col, mk, (tx, ty), ha in arm_meta:
         g = ab_df[ab_df["arm"] == key]
@@ -399,10 +399,10 @@ def build_fig4(v21: dict) -> None:
         ax.annotate(f"{lbl}\n(ΔU={du_s})", (iss_pct, err_iss), xytext=(tx, ty), textcoords="data",
                     ha=ha, va="center", fontsize=6.5, fontweight="bold", color=col,
                     arrowprops=dict(arrowstyle="-", color=col, lw=0.8, shrinkA=1, shrinkB=5))
-    ax.text(0.03, 0.05, "Refer-all baseline: 0% issued\n(selective error undefined; ΔU = 0)",
+    ax.text(0.03, 0.05, "Reject-all baseline: 0% accepted\n(conditional error undefined; ΔU = 0)",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=6.4, color=GRAY,
             bbox=dict(boxstyle="round,pad=0.22", fc="white", ec=LIGHT, lw=0.8))
-    ax.set(xlabel="Arrivals issued an automated label (%)", ylabel="Selective error among issued labels (%)",
+    ax.set(xlabel="Test individuals accepted (%)", ylabel="Conditional error rate (%)",
            xlim=(-6, 108), ylim=(-14, 82))
     ax.grid(True, color=LIGHT, lw=0.6); ax.spines[["top", "right"]].set_visible(False)
 
@@ -528,8 +528,8 @@ def build_fig6(exp1: dict) -> None:
     ax.set_title("(a)  Petersen", loc="left", fontsize=9.8, fontweight="bold", pad=6)
     ax.plot([0, 1], [0, 1], color=LIGHT, lw=1.0, ls=":")
     plot_within_target(ax, "Petersen", 1.6)
-    ax.plot(sp["FPR"], sp["TPR"], color=RED, lw=1.6, label=f"Target vs. outside ({ip.AUC:.3f})")
-    ax.text(0.55, 0.54, f"{int(ip.positive)} targets,\n{int(ip.negative)} outsiders", transform=ax.transAxes,
+    ax.plot(sp["FPR"], sp["TPR"], color=RED, lw=1.6, label=f"Target vs. non-ref ({ip.AUC:.3f})")
+    ax.text(0.55, 0.54, f"{int(ip.positive)} targets,\n{int(ip.negative)} non-ref", transform=ax.transAxes,
             ha="center", va="center", fontsize=7.6, color=GRAY, bbox=dict(boxstyle="round,pad=0.2", fc="white", ec="none", alpha=0.85))
     ax.set(xlim=(0, 1), ylim=(0, 1), xlabel="False-positive rate", ylabel="True-positive rate",
            xticks=[0, 0.25, 0.5, 0.75, 1], yticks=[0, 0.25, 0.5, 0.75, 1])
@@ -545,7 +545,7 @@ def build_fig6(exp1: dict) -> None:
     plot_within_target(ax, "Yousefi-Mashouf", 1.4)
     ax.plot(sy["FPR"], sy["TPR"], color=RED, lw=1.6, label=f"Unweighted RF ({iy.AUC:.3f})")
     ax.plot(cb["FPR"], cb["TPR"], color=GREEN, lw=1.7, label=f"Weighted RF ({cb['AUC'].iloc[0]:.3f})")
-    ax.text(0.54, 0.54, f"{int(iy.positive)} targets, {int(iy.negative)} outsiders", transform=ax.transAxes,
+    ax.text(0.54, 0.54, f"{int(iy.positive)} targets, {int(iy.negative)} non-ref", transform=ax.transAxes,
             ha="center", va="center", fontsize=7.5, color=GRAY, bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="none", alpha=0.88))
     ax.set(xlim=(0, 1), ylim=(0, 1), xlabel="False-positive rate", ylabel="True-positive rate",
            xticks=[0, 0.25, 0.5, 0.75, 1], yticks=[0, 0.25, 0.5, 0.75, 1])
@@ -572,10 +572,10 @@ def build_fig6(exp1: dict) -> None:
         cu = "#E29578" if pop == "Kurdish" else "#94A3B8"
         cb_c = RED if pop == "Kurdish" else GREEN
         ax.hlines(i - 0.14, ru["confidence_q1"], ru["confidence_q3"], color=cu, lw=4.0,
-                  label="Unweighted RF (target)" if i == 0 else ("Unweighted RF (outside)" if i == 1 else None))
+                  label="Unweighted RF (target)" if i == 0 else ("Unweighted RF (non-ref)" if i == 1 else None))
         ax.scatter(ru["confidence_median"], i - 0.14, fc="white", ec=cu, s=30, lw=1.3, zorder=3)
         ax.hlines(i + 0.14, rb["bal_q1"], rb["bal_q3"], color=cb_c, lw=4.4,
-                  label="Weighted RF (target)" if i == 0 else ("Weighted RF (outside)" if i == 1 else None))
+                  label="Weighted RF (target)" if i == 0 else ("Weighted RF (non-ref)" if i == 1 else None))
         ax.scatter(rb["bal_median"], i + 0.14, fc="white", ec=cb_c, s=32, lw=1.4, zorder=4)
     ax.tick_params(axis="y", pad=6)
     ax.tick_params(axis="y", pad=6)
